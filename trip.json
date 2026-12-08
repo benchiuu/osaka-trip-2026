@@ -1,0 +1,2161 @@
+{
+  "meta": {
+    "version": "1.2.0",
+    "updatedAt": "2026-12-08 14:40 CST",
+    "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
+    "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-22",
+    "defaultTimezone": "Asia/Tokyo",
+    "party": {
+      "adults": 2,
+      "childrenAges": [
+        10,
+        7
+      ],
+      "summary": "2 位大人 + 2 位兒童（7 歲、10 歲）"
+    }
+  },
+  "bookings": [
+    {
+      "id": "flight_outbound",
+      "category": "flight",
+      "status": "confirmed",
+      "title": "去程班機：台灣虎航 IT210",
+      "summary": "桃園 T1 07:00 → 關西 T1 10:25（飛行 2 小時 25 分・4 人已確認）",
+      "windowText": "2026/12/18（五）04:30 開櫃報到 ／ 06:15 關櫃 ／ 07:00 起飛 → 10:25 JST 抵達",
+      "publicRef": "訂位代號已隱私遮罩（請於 Gmail 搜尋虎航行程確認單）",
+      "location": {
+        "nameJa": "関西国際空港 第1ターミナル",
+        "addressJa": "大阪府泉佐野市泉州空港北1",
+        "phone": "072-455-2500",
+        "hours": "24小時（國際線抵達大廳 1F）",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1"
+      },
+      "details": [
+        "航廈：桃園國際機場 第一航廈 (T1) 出發 → 大阪關西國際機場 第一航廈 (KIX T1) 抵達",
+        "託運行李：4 位皆含 20 kg 託運（總計 80 kg）；手提＋個人隨身合計 2 件 ≤10 kg／人",
+        "報到時間：起飛前 2.5 小時（04:30）開櫃，起飛前 45 分鐘（06:15）準時關櫃"
+      ],
+      "warnings": [
+        "去程是「桃園 T1」，回程是「桃園 T2」，桃園機場停車或接送務必留意不同航廈。",
+        "虎航行動電源規範：每人限隨身攜帶最多 2 顆 ≤100 Wh 行動電源，機上全程禁止使用且不可放入上方行李櫃。",
+        "孩子台灣時間凌晨 03:30–04:00 起床，12/18 抵達日本後切忌安排過密行程。"
+      ]
+    },
+    {
+      "id": "flight_return",
+      "category": "flight",
+      "status": "confirmed",
+      "title": "回程班機：長榮航空 BR129（B787-10）",
+      "summary": "關西 T1 18:10 → 桃園 T2 20:25（飛行 3 小時 15 分・4 人含兒童餐）",
+      "windowText": "2026/12/22（二）建議 15:30–16:00 抵 KIX T1 ／ 18:10 起飛 → 20:25 CST 抵 TPE T2",
+      "publicRef": "訂位代號已隱私遮罩（請於 Gmail 搜尋長榮網路購票訊息／電子機票）",
+      "location": {
+        "nameJa": "関西国際空港 第1ターミナル",
+        "addressJa": "大阪府泉佐野市泉州空港北1",
+        "phone": "072-455-2500",
+        "hours": "建議起飛前 2–2.5 小時（15:30–16:00）抵達 4F 國際線出境報到櫃檯",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1"
+      },
+      "details": [
+        "航廈：關西國際機場 第一航廈 (KIX T1) 出發 → 桃園國際機場 第二航廈 (TPE T2) 抵達",
+        "託運行李：經濟艙基本（Basic）V 艙，每人 1 件免費託運 + 7 kg 隨身行李",
+        "兒童餐：2 位兒童的兒童餐（CHML）皆已確認（CONFIRMED）"
+      ],
+      "warnings": [
+        "長榮官方條款提醒：網路購票時刷卡持卡人報到時需攜帶「原購票信用卡」備查，請務必放在隨身皮夾。",
+        "12/22 實際僅能使用上午至午餐時段，最晚須於 14:15 前從梅田出發往關西機場。"
+      ]
+    },
+    {
+      "id": "hotel_westin",
+      "category": "hotel",
+      "status": "confirmed",
+      "title": "飯店 2：大阪威斯汀酒店 The Westin Osaka（連住 3 晚）",
+      "summary": "2 張雙人床・白金會員享 4 人免費早餐與 26F 行政酒廊",
+      "windowText": "2026/12/19（六）15:00 入住 － 2026/12/22（二）12:00 退房",
+      "publicRef": "訂房單已與飯店來信確認（編號詳見 Gmail 或私密版）",
+      "location": {
+        "nameJa": "ウェスティンホテル大阪",
+        "addressJa": "大阪府大阪市北区大淀中1-1-20",
+        "phone": "06-6440-1111",
+        "hours": "入住 15:00 ／ 退房 12:00（退房當日可免費寄放行李）",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Westin+Osaka+1-1-20+Oyodonaka+Kita-ku+Osaka"
+      },
+      "details": [
+        "房型與人數：Guest Room 兩張雙人床（皆 ≥41 m²・兩張 135 cm 床）；已書面確認 2 大 2 小（7 歲、10 歲）同住現有床位不加價。",
+        "白金會員禮遇：4 位登記入住貴賓皆享免費早餐（3F Amadeus）＋ 26F 行政酒廊使用權。",
+        "交通與接駁：免費飯店接駁車往返 JR 大阪站（約 10 分鐘），或經 Grand Green Osaka 步行約 5–7 分鐘至 JR 大阪站（含梅北地下出口）。",
+        "停車費率：飯店地下停車場 ¥1,000／小時、房客 ¥2,000／日（因此 12/19 傍晚還車即可省下 3 晚停車費）。"
+      ],
+      "warnings": [
+        "26F 行政酒廊門禁：12 歲以下兒童僅可入場至每日 18:00，因此 12/19、12/20 行程刻意排在 17:15 左右返抵飯店。"
+      ]
+    },
+    {
+      "id": "onsen_hotel",
+      "category": "hotel",
+      "status": "pending",
+      "title": "飯店 1：伏尾温泉 不死王閣（大阪池田・1 晚・待補訂房編號）",
+      "summary": "已確定入住池田市天然溫泉旅館（免費停車 300 台），距日清杯麵博物館僅 10 分鐘車程；待太太轉寄確認信補齊訂房代號與晚餐入席截止時間。",
+      "windowText": "2026/12/18（五）15:00 入住 － 12/19（六）10:00 退房",
+      "location": {
+        "nameJa": "伏尾温泉 不死王閣",
+        "addressJa": "大阪府池田市伏尾町128-1",
+        "phone": "072-751-3540",
+        "hours": "入住 15:00 ／ 退房 10:00（免費停車 300 台）",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
+      },
+      "details": [
+        "地理位置極佳：位於大阪府池田市（屬北大阪），關西機場開車約 70 分鐘；距離日清杯麵博物館（池田）僅約 10 分鐘、距離萬博紀念公園約 25–30 分鐘。",
+        "旅館設施：天然鐳溫泉大浴場與庭園露天風呂、300 台免費平面停車場。",
+        "收到確認信後補充：房型人數、會席晚餐開餐與最晚入場時間、訂房代號（存入私密版）。"
+      ],
+      "warnings": [
+        "不死王閣會席晚餐常設 17:30–19:00 入席時段，12/18 逛完日清杯麵館務必於 15:25 前出發前往辦理入住。",
+        "不死王閣退房後（12/19 09:15）先玩萬博紀念公園，中午轉往三井 Outlet 大阪門真僅 20–25 分鐘車程，一路順路回威斯汀！"
+      ],
+      "blocks": [
+        "day1_dinner_cutoff",
+        "onsen_booking_ref"
+      ]
+    },
+    {
+      "id": "car_rental",
+      "category": "car_rental",
+      "status": "pending",
+      "title": "租車：關西機場取車 → 梅田／威斯汀附近還車（待轉寄）",
+      "summary": "TBD — 由太太預訂，尚未轉寄確認單；租期 12/18 11:30 – 12/19 傍晚（僅前 2 天自駕）",
+      "windowText": "2026/12/18（五）11:30 KIX 取車 － 2026/12/19（六）建議 17:00 前梅田異地還車",
+      "details": [
+        "收到信件後會立刻補齊：租車品牌、KIX 領車櫃檯（Aeroplaza 或免費接駁巴士）、還車營業所確切地址與打烊時間、車款與安全座椅／ETC 卡配置。"
+      ],
+      "warnings": [
+        "梅田一帶城市門市常於 19:00–20:00 打烊；12/19 Outlet 務必於 15:00 前出發回大阪，先到威斯汀放行李與妻小再單獨還車。",
+        "建議加購 ETC 卡與 NOC（營業損失賠償）保險，12 月若往兵庫／京都山區建議加訂雪胎。"
+      ],
+      "blocks": [
+        "day1_car_pickup",
+        "day2_car_return_cutoff",
+        "etc_snow_tire_check"
+      ]
+    },
+    {
+      "id": "usj_tickets",
+      "category": "theme_park",
+      "status": "pending",
+      "title": "樂園：12/21（一）日本環球影城門票 ＆ 任天堂攻略策略",
+      "summary": "TBD — 確認購票平台、2 大 2 小 1 日門票 QR Code 與是否加購快速通關",
+      "windowText": "2026/12/21（一）官方營業時間 09:00–21:00（聖誕旺季常提前至 08:00–08:30 開門）",
+      "location": {
+        "nameJa": "ユニバーサル・スタジオ・ジャパン",
+        "addressJa": "大阪府大阪市此花区桜島2-1-33",
+        "phone": "0570-20-0606",
+        "hours": "2026/12/21（一）09:00 – 21:00（以官方當日提早入園狀況為準）",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+      },
+      "details": [
+        "無論選擇快速通關或免費整理券，務必於出發前把全部 4 張門票預先登錄在同一支手機的 USJ 官方 App。",
+        "超級任天堂世界（含 5 週年活動＆咚奇剛國度）於聖誕高峰期幾乎全日需區域入場整理券或快速通關保障入場。"
+      ],
+      "warnings": [
+        "12/21 為聖誕當週的週一，人潮預期偏高；需在『加購快速通關』與『07:45 到大門卡位搶免費整理券』之間擇一。"
+      ],
+      "blocks": [
+        "day4_usj_strategy"
+      ]
+    },
+    {
+      "id": "teamlab_tickets",
+      "category": "theme_park",
+      "status": "pending",
+      "title": "夜間展覽：長居公園 teamLab Botanical Garden Osaka（待線上購票）",
+      "summary": "2026 冬季開放 18:00–21:30（最後入場 20:30），12/19–12/21 皆正常營業；從威斯汀搭御堂筋線免轉車 24 分直達長居站。",
+      "windowText": "暫排 2026/12/20（日）19:00 入場（官網購票可於入場日 21:00 前免費改期 3 次）",
+      "location": {
+        "nameJa": "チームラボ ボタニカルガーデン 大阪（長居植物園）",
+        "addressJa": "大阪府大阪市東住吉区長居公園1-23",
+        "phone": "06-6699-5120",
+        "hours": "2026/11/9–2027/1/31 18:00 – 21:30（最後入場 20:30）",
+        "closedDay": "2026 年 12 月僅 12/14（一）公休，12/18–12/22 全部正常開放",
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka"
+      },
+      "details": [
+        "官網動態票價（預購比現場省 ¥200 且免排隊）：大人約 ¥2,000–¥2,200、小中學生 ¥600–¥700、未就學免費。",
+        "改期彈性極高：於 teamLab 官方票務網站購票後，最多可免費變更入場日期與時段 3 次（至預定日 21:00 止）；如 12/20 遇強風大雨或 12/19 傍晚體力很好也可彈性互調。",
+        "交通極順：從梅田搭大阪 Metro 御堂筋線一車直達「長居站」（約 24 分 ¥290），3 號出口穿過長居公園步行約 10 分即抵。"
+      ],
+      "warnings": [
+        "禁穿規則：園內嚴禁兒童穿著「發光鞋／亮燈運動鞋」、閃光手環或螢光棒；且禁止飲食與攜帶超過 50cm 行李（可飲水）。",
+        "長居植物園夜間為全戶外暗路＋砂石步道，12 月夜間氣溫低，務必讓兩位小孩穿防滑球鞋與防風羽絨衣＋帶暖暖包。"
+      ],
+      "blocks": [
+        "day3_teamlab_entry"
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "id": "dep_onsen_to_outlet",
+      "upstreamBookingId": "onsen_hotel",
+      "status": "pending",
+      "title": "不死王閣確認單待補：訂房編號 ＆ 晚餐實際入席時段（地區路線已鎖定）",
+      "impacts": [
+        "地理位置已確認在池田市伏尾町：已排定 12/18 順路去「日清杯麵博物館大阪池田」＋ 12/19「萬博紀念公園 → 三井 Outlet 大阪門真」",
+        "待確認不死王閣實際訂房代號、會席晚餐開飯截止時間（通常 17:30–19:00）與退房手續（10:00）"
+      ],
+      "actionWhenEmailArrives": "將太太轉寄的不死王閣確認信貼給我，我會立刻把訂房代號與正確用餐時間填入並重推網址。"
+    },
+    {
+      "id": "dep_car_return",
+      "upstreamBookingId": "car_rental",
+      "status": "pending",
+      "title": "租車公司與梅田還車營業所 → 鎖定 12/18 取車與 12/19 最後還車時間",
+      "impacts": [
+        "確認 KIX T1 入境後是步行至 Aeroplaza 櫃檯還是搭接駁車",
+        "鎖定 12/19 梅田門市確切地址、最後收車時間（若過晚需改日還將多付租車與威斯汀 ¥2,000/日停車費）",
+        "確認兒童安全座椅數量（7 歲建議增高墊）、ETC 卡與雪胎配備"
+      ],
+      "actionWhenEmailArrives": "將租車確認信轉寄給我，我會補充還車門市 Map 導航連結、更新截止檢查，重跑驗證腳本並發布更新。"
+    },
+    {
+      "id": "dep_usj_strategy",
+      "upstreamBookingId": "usj_tickets",
+      "status": "pending",
+      "title": "12/21 USJ 快速通關與門票決定 → 鎖定當天起床與早餐動線",
+      "impacts": [
+        "購買 Express Pass：可享威斯汀 07:30 豐盛早餐後 08:25 出發",
+        "不買 Express Pass：建議 07:15 出發、07:45 排隊搶官方 App 第一批任天堂免費整理券"
+      ],
+      "actionWhenEmailArrives": "選定方案並訂好門票後告訴我，我會把對應時段（如 Express 指定入場時間）與 QR 檢查表更新進 12/21 頁面與行程 `.ics`。"
+    },
+    {
+      "id": "dep_teamlab",
+      "upstreamBookingId": "teamlab_tickets",
+      "status": "pending",
+      "title": "12/20（日）長居公園 teamLab 入場時段購票（建議選官網 19:00 場）",
+      "impacts": [
+        "建議直接於 teamLab 官方網站預訂（比現場便宜 ¥200，且最多可免費改期 3 次）",
+        "若孩子 12/20 下午提早沒電或遇雨警報，可在網頁將「12/20 晚上」一鍵切換為「B 梅田晚餐早休」並於線上改期門票"
+      ],
+      "actionWhenEmailArrives": "在官網選好 19:00 場次並完成購票後將確認信寄給我（或直接告訴我時段），我會加入私密版與行事曆。"
+    }
+  ],
+  "optionGroups": {
+    "day1_afternoon": {
+      "id": "day1_afternoon",
+      "dayDate": "2026-12-18",
+      "title": "12/18（五）下午去溫泉前動線（杯麵博物館 vs 直奔休息）",
+      "subtitle": "日清杯麵博物館與不死王閣同在池田市、相距僅 10 分鐘車程！兩者自駕串連不用像搭電車多花 1 小時。",
+      "defaultOptionId": "d1_cupnoodles",
+      "options": [
+        {
+          "id": "d1_cupnoodles",
+          "label": "方案 A：順路先玩「日清杯麵博物館 大阪池田」（距飯店 10 分・最順路）",
+          "shortLabel": "A 順路玩杯麵",
+          "badge": "距飯店10分・週五人少",
+          "recommendedFor": "12/18 中午領車吃完熱食後，小孩精神還夠；利用週五下午少人時段一次解鎖兩位小孩最期待的 DIY 杯麵，還幫 12/19–20 騰出完整時間！",
+          "summary": "館方免費入館！14:00 抵達親手彩繪泡麵杯＋挑選 4 種配料封膜（¥500/杯），15:25 驅車僅 10–15 分直接入住伏尾温泉不死王閣。",
+          "transitSummary": "KIX 周邊 →（阪神高速灣岸線轉池田線約 70–75 分）池田杯麵館 →（國道173/縣道約 10–15 分）不死王閣",
+          "costEstimate": "免費入館・DIY 我的合味道杯麵 ¥500/杯 × 4 = ¥2,000（周邊投幣停車場約 ¥400–¥600）",
+          "rainFallback": "杯麵博物館為全室內空調場館；若小孩班機補眠不足或想直接泡湯，現場切回方案 B 直奔不死王閣即可。",
+          "exitTransitMinutes": 15,
+          "exitNote": "從杯麵博物館開車北上僅約 10–15 分鐘直達伏尾温泉 不死王閣（停車場免費）。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d1_cupnoodles",
+              "startTime": "14:00",
+              "endTime": "15:25",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 75,
+              "transitMode": "car",
+              "transitNote": "從關西機場周邊／高速休息站走阪神高速灣岸線→4 號/11 號池田線「池田出口」直達（約 70–75 分）",
+              "title": "日清杯麵博物館 大阪池田（週五開館・DIY 我的合味道工廠）",
+              "status": "planned",
+              "category": "activity",
+              "summary": "營業時間 09:30–16:30（最後入館 15:30・週二公休）；帶 7 歲與 10 歲小孩親手畫泡麵杯身、選湯頭與 4 款配料並用空氣包帶回台灣！",
+              "tips": [
+                "週五下午現場排「我的合味道工廠（My CUPNOODLES）」通常比週末快非常多；現場投幣購杯（¥500），不需搶二樓雞湯拉麵揉麵預約。",
+                "博物館無大型專屬遊客車位，開車建議停對面或旁邊巷內投幣停車場（滿壽美町停車場，約 ¥200–300/小時）。"
+              ],
+              "rainFallback": "100% 全室內場館；若當天孩子疲倦亦可改明天 09:30（方案 B）再來。",
+              "place": {
+                "nameJa": "カップヌードルミュージアム 大阪池田",
+                "addressJa": "大阪府池田市満寿美町8-25",
+                "phone": "072-752-3484",
+                "hours": "09:30 – 16:30（最後入館 15:30）",
+                "closedDay": "每週二公休（12/18 週五、12/19 週六、12/20 週日皆正常開館）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
+              }
+            }
+          ]
+        },
+        {
+          "id": "d1_direct_onsen",
+          "label": "方案 B：領車吃飽後直奔不死王閣（15:00 入住早泡湯・早起備案）",
+          "shortLabel": "B 直奔溫泉",
+          "badge": "早起小孩優先補眠",
+          "recommendedFor": "清晨搭紅眼虎航後 7 歲或 10 歲小孩需要提早進旅館午睡休息時使用；杯麵博物館可延至 12/19 上午 09:30 開館玩",
+          "summary": "吃完熱食午餐後放慢車速開往池田山谷，15:30 準時 Check-in 不死王閣先午睡再泡溫泉，徹底養足精神。",
+          "transitSummary": "KIX 周邊 →（阪神高速約 75–80 分）伏尾温泉 不死王閣",
+          "costEstimate": "旅館 300 台免費平面停車",
+          "rainFallback": "直接進溫泉旅館吹暖氣與泡室內大浴場，0 戶外淋雨。",
+          "exitTransitMinutes": 0,
+          "exitNote": "15:30 已在伏尾温泉 不死王閣停車場停妥準備入住。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d1_drive_direct",
+              "startTime": "14:05",
+              "endTime": "15:30",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 80,
+              "transitMode": "car",
+              "transitNote": "KIX 周邊直上阪神高速往池田伏尾町（約 75–80 分，車程寬鬆不趕路）",
+              "title": "自駕直奔伏尾温泉 不死王閣（15:00 起可辦理入住）",
+              "status": "planned",
+              "category": "car",
+              "summary": "先在車上讓小孩小睡一覺，15:30 直接把車停進不死王閣免費停車場、慢步進館休息泡湯；杯麵館改排明天 12/19 09:30。",
+              "tips": [
+                "汽車導航可直接輸入不死王閣電話「072-751-3540」最方便定位。"
+              ],
+              "place": {
+                "nameJa": "伏尾温泉 不死王閣",
+                "addressJa": "大阪府池田市伏尾町128-1",
+                "phone": "072-751-3540",
+                "hours": "入住 15:00 ／ 退房 10:00（免費停車 300 台）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "day2_morning": {
+      "id": "day2_morning",
+      "dayDate": "2026-12-19",
+      "title": "12/19（六）上午離開不死王閣後（萬博公園 vs 補逛杯麵館）",
+      "subtitle": "從不死王閣出發走國道／中國自動車道約 25–30 分即達萬博紀念公園；若昨天 12/18 沒去杯麵館也可趁早玩完再往萬博！",
+      "defaultOptionId": "d2_expo_first",
+      "options": [
+        {
+          "id": "d2_expo_first",
+          "label": "方案 A：不死王閣 → 萬博紀念公園（太陽之塔＋EXPOCITY 午餐・照你需求最順）",
+          "shortLabel": "A 萬博公園",
+          "badge": "照需求・小孩免費",
+          "recommendedFor": "昨天 12/18 已順利完成日清杯麵博物館；今天從從容容退房後直接來萬博紀念公園＋EXPOCITY 吃午餐，下午順路去門真 Outlet！",
+          "summary": "萬博紀念公園自 2026/4/1 起小中學生入園免費（大人 ¥450）！帶孩子拍太陽之塔、逛自然文化園跟超長滾輪溜滑梯，中午步行 5 分到隔壁 LaLaport EXPOCITY 吃飯。",
+          "transitSummary": "不死王閣 →（車程約 25–30 分）萬博紀念公園東／中央停車場 →（步行）EXPOCITY 午餐",
+          "costEstimate": "入園費大人 ¥450 × 2 ＋ 國小生免費 = ¥900（另加公園停車費假日 ¥1,300 起或停 EXPOCITY 享消費折抵）",
+          "rainFallback": "遇冷雨直接改停一旁的 LaLaport EXPOCITY 室內大型停車場，逛商場＆全室內互動館 NIFREL 零淋雨。",
+          "exitTransitMinutes": 0,
+          "exitNote": "12:55 於 EXPOCITY 午餐完畢取車出發前往下午的 Outlet（開往三井門真僅 20–25 分）。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d2_expo_park",
+              "startTime": "09:45",
+              "endTime": "11:50",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 30,
+              "transitMode": "car",
+              "transitNote": "09:15 離開不死王閣 → 走國道 171 / 中國吹田方向約 25–30 分抵達萬博紀念公園",
+              "title": "萬博紀念公園（自然文化園・太陽之塔・大型親子溜滑梯）",
+              "status": "planned",
+              "category": "park",
+              "summary": "2026/4/1 起改為大人 ¥450、小中學生免費！先拍地標太陽之塔，帶孩子玩東廣場附近的「やったねの木」大型超長溜滑梯與夢之池區。",
+              "tips": [
+                "如果中午還要逛 EXPOCITY，建議車直接停「EXPOCITY 立體停車場」（週六前 1–2 小時常有消費折抵優惠，比公園停車場省），再過天橋步行 5 分進萬博公園！",
+                "想進入太陽之塔「內部參觀」（¥780/高中生以下免費），須事先於官網預約指定時段；戶外拍照＋園區遊戲區免預約。"
+              ],
+              "rainFallback": "直接改停進 LaLaport EXPOCITY 室內購物中心＆NIFREL 活生生博物館。",
+              "place": {
+                "nameJa": "万博記念公園（太陽の塔・自然文化園）",
+                "addressJa": "大阪府吹田市千里万博公園1-1",
+                "phone": "06-6877-7387",
+                "hours": "09:30 – 17:00（最終入園 16:30）",
+                "closedDay": "每週三公休（12/19 週六正常開放）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d2_expo_lunch",
+              "startTime": "11:55",
+              "endTime": "12:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "出萬博紀念公園中央口過天橋步行 3–5 分即達 LaLaport EXPOCITY",
+              "title": "LaLaport EXPOCITY 室內美食街／主題餐廳午餐",
+              "status": "planned",
+              "category": "meal",
+              "summary": "3F Food Pavilion 美食街選擇極多（章魚燒、神座拉麵、豬排、迴轉壽司），還有「鋼彈立像」可順便帶孩子拍照，室內吹暖氣休息再往 Outlet。",
+              "place": {
+                "nameJa": "ららぽーとEXPOCITY",
+                "addressJa": "大阪府吹田市千里万博公園2-1",
+                "phone": "06-6170-5590",
+                "hours": "10:00 – 20:00（餐廳至 21:00）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LaLaport+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka"
+              }
+            }
+          ]
+        },
+        {
+          "id": "d2_cupnoodles_expo",
+          "label": "方案 B：09:30 先補玩杯麵館 ＋ 11:15 萬博公園太陽之塔速遊（昨天沒去杯麵適用）",
+          "shortLabel": "B 杯麵＋萬博",
+          "badge": "12/18 沒去杯麵補排",
+          "recommendedFor": "若 12/18 抵達選擇直奔不死王閣休息沒去杯麵館，可趁退房後 09:30 開館一早進杯麵館 DIY，再去萬博公園拍太陽之塔＋吃飯",
+          "summary": "09:30 準時開館進杯麵館搶頭香完成 DIY，10:45 開往萬博公園拍太陽之塔＆小孩放電 1 小時，12:00 EXPOCITY 吃飯。",
+          "transitSummary": "不死王閣 →（10–15 分）池田杯麵館 →（25–30 分）萬博紀念公園 ＆ EXPOCITY",
+          "costEstimate": "杯麵 DIY ¥500/杯 × 4 ＋ 萬博公園大人 ¥450 × 2（兒童免費）",
+          "rainFallback": "下午直接切至全室內「三井 Outlet 大阪門真」或留 EXPOCITY 逛街。",
+          "exitTransitMinutes": 0,
+          "exitNote": "12:55 午餐後可直接往三井 Outlet 大阪門真出發。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d2_cupnoodles_am",
+              "startTime": "09:30",
+              "endTime": "10:45",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 15,
+              "transitMode": "car",
+              "transitNote": "從不死王閣往池田車站南下僅約 10–15 分鐘直達杯麵館",
+              "title": "日清杯麵博物館 大阪池田（09:30 開館第一批 DIY・補排專用）",
+              "status": "planned",
+              "category": "activity",
+              "summary": "週六建議 09:30 開門就入場做 My CUPNOODLES（75 分鐘充裕完成＋拍照買紀念品）。",
+              "place": {
+                "nameJa": "カップヌードルミュージアム 大阪池田",
+                "addressJa": "大阪府池田市満寿美町8-25",
+                "phone": "072-752-3484",
+                "hours": "09:30 – 16:30",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d2_expo_quick",
+              "startTime": "11:15",
+              "endTime": "12:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 30,
+              "transitMode": "car",
+              "transitNote": "從池田走國道 171／中央環狀線約 25–30 分抵萬博紀念公園",
+              "title": "萬博紀念公園（太陽之塔廣場拍照）＋ EXPOCITY 午餐",
+              "status": "planned",
+              "category": "park",
+              "summary": "拍太陽之塔正背面＋自然文化園快閃散步，約 12:00 進 LaLaport EXPOCITY 吃午餐。",
+              "place": {
+                "nameJa": "万博記念公園（太陽の塔・自然文化園）",
+                "addressJa": "大阪府吹田市千里万博公園1-1",
+                "phone": "06-6877-7387",
+                "hours": "09:30 – 17:00",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "day2_outlet": {
+      "id": "day2_outlet",
+      "dayDate": "2026-12-19",
+      "title": "12/19 午後 Outlet 分支（萬博出發・15:55 抵威斯汀卸行李）",
+      "subtitle": "從萬博紀念公園出發，最順路首選為沿中央環狀線南下僅 20–25 分的「三井 Outlet 大阪門真」（全室內不怕冷！），皆嚴格控制 15:55 到威斯汀＆趕上還車與 26F 酒廊。",
+      "defaultOptionId": "branch_kadoma",
+      "options": [
+        {
+          "id": "branch_kadoma",
+          "label": "分支 A：三井 Outlet 大阪門真 & LaLaport（萬博直通 20 分・全室內最推）",
+          "shortLabel": "A 大阪門真",
+          "badge": "距萬博20分・全室內",
+          "recommendedFor": "離開萬博紀念公園往南直開中央環狀線只要 20 分！全館有空調不受冬天冷風下雨影響，且回梅田威斯汀只要 35–40 分最不趕車。",
+          "summary": "Mitsui Outlet Park（2F）與 LaLaport 門真（1F・3F）雙合體約 250 店；13:20–15:15 連逛近 2 小時後順路走阪神高速回威斯汀卸行李與還車。",
+          "transitSummary": "萬博／EXPOCITY →（中央環狀線南下約 20–25 分）門真 Outlet →（阪神高速約 35–40 分）大阪威斯汀",
+          "costEstimate": "近畿／阪神高速過路費約 ¥900–¥1,300",
+          "rainFallback": "100% 全室內商場，寒流雨天零影響。",
+          "exitTransitMinutes": 40,
+          "exitNote": "15:15 準時由門真出發回威斯汀，約 35–40 分即可抵達大廳卸行李（15:55）。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d2_kadoma",
+              "startTime": "13:20",
+              "endTime": "15:15",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 25,
+              "transitMode": "car",
+              "transitNote": "從萬博／EXPOCITY 沿府道中央環狀線直南下門真約 20–25 分（距離僅約 13 km）",
+              "title": "三井 Outlet 大阪門真 & LaLaport 門真購物（距萬博超近）",
+              "status": "planned",
+              "category": "shopping",
+              "summary": "營業時間 10:00–21:00；2F 集結運動與精品 Outlet，1F 有黑門市場美食街與超市，戰利品直接塞後車廂！",
+              "tips": [
+                "週六下午車潮較多，建議 15:10 去取車、15:15 準時駛上高速回梅田威斯汀。"
+              ],
+              "rainFallback": "全室內冷暖氣購物中心，完全不怕下雨。",
+              "place": {
+                "nameJa": "三井アウトレットパーク 大阪門真・ららぽーと門真",
+                "addressJa": "大阪府門真市松生町1-11",
+                "phone": "06-6780-9100",
+                "hours": "10:00 – 21:00",
+                "closedDay": "不定休",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui+Outlet+Park+Osaka+Kadoma+1-11+Matsuocho+Kadoma"
+              }
+            }
+          ]
+        },
+        {
+          "id": "branch_kobe_sanda",
+          "label": "分支 B：神戶三田 Premium Outlets（規模最大・須抓緊回程時間）",
+          "shortLabel": "B 神戶三田",
+          "badge": "西日本最大・較趕",
+          "recommendedFor": "特別想逛西日本最大 210 店室外 Outlet 園區（注意：從萬博往北西需 40–45 分，加上回梅田 65 分，建議 14:50 必出發）",
+          "summary": "有空橋直連 AEON Mall 神戶北與 LEGO／Nike／童裝品牌，免費停車；但這趟走萬博線再轉神戶三田合計會比門真多花約 45 分行車。",
+          "transitSummary": "萬博／EXPOCITY →（中國道約 40–45 分）神戶三田 →（中國・阪神高速約 60–65 分）大阪威斯汀",
+          "costEstimate": "往返高速公路過路費約 ¥2,000–¥2,800；Outlet 免費停車",
+          "rainFallback": "經連通天橋改逛全室內 AEON Mall 神戶北。",
+          "exitTransitMinutes": 65,
+          "exitNote": "最晚 14:50 出發往大阪市區，預留 65 分車程於 15:55 抵威斯汀大廳。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d2_kobe_sanda",
+              "startTime": "13:40",
+              "endTime": "14:50",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 45,
+              "transitMode": "car",
+              "transitNote": "從萬博由中國吹田 IC 上中國自動車道往神戶三田約 40–45 分",
+              "title": "神戶三田 Premium Outlets 快閃血拼（14:50 準時上車回城）",
+              "status": "planned",
+              "category": "shopping",
+              "summary": "營業時間 10:00–20:00；挑重點品牌快逛 70 分鐘後立即上高速回大阪，避免趕不上梅田還車。",
+              "tips": [
+                "山區冬日氣溫比市區低 2–3°C，注意幫孩子防風。"
+              ],
+              "rainFallback": "經空橋走進全室內 AEON Mall 神戶北。",
+              "place": {
+                "nameJa": "神戸三田プレミアム・アウトレット",
+                "addressJa": "兵庫県神戸市北区上津台7-3",
+                "phone": "078-983-3450",
+                "hours": "10:00 – 20:00",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe-Sanda+Premium+Outlets+7-3+Kozudai+Kita-ku+Kobe"
+              }
+            }
+          ]
+        },
+        {
+          "id": "branch_expocity_only",
+          "label": "分支 C：免換車地點！午後續逛 LaLaport EXPOCITY ＆ NIFREL 水生館",
+          "shortLabel": "C 續逛 EXPOCITY",
+          "badge": "免移動・親子最強",
+          "recommendedFor": "如果午飯後不想再趕車換點、或小孩還想看海遊館姊妹館「NIFREL」跟大摩天輪，直接原地玩滿到 15:15 回威斯汀！",
+          "summary": "EXPOCITY 本身就是約 300 間店的大型商場（含童裝、運動、大摩天輪 Redhorse Osaka Wheel 與全室內 NIFREL 活生生博物館），全程免再開車找車位。",
+          "transitSummary": "原地不動直接逛 EXPOCITY →（新御堂／阪神高速約 35–40 分）大阪威斯汀",
+          "costEstimate": "NIFREL 大人 ¥2,200・小學生 ¥1,100；商場逛街享停車折抵",
+          "rainFallback": "全室內 NIFREL 與 LaLaport 百貨，遇雨 0 影響。",
+          "exitTransitMinutes": 40,
+          "exitNote": "15:15 從 EXPOCITY 出發沿新御堂筋南下梅田，約 35–40 分抵達威斯汀（15:55）。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d2_expocity_pm",
+              "startTime": "13:05",
+              "endTime": "15:15",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 10,
+              "transitMode": "walk",
+              "transitNote": "已在 EXPOCITY 館內，免重新取車停車",
+              "title": "LaLaport EXPOCITY 逛街 ＆ NIFREL 互動水生動物園",
+              "status": "planned",
+              "category": "activity",
+              "summary": "帶孩子近距離看白老虎、迷你河馬、水豚放養區與光影球廳「WONDER MOMENTS」（全程室內約 1.5–2 小時），買完東西輕鬆開回飯店。",
+              "place": {
+                "nameJa": "NIFREL（ニフレル／EXPOCITY内）",
+                "addressJa": "大阪府吹田市千里万博公園2-1",
+                "phone": "0570-022060",
+                "hours": "週六日 09:30 – 19:00（最終入館 18:00）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NIFREL+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "day3_plan": {
+      "id": "day3_plan",
+      "dayDate": "2026-12-20",
+      "title": "12/20（日）白天大阪市區玩法（全程大眾運輸・無租車）",
+      "subtitle": "白天輕鬆玩法皆規劃在 16:30 返抵威斯汀 26F 酒廊充電，讓兩位小孩傍晚暖身後再去長居公園看夜間 teamLab！",
+      "defaultOptionId": "opt_kaiyukan",
+      "options": [
+        {
+          "id": "opt_kaiyukan",
+          "label": "方案 A：海遊館 ＋ 天保山港灣區（親子接受度最高・全室內主力）",
+          "shortLabel": "A 海遊館",
+          "badge": "7/10 歲首推",
+          "recommendedFor": "想兼顧震撼看鯨鯊、室內舒適度，且為隔天 USJ 保留腿力",
+          "summary": "早上逛全球最大級海遊館看鯨鯊與企鵝，中午天保山美食橫丁吃蛋包飯，下午視天氣選摩天輪或室內樂高樂園。",
+          "transitSummary": "地鐵御堂筋線 梅田→本町 轉 中央線→大阪港（全程約 30 分，大人 ¥290／兒童 ¥150）",
+          "costEstimate": "海遊館大人 ¥2,700・小學生 ¥1,400 ＋ 地鐵來回約 ¥2,000（全家）",
+          "rainFallback": "海遊館＋天保山 Marketplace＋樂高樂園探索中心全為室內連通，下雨 0 影響。",
+          "exitTransitMinutes": 35,
+          "exitNote": "15:50 從大阪港站搭中央線轉御堂筋線回梅田（約 35 分），16:30 抵威斯汀酒廊＋換保暖衣物。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d3_kaiyukan_aquarium",
+              "startTime": "09:50",
+              "endTime": "12:30",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 35,
+              "transitMode": "metro",
+              "transitNote": "威斯汀步行/接駁至梅田 → 地鐵御堂筋線（本町轉中央線）至大阪港站 1 號出口步行 5 分（約 35 分）",
+              "title": "大阪海遊館 Osaka Aquarium Kaiyukan（週日 09:30 開館）",
+              "status": "planned",
+              "category": "activity",
+              "summary": "從 8 樓螺旋緩步往下逛完太平洋鯨鯊巨型水槽（約 2 小時）；建議提前官網預約 10:00 入場時段免現場排隊。",
+              "tips": [
+                "海遊館入口在天保山港灣村 3F，推嬰兒車／步行皆為無障礙緩坡。",
+                "週日開館時間 09:30–20:00（最終入館 19:00）。"
+              ],
+              "rainFallback": "全室內恆溫水族館。",
+              "place": {
+                "nameJa": "海遊館",
+                "addressJa": "大阪府大阪市港区海岸通1-1-10",
+                "phone": "06-6576-5501",
+                "hours": "週六日 09:30 – 20:00（週一至週五 10:30 – 20:00）",
+                "closedDay": "不定休（2026/12/20 正常營業）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+1-1-10+Kaigandori+Minato-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_kaiyukan_lunch",
+              "startTime": "12:35",
+              "endTime": "14:00",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "海遊館旁步行 2 分鐘即達天保山 Marketplace",
+              "title": "天保山 Marketplace「浪花美食橫丁」午餐",
+              "status": "planned",
+              "category": "meal",
+              "summary": "昭和風室內美食巷弄，有元祖北極星蛋包飯、自由軒咖哩與章魚燒，一家四口不用等大餐廳。",
+              "tips": [
+                "12:30 過後美食街較擠，若海遊館逛較快可 12:10 先入座。"
+              ],
+              "place": {
+                "nameJa": "天保山マーケットプレース（なにわ食いしんぼ横丁）",
+                "addressJa": "大阪府大阪市港区海岸通1-1-10",
+                "phone": "06-6576-5501",
+                "hours": "11:00 – 20:00（餐廳至 21:00）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempozan+Marketplace+1-1-10+Kaigandori+Minato-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_tempozan_pm",
+              "startTime": "14:05",
+              "endTime": "15:50",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "同棟 Marketplace 3F 或出入口旁",
+              "title": "樂高樂園探索中心 OSAKA ／ 天保山大摩天輪",
+              "status": "planned",
+              "category": "activity",
+              "summary": "兩位孩子 7 歲＆10 歲剛好在樂高積木與 4D 電影最愛年齡段（注意：大人須與兒童同行才可入場）；好天氣也可搭大摩天輪看大阪港。",
+              "tips": [
+                "小孩若想為隔天 USJ 省腿力，15:45 即可搭地鐵回威斯汀泡澡或睡午覺。"
+              ],
+              "rainFallback": "樂高樂園探索中心全室內（10:00–18:00），下雨不必換景點。",
+              "place": {
+                "nameJa": "レゴランド・ディスカバリー・センター大阪",
+                "addressJa": "大阪府大阪市港区海岸通1-1-10 天保山マーケットプレース3F",
+                "phone": "0800-100-5346",
+                "hours": "10:00 – 18:00（平日至 18:00，假日依官網）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LEGOLAND+Discovery+Center+Osaka+Tempozan"
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_castle_namba",
+          "label": "方案 B：大阪城天守閣 ＋ 心齋橋／道頓堀吃逛線（經典地標）",
+          "shortLabel": "B 大阪城",
+          "badge": "地標美食一次收",
+          "recommendedFor": "首次來大阪必拍大阪城＆固力果跑跑人看板、想大啖大阪街頭美食",
+          "summary": "上午參觀大阪城天守閣，下午轉戰心齋橋 PARCO／大丸＋道頓堀吃章魚燒、逛商店街，行程充實但步行量較多。",
+          "transitSummary": "JR 環狀線 大阪→大阪城公園（10 分 ¥180）→ 地鐵長堀鶴見綠地線→心齋橋 → 御堂筋線 難波→梅田（9 分 ¥240）",
+          "costEstimate": "天守閣大人 ¥1,200・國中以下免費 ＋ 地鐵 JR 約 ¥2,200（全家）",
+          "rainFallback": "遇雨略過戶外城堡公園與觀光船，直接走心齋橋筋／道頓堀有頂棚商店街＋PARCO 6F 角色街（全室內）。",
+          "exitTransitMinutes": 30,
+          "exitNote": "15:55 從難波／心齋橋搭御堂筋線直達梅田（約 30 分），16:30 抵威斯汀休息換衣。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d3_osaka_castle",
+              "startTime": "09:35",
+              "endTime": "11:45",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 25,
+              "transitMode": "jr",
+              "transitNote": "威斯汀至 JR 大阪站（約 10 分）→ JR 環狀線外回至「大阪城公園站」（約 10 分，¥180/人）",
+              "title": "大阪城公園 ＆ 天守閣（小孩免費參觀）",
+              "status": "planned",
+              "category": "activity",
+              "summary": "天守閣 09:00–18:00 開放，國中以下免費；園內可搭遊園小火車（ロードトレイン）省下小孩走進城牆的體力。",
+              "tips": [
+                "先從天守閣 8F 展望台俯瞰大阪市景，再逐層往下逛歷史館。",
+                "若天冷或飄雨，直接改搭地鐵前往心齋橋提前開逛室內樓層。"
+              ],
+              "rainFallback": "跳過天守閣直接前往心齋橋商店街／PARCO 全室內逛街。",
+              "place": {
+                "nameJa": "大阪城天守閣",
+                "addressJa": "大阪府大阪市中央区大阪城1-1",
+                "phone": "06-6941-3044",
+                "hours": "09:00 – 18:00（最終入館 17:30）",
+                "closedDay": "12/28–1/1",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Castle+1-1+Osakajo+Chuo-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_dotonbori_lunch",
+              "startTime": "12:15",
+              "endTime": "13:45",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 25,
+              "transitMode": "metro",
+              "transitNote": "步行至「大阪商務園區站」搭地鐵長堀鶴見綠地線直達「心齋橋站」（約 15 分）",
+              "title": "道頓堀・心齋橋午餐 ＆ 固力果看板打卡",
+              "status": "planned",
+              "category": "meal",
+              "summary": "道頓堀章魚燒、金龍拉麵、千房大阪燒或大丸心齋橋美食街；順便跟戎橋跑跑人合照。",
+              "tips": [
+                "週日午後道頓堀行人多，大人一前一後看緊 7 歲＆10 歲小孩，並善用大丸百貨／PARCO 廁所。"
+              ],
+              "place": {
+                "nameJa": "道頓堀（グリコサイン・戎橋）",
+                "addressJa": "大阪府大阪市中央区道頓堀1丁目",
+                "hours": "商店街全天開放，各餐廳多為 11:00 – 22:00",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dotonbori+Glico+Sign+Chuo-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_shinsaibashi_pm",
+              "startTime": "13:50",
+              "endTime": "15:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "戎橋步行 3–5 分進心齋橋 PARCO／大丸",
+              "title": "道頓堀水上觀光船 OR 心齋橋 PARCO 角色樓層",
+              "status": "planned",
+              "category": "activity",
+              "summary": "天氣好可搭 20 分鐘道頓堀觀光船（大人 ¥2,000／小人較優惠）；想逛街推薦心齋橋 PARCO 6F（寶可夢中心 DX、蠟筆小新、吉卜力、LEGO）。",
+              "tips": [
+                "16:10 前於難波站或心齋橋站搭御堂筋線回梅田，確保 17:00 趕上威斯汀酒廊兒童時段。"
+              ],
+              "rainFallback": "心齋橋筋有整條拱廊遮雨，直上 PARCO／大丸百貨全程室內。",
+              "place": {
+                "nameJa": "心斎橋PARCO",
+                "addressJa": "大阪府大阪市中央区心斎橋筋1-8-3",
+                "phone": "06-7711-7400",
+                "hours": "10:00 – 20:00（餐廳至 21:00）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shinsaibashi+PARCO+1-8-3+Shinsaibashisuji+Osaka"
+              }
+            }
+          ]
+        },
+        {
+          "id": "opt_kids_indoor",
+          "label": "方案 C：Kids Plaza 大阪兒童樂園 ＋ 天神橋筋（若已玩過杯麵館則下午改逛梅田 LUCUA）",
+          "shortLabel": "C 兒童樂園",
+          "badge": "小孩最嗨手作",
+          "recommendedFor": "希望讓 7/10 歲小孩徹底玩互動科學設施＋親手做獨一無二泡麵（注意杯麵館週二公休，只有週日可排！）",
+          "summary": "上午 Kids Plaza 全室內瘋玩、天神橋筋商店街吃午餐；若 12/18 已去過杯麵博物館，下午直接改回 JR 大阪站 LUCUA SOUTH 或提早回威斯汀午睡備戰夜間 teamLab！",
+          "transitSummary": "JR 環狀線 大阪→天滿（2 分 ¥150）→ 阪急寶塚線 梅田→池田（20 分 ¥280）",
+          "costEstimate": "Kids Plaza 大人 ¥1,400・小學生 ¥800 ＋ 杯麵館免費入館（DIY ¥500/杯）",
+          "rainFallback": "Kids Plaza 全室內＋天神橋筋有頂棚，下午若不想再出遠門可改成梅田站 LUCUA SOUTH 10–13F（任天堂＋寶可夢中心），全程室內 0 淋雨。",
+          "exitTransitMinutes": 35,
+          "exitNote": "15:50 返程搭車回梅田（約 35 分），16:30 抵威斯汀酒廊充電。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d3_kids_plaza",
+              "startTime": "09:35",
+              "endTime": "12:00",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 25,
+              "transitMode": "jr",
+              "transitNote": "威斯汀至 JR 大阪站 → 環狀線 1 站至「天滿站」（2 分，¥150）步行 3 分；或地鐵谷町線中崎町/扇町站 2 號出口直達",
+              "title": "Kids Plaza Osaka（大阪兒童樂園・週日 09:30 開館）",
+              "status": "planned",
+              "category": "activity",
+              "summary": "全室內科學體驗＋兒童城市角色扮演（郵便局、超市）＋巨型彩色溜滑梯攀爬城，憑票根可同日再入場。",
+              "tips": [
+                "建議 09:30 一開館入場人最少，玩到 12:00 剛好步行 1 分鐘進商店街吃飯。"
+              ],
+              "rainFallback": "100% 室內博物館。",
+              "place": {
+                "nameJa": "キッズプラザ大阪",
+                "addressJa": "大阪府大阪市北区扇町2-1-7",
+                "phone": "06-6311-6601",
+                "hours": "09:30 – 17:00（最終入場 16:15）",
+                "closedDay": "每月第 2、第 3 個週一（12/20 週日及 12/22 週二皆有開！）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kids+Plaza+Osaka+2-1-7+Ogimachi+Kita-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_tenjinbashi_lunch",
+              "startTime": "12:10",
+              "endTime": "13:20",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "出 Kids Plaza 過馬路即為天神橋筋商店街四丁目",
+              "title": "天神橋筋商店街午餐（日本最長有頂棚商店街）",
+              "status": "planned",
+              "category": "meal",
+              "summary": "平價道地大阪烏龍麵、壽司、可樂餅與親子家庭餐廳林立，比道頓堀少一半觀光客排隊時間。",
+              "place": {
+                "nameJa": "天神橋筋商店街（4丁目・扇町周辺）",
+                "addressJa": "大阪府大阪市北区天神橋4丁目",
+                "hours": "各餐廳多為 11:00 – 21:00",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tenjinbashisuji+Shopping+Street+Tenjinbashi+4+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_cupnoodles",
+              "startTime": "13:55",
+              "endTime": "15:50",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 35,
+              "transitMode": "multi",
+              "transitNote": "JR 天滿→大阪（2 分）轉 阪急大阪梅田→池田站（寶塚線急行約 20 分，¥280）步行 5 分",
+              "title": "日清杯麵博物館 大阪池田（週日 09:30–16:30，最後入場 15:30）",
+              "status": "planned",
+              "category": "activity",
+              "summary": "若 12/18 已玩過 DIY 杯麵，本日下午推薦跳過池田車程、直接回梅田逛 LUCUA SOUTH 任天堂＋寶可夢中心或提前回威斯汀睡個好覺！",
+              "tips": [
+                "若上午 Kids Plaza 已放電完畢想輕鬆點，也可直接改回 JR 大阪站 LUCUA SOUTH 逛任天堂大阪，省去 40 分往返車程。"
+              ],
+              "rainFallback": "全室內博物館（或可原地切換成梅田 LUCUA SOUTH）。",
+              "place": {
+                "nameJa": "カップヌードルミュージアム 大阪池田",
+                "addressJa": "大阪府池田市満寿美町8-25",
+                "phone": "072-752-3484",
+                "hours": "09:30 – 16:30（最後入館 15:30）",
+                "closedDay": "每週二公休（若遇國定假日則順延至週三）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "day3_evening": {
+      "id": "day3_evening",
+      "dayDate": "2026-12-20",
+      "title": "12/20（日）晚上行程（長居公園 teamLab vs 梅田早休）",
+      "subtitle": "長居公園 teamLab Botanical Garden Osaka 夜間常設展（冬季 18:00–21:30）搭大阪 Metro 御堂筋線一車直達免轉車！",
+      "defaultOptionId": "d3_teamlab",
+      "options": [
+        {
+          "id": "d3_teamlab",
+          "label": "晚間 A：長居公園「teamLab Botanical Garden Osaka」（冬季夜間光影森林・御堂筋直達）",
+          "shortLabel": "A 長居 teamLab",
+          "badge": "夜間光影・免轉車",
+          "recommendedFor": "達成你指定的長居公園 teamLab 願望清單！下午先在威斯汀酒廊充電並幫小孩多穿羽絨衣，再一車直達看會發光發聲的光影植物園",
+          "summary": "17:40 先在梅田快速吃熱食晚餐，搭紅線御堂筋線 24 分一車直達「長居站」，19:00–20:20 逛遍發光巨蛋群與呼應森林，21:20 前返抵飯店泡澡。",
+          "transitSummary": "梅田站 → 大阪 Metro 御堂筋線（直達免轉車 24 分，大人 ¥290／兒童 ¥150）→ 長居站 3 號出口步行 10 分",
+          "costEstimate": "官網預購電子票：大人 ¥2,000–¥2,200、國小生 ¥600–¥700（合計約 ¥5,200–¥5,800）＋ 地鐵來回",
+          "rainFallback": "teamLab 長居小雨仍開放，但 12 月遇強風大雨帶小孩戶外會極冷；官網電子票在預定日 21:00 前可免費改期 3 次，隨時可切回方案 B「梅田早休」或改排 12/19 晚！",
+          "exitTransitMinutes": 0,
+          "exitNote": "21:20 返抵威斯汀休息，隔天週一早起衝 USJ。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d3_teamlab_dinner",
+              "startTime": "17:40",
+              "endTime": "18:25",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 10,
+              "transitMode": "walk",
+              "transitNote": "17:30 離開威斯汀酒廊步行往大阪站／梅田車站（注意先背上保暖外套、暖暖包）",
+              "title": "梅田站前快速熱食晚餐（teamLab 園內嚴禁飲食，務必先吃飽再入場）",
+              "status": "planned",
+              "category": "meal",
+              "summary": "長居公園園內禁止帶食物或邊走邊吃（僅可飲用有蓋水壺/寶特瓶）；先在梅田阪急三番街／Grand Front 快速吃烏龍麵、拉麵暖胃再上車。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_teamlab_show",
+              "startTime": "19:00",
+              "endTime": "20:20",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 35,
+              "transitMode": "metro",
+              "transitNote": "大阪 Metro 御堂筋線「梅田站」（往中百舌鳥方向）24 分一車直達「長居站」→ 3 號出口穿過長居公園步行約 10 分",
+              "title": "長居公園 teamLab Botanical Garden Osaka（冬季 18:00–21:30）",
+              "status": "pending",
+              "category": "park",
+              "summary": "戶外植物園夜間互動光影展：必拍大池塘「漂浮呼應燈籠」、會隨推觸變色響鈴的「山茶花園呼應小宇宙（巨蛋群）」與風舞光柱（全場約 75–85 分）。",
+              "tips": [
+                "⚠️ 禁穿警告：官方規定禁止穿戴任何「發光鞋、發光手環、螢光棒」，出發前務必檢查兩位小朋友的鞋子！",
+                "園內夜間光線暗且有未鋪裝砂石斜坡，一定要穿防滑好走的球鞋，12 月戶外寒冷建議戴毛帽手套與貼暖暖包。",
+                "強烈建議在 teamLab 官網買電子票（手機存 QR 碼），比現場便宜且最晚可在當日 21:00 前免費改期最多 3 次。"
+              ],
+              "rainFallback": "若當晚遇大雨或發發布大雨特報，直接於官網點選改期並切換成方案 B「梅田晚餐早休」。",
+              "place": {
+                "nameJa": "チームラボ ボタニカルガーデン 大阪（長居植物園）",
+                "addressJa": "大阪府大阪市東住吉区長居公園1-23",
+                "phone": "06-6699-5120",
+                "hours": "冬季（11/9–1/31）18:00 – 21:30（最後入場 20:30）",
+                "closedDay": "2026/12/14 公休，12/20（日）正常開放",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d3_teamlab_return",
+              "startTime": "20:55",
+              "endTime": "21:20",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 35,
+              "transitMode": "metro",
+              "transitNote": "走回 Metro 長居站搭御堂筋線直達梅田站（24 分）＋ 步行回威斯汀",
+              "title": "返抵大阪威斯汀（泡澡・準備隔天 USJ 早出用品）",
+              "status": "planned",
+              "category": "hotel",
+              "summary": "御堂筋線末班車時間充裕免煩惱，回到飯店剛好舒服泡澡早睡，備戰週一環球影城。"
+            }
+          ]
+        },
+        {
+          "id": "d3_umeda_rest",
+          "label": "晚間 B：梅田車站商圈晚餐 ＋ 提早回房休息（下雨／保留 USJ 腿力備案）",
+          "shortLabel": "B 梅田早休",
+          "badge": "雨天／保留體力",
+          "recommendedFor": "若 12/20 下雨、寒流風大，或小孩白天逛完海遊館／Kids Plaza 已經沒電，需要把全部精力留給明天週一環球影城！",
+          "summary": "直接免出遠門，在梅田 Grand Front / LUCUA / Yodobashi 8F 吃飽買好明天早上飯糰後 19:45 回房間早睡。",
+          "transitSummary": "威斯汀 ↔ JR 大阪站商圈（步行約 7–10 分或搭飯店免費接駁車）",
+          "costEstimate": "晚餐預算約 ¥6,000–¥10,000（全家 4 人）",
+          "rainFallback": "全部集中在梅田連通商場內部，暖氣充足 0 吹風淋雨。",
+          "exitTransitMinutes": 0,
+          "exitNote": "提早回房間泡澡，明天 USJ 體力滿格。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d3_umeda_dinner",
+              "startTime": "17:50",
+              "endTime": "19:30",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 15,
+              "transitMode": "walk",
+              "transitNote": "威斯汀步行或搭免費接駁車往梅田 Grand Front / Yodobashi 美食樓層",
+              "title": "梅田車站商圈晚餐 ＋ 採買隔天 USJ 早餐飲料",
+              "status": "planned",
+              "category": "meal",
+              "summary": "推薦在 JR 大阪站 Grand Front / LUCUA 或 Yodobashi 8F 用餐，順便去超商買好明天早上車上吃的點心飲料，19:45 回房休息。"
+            }
+          ]
+        }
+      ]
+    },
+    "day4_usj": {
+      "id": "day4_usj",
+      "dayDate": "2026-12-21",
+      "title": "12/21（一）日本環球影城入園攻略策略（已確定聖誕週 09:00–21:00）",
+      "subtitle": "從威斯汀搭 JR 環狀線＋夢咲線至環球城站只需約 15 分鐘（車資 ¥200）。請依購票是否買 Express Pass 切換當天作戰時間。",
+      "defaultOptionId": "usj_express",
+      "options": [
+        {
+          "id": "usj_express",
+          "label": "攻略 A：購買快速通關 Express Pass（省力保障版）",
+          "shortLabel": "A 快速通關",
+          "badge": "親子體力友好",
+          "recommendedFor": "願意多花預算換取 07:30 從容吃威斯汀早餐、保證進超級任天堂世界且少排 60–120 分隊伍",
+          "summary": "飯店悠閒吃完白金早餐 08:25 出發，直接按 Express 指定時段玩瑪利歐／咚奇剛／哈利波特，保留體力看到晚上聖誕點燈。",
+          "transitSummary": "08:25 步行至 JR 大阪站 → 環狀線／夢咲線至環球城站（約 15 分 ¥200）→ CityWalk 步行 5 分",
+          "costEstimate": "除 1 日門票外，每人約另加 Express Pass 費用（視 4/7 項級距 ¥12,000–¥25,000+/人）",
+          "rainFallback": "園內哈利波特禁忌之旅、瑪利歐賽車、小小兵乘車遊、名偵探柯南 4-D 皆為大型全室內設施，備輕便雨衣即可玩滿。",
+          "exitTransitMinutes": 35,
+          "exitNote": "19:15 離園於 CityWalk 或梅田吃晚餐，搭 JR 回大阪站約 35 分。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d4_exp_bf",
+              "startTime": "07:30",
+              "endTime": "08:15",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "威斯汀 3F 免費白金早餐（從容吃飽再戰）",
+              "status": "planned",
+              "category": "meal",
+              "summary": "因為已有快速通關保底時段，不必 6 點半排大門；吃飽喝足 08:25 走去 JR 大阪站即可。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d4_exp_am",
+              "startTime": "08:50",
+              "endTime": "12:30",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 30,
+              "transitMode": "jr",
+              "transitNote": "步行至 JR 大阪站（1 號月台直通或西九條轉夢咲線）→ 環球城站共約 28–30 分",
+              "title": "入園 ＆ 依 Express 時段玩熱門主題區（瑪利歐／哈利波特）",
+              "status": "planned",
+              "category": "park",
+              "summary": "一早沒排隊到的免費時段也可先用官方 App 補抽第二輪晚間任天堂入場整理券看點燈！",
+              "place": {
+                "nameJa": "ユニバーサル・スタジオ・ジャパン",
+                "addressJa": "大阪府大阪市此花区桜島2-1-33",
+                "phone": "0570-20-0606",
+                "hours": "2026/12/21 官方表定 09:00 – 21:00",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d4_exp_lunch",
+              "startTime": "12:35",
+              "endTime": "13:50",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "園內室內餐廳午餐休息（避開正午排隊尖峰）",
+              "status": "planned",
+              "category": "meal",
+              "summary": "建議 11:30 或 13:00 左右進奇諾比奧咖啡店（須先領手機整理券）或活米村三根掃帚室內吹暖氣休息。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d4_exp_pm",
+              "startTime": "13:50",
+              "endTime": "19:15",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "下午設施・環球奇境兒童區・2026 聖誕特別活動 Joy of Lights",
+              "status": "planned",
+              "category": "park",
+              "summary": "穿插環球奇境室內館（史努比／Elmo 適合 7 歲＆10 歲），傍晚欣賞聖誕點燈後隨時可提早離園。"
+            }
+          ]
+        },
+        {
+          "id": "usj_ropedrop",
+          "label": "攻略 B：早鳥開園衝刺 ＋ App 搶免費整理券版（省預算）",
+          "shortLabel": "B 早鳥搶券",
+          "badge": "0 元快速通關",
+          "recommendedFor": "不加購快速通關，靠提早抵達大門搶第一波免費入場進入超級任天堂世界",
+          "summary": "07:45 前抵達 USJ 大門卡位（12 月常較表定 09:00 提早 30–45 分開門），刷票入園秒用預先綁好 4 張票的 USJ App 抽任天堂整理券！",
+          "transitSummary": "07:10 步行至 JR 大阪站 → 環狀線／夢咲線至環球城站（約 15 分）→ 07:45 抵入口排隊",
+          "costEstimate": "僅需 1 日門票（2 大 2 小），省下 4 張 Express Pass 預算（約省 ¥48,000–¥80,000+）",
+          "rainFallback": "早衝先排室內熱門設施（哈利波特／小小兵／耀西冒險），中午找室內餐廳久坐回血。",
+          "exitTransitMinutes": 35,
+          "exitNote": "19:15 離園搭 JR 回大阪站吃晚餐與休息。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d4_rope_early",
+              "startTime": "06:45",
+              "endTime": "07:10",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "早起快閃出發（便利商店先買飯糰／麵包・⚠️ 前一晚備好 App 綁票）",
+              "status": "planned",
+              "category": "meal",
+              "summary": "威斯汀早餐多半 07:00 才開餐，早鳥衝刺日建議前一晚買好牛奶麵包在房內吃或車上吃。",
+              "tips": [
+                "出發前 1 天務必在 USJ 官方 App 註冊完成「全員 4 張門票 QR Code」，掃閘門進場當下 30 秒內搶整理券才搶得到上午場！"
+              ]
+            },
+            {
+              "kind": "event",
+              "id": "opt_d4_rope_am",
+              "startTime": "07:45",
+              "endTime": "12:15",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 30,
+              "transitMode": "jr",
+              "transitNote": "07:10 離飯店 → JR 大阪站 07:20 左右車次 → 07:40 抵環球城站排入園閘門",
+              "title": "開門放行秒進園！App 抽任天堂整理券 ＋ 直衝第一項大設施",
+              "status": "planned",
+              "category": "park",
+              "summary": "12 月聖誕旺季實際多於 08:15–08:30 提早開門；刷入後立刻搶超級任天堂世界 e-整理券，同時全家直接走去排一個熱門項目。",
+              "place": {
+                "nameJa": "ユニバーサル・スタジオ・ジャパン",
+                "addressJa": "大阪府大阪市此花区桜島2-1-33",
+                "phone": "0570-20-0606",
+                "hours": "2026/12/21 官方表定 09:00 – 21:00（常提前入園）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d4_rope_lunch",
+              "startTime": "12:20",
+              "endTime": "13:45",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "園內室內長休午餐（幫早起的小孩補血）",
+              "status": "planned",
+              "category": "meal",
+              "summary": "早起排隊體力消耗大，中午務必找有冷暖氣與座位的餐廳坐滿 75–85 分鐘。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d4_rope_pm",
+              "startTime": "13:45",
+              "endTime": "19:15",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "任天堂整理券入場 ＋ 環球奇境 ＋ 聖誕燈光秀",
+              "status": "planned",
+              "category": "park",
+              "summary": "12/21（一）排隊體感會比假日稍緩但仍屬旺季，挑小孩最想玩的 2–3 項＋看聖誕表演即可收手。"
+            }
+          ]
+        }
+      ]
+    },
+    "day5_morning": {
+      "id": "day5_morning",
+      "dayDate": "2026-12-22",
+      "title": "12/22（二）上午退房與梅田半日玩法（⚠️ 13:55 必回威斯汀拿行李）",
+      "subtitle": "由於長榮 BR129 18:10 起飛，加上前一天逛完 USJ，今日只排步行／1 站內的梅田活動；已排除週二公休的日清杯麵館。",
+      "defaultOptionId": "day5_lucua",
+      "options": [
+        {
+          "id": "day5_lucua",
+          "label": "方案 A：JR 大阪站 LUCUA SOUTH 角色世界＋美食街（推薦・全室內零壓力）",
+          "shortLabel": "A LUCUA",
+          "badge": "2026 新開幕・全室內",
+          "recommendedFor": "USJ 隔天想睡到自然醒、兩位小孩必衝任天堂＋寶可夢中心＋免走吹風路直吃午餐",
+          "summary": "2026 年 4 月甫於 JR 大阪站南門大樓 10–16F 開幕！10–13F 集結任天堂大阪、寶可夢中心大阪、航海王，14–16F 有 28 家主題餐廳。",
+          "transitSummary": "威斯汀寄放行李後步行或免費接駁 7 分至 JR 大阪站（全連通室內）",
+          "costEstimate": "逛街免費（不含紀念品失手買太多）",
+          "rainFallback": "100% 室內百貨共構，離往機場的 JR 大阪站梅北口與巴士站都在同區。",
+          "exitTransitMinutes": 0,
+          "exitNote": "13:55 已回到威斯汀取行李完畢，準備出發往關西機場。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d5_lucua_bf",
+              "startTime": "08:15",
+              "endTime": "09:40",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "威斯汀早餐 ＋ 打包好並先於 12:00 前退房大廳寄放行李",
+              "status": "planned",
+              "category": "hotel",
+              "summary": "先把行李箱整理好直接 check-out 交給飯店禮賓部（無料寄放），中午不用再衝回房間退房。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_lucua_shop",
+              "startTime": "10:00",
+              "endTime": "12:00",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 15,
+              "transitMode": "walk",
+              "transitNote": "步行約 7–10 分（或飯店接駁車）抵 JR 大阪站南門大樓 10–13F",
+              "title": "LUCUA SOUTH 10–13F（任天堂大阪・寶可夢中心・航海王）",
+              "status": "planned",
+              "category": "shopping",
+              "summary": "開門 10:00 即進場不必人擠人，兩位孩子剛好在返回台灣前一次買齊任天堂與寶可夢伴手禮！",
+              "place": {
+                "nameJa": "LUCUA SOUTH（ルクア サウス／Nintendo OSAKA）",
+                "addressJa": "大阪府大阪市北区梅田3-1-1（JR大阪駅サウスゲートビルディング 10-16F）",
+                "hours": "商店 10:00 – 20:00（餐廳 11:00 – 22:00）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Station+South+Gate+Building+3-1-1+Umeda+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_lucua_lunch",
+              "startTime": "12:05",
+              "endTime": "13:25",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "同棟搭電梯直上 14–16F 餐廳樓層",
+              "title": "LUCUA SOUTH DINING 14–16F 最後大阪午餐",
+              "status": "planned",
+              "category": "meal",
+              "summary": "原大丸梅田餐廳區改裝進駐共 28 家餐廳，動線近、翻桌穩，13:25 吃完剛好慢慢散步回飯店。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_lucua_bag",
+              "startTime": "13:40",
+              "endTime": "13:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 10,
+              "transitMode": "walk",
+              "transitNote": "從 JR 大阪站經 Grand Green Osaka 平坦人行道走回威斯汀（約 7–10 分）",
+              "title": "威斯汀大廳領回寄放行李（把戰利品塞入託運箱）",
+              "status": "planned",
+              "category": "hotel",
+              "summary": "預留 15 分鐘重整隨身與託運戰利品、上洗手間，13:55 準時動身前往機場交通站點。"
+            }
+          ]
+        },
+        {
+          "id": "day5_sky",
+          "label": "方案 B：威斯汀隔壁「梅田藍天大廈空中庭園＋瀧見小路」（步行 2 分・最悠閒）",
+          "shortLabel": "B 藍天大廈",
+          "badge": "零交通接駁",
+          "recommendedFor": "USJ 隔天想徹底慢活、上午就在飯店正隔壁看高空市景＋退房下樓吃美食街",
+          "summary": "飯店正對面過條馬路就是梅田藍天大廈，看完 39F 展望台回房慢慢收到 12:00 退房，再去大廈地下街瀧見小路吃懷舊大阪美食。",
+          "transitSummary": "完全步行（威斯汀 ↔ 藍天大廈僅 2 分鐘，距 Grand Green 也僅 3 分）",
+          "costEstimate": "空中庭園 大人 ¥2,000・兒童（4–12 歲）¥500（全家 ¥5,000）",
+          "rainFallback": "39F 有室內觀景層＋大廈 B1 瀧見小路美食街全程有空調遮雨。",
+          "exitTransitMinutes": 0,
+          "exitNote": "就在飯店對面，13:55 取回行李立即出發往機場路線。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d5_sky_bf",
+              "startTime": "08:15",
+              "endTime": "09:20",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "威斯汀免費早餐",
+              "status": "planned",
+              "category": "meal",
+              "summary": "不用趕出門，吃完先回房稍微收一下行李箱。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_sky_obs",
+              "startTime": "09:30",
+              "endTime": "10:45",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "出威斯汀大門步行 2 分鐘過新梅田城中庭即達",
+              "title": "梅田藍天大廈 39F–40F 空中庭園展望台",
+              "status": "planned",
+              "category": "activity",
+              "summary": "09:30 開門第一批幾乎不用排電梯；帶小孩體驗橫跨雙塔的透明挑高電扶梯與 173m 大阪全景。",
+              "place": {
+                "nameJa": "梅田スカイビル 空中庭園展望台",
+                "addressJa": "大阪府大阪市北区大淀中1-1-88",
+                "phone": "06-6440-3855",
+                "hours": "09:30 – 22:30（最終入場 22:00）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umeda+Sky+Building+1-1-88+Oyodonaka+Kita-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_sky_checkout",
+              "startTime": "10:50",
+              "endTime": "11:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "步行 2 分回房間",
+              "title": "回威斯汀從容打包・12:00 退房寄放行李",
+              "status": "planned",
+              "category": "hotel",
+              "summary": "充裕利用到 12:00 退房期限，寄放好大件行李輕鬆下樓吃飯。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_sky_lunch",
+              "startTime": "12:00",
+              "endTime": "13:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 5,
+              "transitMode": "walk",
+              "transitNote": "步行 2 分鐘至新梅田城 B1 地下美食街",
+              "title": "瀧見小路懷舊美食街午餐 → 13:45 回威斯汀取行李",
+              "status": "planned",
+              "category": "meal",
+              "summary": "大正～昭和昭和老街造型地下街，有炸豬排、きじ大阪燒、烏龍麵；13:45 走回威斯汀領回行李。"
+            }
+          ]
+        },
+        {
+          "id": "day5_kidsplaza",
+          "label": "方案 C：Kids Plaza Osaka 週二上午 2 小時精華放電（室內樂園）",
+          "shortLabel": "C 兒童樂園",
+          "badge": "確認週二有開",
+          "recommendedFor": "12/20 沒選方案 C，想趁搭機前上午再帶小孩室內瘋玩一輪（日清杯麵館週二休館故改此方案）",
+          "summary": "提早 09:05 退房寄放行李，搭 JR 1 站至天滿 Kids Plaza 玩 09:30–11:45，中午天滿或大阪站午餐後回飯店拿行李。",
+          "transitSummary": "JR 環狀線 大阪↔天滿（來回僅各 1 站 2 分鐘，¥150/單程）",
+          "costEstimate": "大人 ¥1,400・小學生 ¥800 ＋ JR 來回約 ¥900",
+          "rainFallback": "Kids Plaza 100% 室內；天神橋筋商店街全遮雨。",
+          "exitTransitMinutes": 0,
+          "exitNote": "13:55 已在威斯汀大廳拿好行李準備前往機場。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d5_kp_bf",
+              "startTime": "08:00",
+              "endTime": "09:05",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 0,
+              "transitMode": "none",
+              "title": "威斯汀早餐 ＋ 提前退房並免費寄放行李",
+              "status": "planned",
+              "category": "hotel",
+              "summary": "先辦好退房寄放行李，輕裝搭 JR 出發。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_kp_play",
+              "startTime": "09:30",
+              "endTime": "11:45",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 25,
+              "transitMode": "jr",
+              "transitNote": "步行至 JR 大阪站 → 環狀線 1 站至天滿站（2 分）→ 步行 3 分",
+              "title": "Kids Plaza Osaka 週二上午室內放電",
+              "status": "planned",
+              "category": "activity",
+              "summary": "確認營業：每月第 2、3 個週一公休，12/22（週二）正常開館 09:30–17:00！",
+              "place": {
+                "nameJa": "キッズプラザ大阪",
+                "addressJa": "大阪府大阪市北区扇町2-1-7",
+                "phone": "06-6311-6601",
+                "hours": "09:30 – 17:00（12/22 週二正常開館）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kids+Plaza+Osaka+2-1-7+Ogimachi+Kita-ku+Osaka"
+              }
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_kp_lunch",
+              "startTime": "11:55",
+              "endTime": "13:20",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 10,
+              "transitMode": "walk",
+              "title": "天神橋筋商店街 OR JR 大阪站內午餐",
+              "status": "planned",
+              "category": "meal",
+              "summary": "吃完搭 JR 1 站回大阪站領行李，不拖時間。"
+            },
+            {
+              "kind": "event",
+              "id": "opt_d5_kp_bag",
+              "startTime": "13:40",
+              "endTime": "13:55",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 20,
+              "transitMode": "jr",
+              "transitNote": "天滿站→大阪站（2 分）＋步行或接駁回威斯汀領取行李",
+              "title": "威斯汀領回寄放行李・動身前往機場",
+              "status": "planned",
+              "category": "hotel",
+              "summary": "整隊出發至 HARUKA 月台或利木津巴士站。"
+            }
+          ]
+        }
+      ]
+    },
+    "day5_kix_transfer": {
+      "id": "day5_kix_transfer",
+      "dayDate": "2026-12-22",
+      "title": "12/22 梅田 → 關西機場 T1 交通比較（兩者皆可提前 2.5 小時以上抵 KIX）",
+      "subtitle": "2023 起 HARUKA 已直接停靠 JR 大阪站「梅北地下月台」（緊鄰威斯汀旁的 Grand Green Osaka！），比以往更近更不易塞車。",
+      "defaultOptionId": "kix_haruka",
+      "options": [
+        {
+          "id": "kix_haruka",
+          "label": "交通 A：JR 特急 HARUKA（推薦・零塞車＋離威斯汀最近）",
+          "shortLabel": "A HARUKA 特急",
+          "badge": "實驗建議首選",
+          "recommendedFor": "最怕高速公路塞車、想沿新建的 Grand Green Osaka 平坦路面推行李 6 分鐘直達地下月台",
+          "summary": "JR 大阪站 14:14 發車（備案 14:44）→ 15:01 抵關西機場站（僅約 47 分鐘）。對照新開放的 Grand Green Osaka 北館路徑，從威斯汀全程推行李幾乎全平面進電梯下月台。",
+          "transitSummary": "威斯汀推行李走 Grand Green（6 分）→ 梅北地下月台 HARUKA 32 號 14:14 → KIX 15:01（外國人單程優惠票大人 ¥1,900／兒童 ¥950）",
+          "costEstimate": "外國旅客優惠票約大人 ¥1,900 × 2 ＋ 兒童 ¥950 × 2 = ¥5,700（須於 KLOOK/JR 西日本先購票並至機器領取）",
+          "rainFallback": "JR 鐵路不受雨天或高速公路事故延誤影響。",
+          "exitTransitMinutes": 15,
+          "exitNote": "15:01 抵達關西機場站，過空橋至第一航廈 4F 國際線出境櫃檯（約 10–15 分鐘）。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d5_haruka",
+              "startTime": "14:14",
+              "endTime": "15:01",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 15,
+              "transitMode": "jr",
+              "transitNote": "13:55 從威斯汀出發走 Grand Green Osaka（5–7 分）至 JR 大阪站うめきた（梅北）地下口；電梯直下月台",
+              "title": "JR 特急 HARUKA 32 號（14:14 大阪站 → 15:01 關西機場）",
+              "status": "planned",
+              "category": "transit",
+              "summary": "有專用大行李放置架且 100% 準時，萬一錯過 14:14 還有 14:44（15:31 抵 KIX）可銜接。",
+              "tips": [
+                "務必確認進「JR 大阪站 うめきた地下口（Umekita Underground Entrance）」，離威斯汀比中央口近非常多！",
+                "建議先買好關西機場單程 HARUKA 電子票，前一天順便在 JR 綠色窗口/自動售票機掃護照換好劃位車票。"
+              ],
+              "place": {
+                "nameJa": "JR大阪駅 うめきた地下口（関空特急はるか乗り場）",
+                "addressJa": "大阪府大阪市北区大深町5-1付近（うめきた地下ホーム）",
+                "hours": "班距每 30 分鐘一班（14:14 / 14:44）",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=JR+Osaka+Station+Umekita+Underground+Exit"
+              }
+            }
+          ]
+        },
+        {
+          "id": "kix_bus",
+          "label": "交通 B：KATE 利木津巴士（Herbis Osaka UM2・完全免扛行李上下月台）",
+          "shortLabel": "B 利木津巴士",
+          "badge": "戰利品爆箱首選",
+          "recommendedFor": "若戰利品超多不想搬上下月台、想從威斯汀搭 3 分鐘計程車直接坐巴士直達 KIX T1 4F 門口",
+          "summary": "⚠️ 注意：以前常用的「大阪新阪急飯店」已永久歇業！現在改在「Herbis Osaka（ハービスOSAKA, UM2）」搭車，每 10 分一班免劃位（14:18 → 15:30 抵 KIX T1）。",
+          "transitSummary": "威斯汀門口計程車 3 分（約 ¥1,000）→ Herbis Osaka UM2 14:18 發車 → 15:30 抵 KIX T1 4F 出境門口（巴士大人 ¥1,800／兒童 ¥900）",
+          "costEstimate": "全家巴士 ¥5,400 ＋ 短程計程車約 ¥1,000 = 約 ¥6,400",
+          "rainFallback": "車肚寄放行李、直達機場 4F 報到門前零淋雨；但遇阪神高速塞車可能多 15–20 分（建議至少搭 14:18 或 14:28 班次）。",
+          "exitTransitMinutes": 5,
+          "exitNote": "巴士直接停在關西機場 T1 4F 國際線出境層門口，步行進長榮櫃檯僅需 5 分鐘。",
+          "events": [
+            {
+              "kind": "event",
+              "id": "opt_d5_bus",
+              "startTime": "14:18",
+              "endTime": "15:30",
+              "startTz": "Asia/Tokyo",
+              "endTz": "Asia/Tokyo",
+              "transitMinutes": 18,
+              "transitMode": "bus",
+              "transitNote": "13:55 威斯汀門口搭 1 台計程車（約 3–5 分、¥1,000）至 Herbis Osaka UM2 巴士站，現場刷交通卡或買票排隊",
+              "title": "關西機場利木津巴士（14:18 Herbis Osaka UM2 → 15:30 KIX T1 4F）",
+              "status": "planned",
+              "category": "transit",
+              "summary": "日間尖峰每 10 分鐘一班（14:18、14:28、14:38），行李專人放入下層車廂，抵達直接進 T1 四樓長榮櫃檯。",
+              "tips": [
+                "注意：Hotel New Hankyu Osaka（大阪新阪急飯店）已永久停業，切勿走去舊站點；請導航至「Herbis Osaka（ハービスOSAKA）UM2 乘車處」或「阪急三番街 UM1」。",
+                "本路線先停第 1 航廈（我們要下站），再停第 2 航廈。"
+              ],
+              "place": {
+                "nameJa": "ハービスOSAKA 関西空港リムジンバス乗り場 (UM2)",
+                "addressJa": "大阪府大阪市北区梅田2-5-25",
+                "phone": "072-461-1374",
+                "hours": "約每 10 分鐘一班（14:08 / 14:18 / 14:28 / 14:38），車程約 70 分鐘",
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HERBIS+OSAKA+Airport+Limousine+Bus+Stop+2-5-25+Umeda+Kita-ku+Osaka"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "days": [
+    {
+      "date": "2026-12-18",
+      "dayLabel": "Day 1｜12/18（五）",
+      "title": "飛關西 → 機場取車 → 日清杯麵館 → 伏尾温泉 不死王閣",
+      "theme": "機場往北池田市最順路（飯店距杯麵館僅 10 分）",
+      "hasRentalCar": true,
+      "transportMode": "飛機（虎航 IT210）＋ 租車自駕",
+      "energyNote": "孩子清晨起飛較累；中午領完車先吃熱湯飯，下午若體力 OK 可 14:00 順路玩就在不死王閣旁 10 分鐘的「日清杯麵博物館」，15:40 即入住泡湯；若想早點睡也可一鍵切去『直奔溫泉』。",
+      "cutoffAlerts": [
+        "04:30 TPE T1 開櫃；06:15 準時關櫃（起飛前 45 分鐘）",
+        "日清杯麵博物館最後入館 15:30（閉館 16:30）；不死王閣 15:00 可入住・晚餐時段待確認信補上"
+      ],
+      "slots": [
+        {
+          "kind": "event",
+          "id": "d1_tpe_checkin",
+          "startTime": "04:30",
+          "endTime": "06:15",
+          "startTz": "Asia/Taipei",
+          "endTz": "Asia/Taipei",
+          "transitMinutes": 0,
+          "transitMode": "none",
+          "title": "桃園機場第一航廈 (TPE T1) 虎航報到・託運・安檢（台北時間）",
+          "status": "confirmed",
+          "category": "airport",
+          "summary": "確認 4 件 20 kg 託運＋手提 ≤10 kg/人；把行動電源全數放在隨身包包裡、不要放託運也不要在機上使用。",
+          "tips": [
+            "務必從桃園「第一航廈」出發（回程才降落第二航廈，機場接送或停車請看清楚）。",
+            "起飛前 45 分鐘（06:15）準時關閉報到櫃檯。"
+          ]
+        },
+        {
+          "kind": "event",
+          "id": "d1_flight_it210",
+          "startTime": "07:00",
+          "endTime": "10:25",
+          "startTz": "Asia/Taipei",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 30,
+          "transitMode": "flight",
+          "transitNote": "最晚 06:45 登機門關閉",
+          "title": "台灣虎航 IT210（07:00 TPE T1 → 10:25 JST KIX T1）",
+          "status": "confirmed",
+          "category": "flight",
+          "summary": "4 人連續座位（22 排 A–D），飛行約 2 小時 25 分鐘；建議讓孩子在機上補眠、帶小外套與機上水壺（安檢後裝水）。"
+        },
+        {
+          "kind": "event",
+          "id": "d1_kix_pickup",
+          "startTime": "10:25",
+          "endTime": "11:45",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 0,
+          "transitMode": "walk",
+          "title": "KIX T1 入境通關・領行李 ＋ 關西機場取車（TBD）",
+          "status": "pending",
+          "category": "car",
+          "summary": "領齊 4 件託運後走空橋至 Aeroplaza 租車櫃檯（或對應接駁點），現場確認：ETC 卡、雪胎（若去山區）、兒童增高墊／汽座與車身傷痕拍照。",
+          "tips": [
+            "記得帶台灣駕照正本＋日文譯本＋護照（建議正副駕駛皆辦譯本）。",
+            "Visit Japan Web QR Code 提前在手機離線截圖或存檔，過海關速度更快。"
+          ],
+          "place": {
+            "nameJa": "関西国際空港 エアロプラザ（レンタカーカウンター）",
+            "addressJa": "大阪府泉佐野市泉州空港北1",
+            "phone": "072-455-2500",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Aeroplaza"
+          }
+        },
+        {
+          "kind": "event",
+          "id": "d1_lunch",
+          "startTime": "11:55",
+          "endTime": "12:45",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 10,
+          "transitMode": "car",
+          "title": "機場周邊／臨空城或高速公路休息站（SA）熱食午餐",
+          "status": "planned",
+          "category": "meal",
+          "summary": "剛下廉航又早起，優先找有熱湯麵／定食且停車方便的地點讓孩子吃飽休息，不急著開進市區。"
+        },
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day1_afternoon"
+        },
+        {
+          "kind": "event",
+          "id": "d1_onsen_checkin",
+          "startTime": "15:40",
+          "endTime": "17:30",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 0,
+          "transitMode": "none",
+          "title": "伏尾温泉 不死王閣 Check-in ＆ 庭園露天風呂泡湯",
+          "status": "planned",
+          "category": "hotel",
+          "summary": "已確定入住池田市「不死王閣」（免費停車 300 台）！傍晚先帶兩位孩子泡天然露天溫泉消除搭機早起疲勞（訂房代號待確認信轉寄補齊）。",
+          "place": {
+            "nameJa": "伏尾温泉 不死王閣",
+            "addressJa": "大阪府池田市伏尾町128-1",
+            "phone": "072-751-3540",
+            "hours": "入住 15:00 ／ 退房 10:00（免費停車 300 台）",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
+          }
+        },
+        {
+          "kind": "event",
+          "id": "d1_onsen_dinner",
+          "startTime": "17:30",
+          "endTime": "19:30",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 0,
+          "transitMode": "none",
+          "title": "伏尾温泉 不死王閣 晚餐 ＆ 早睡養精蓄銳（時間待確認單）",
+          "status": "pending",
+          "category": "meal",
+          "summary": "收到太太轉寄確認信後即補充實際用餐方案與開席時間。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "dayLabel": "Day 2｜12/19（六）",
+      "title": "不死王閣 → 萬博紀念公園 → 門真 Outlet → 威斯汀 ＆ 還車",
+      "theme": "北大阪環狀自駕精華（免繞遠路＋17:15 前還車省 ¥2,000/日）",
+      "hasRentalCar": true,
+      "transportMode": "自駕（傍晚於梅田還車，之後全程大眾運輸）",
+      "energyNote": "一早從不死王閣出發只需 25–30 分就到萬博紀念公園＆EXPOCITY；下午優先接只要 20 分車程且全室內的「三井 Outlet 大阪門真」，把戰利品全部放車廂直到 15:55 開到威斯汀大廳卸完人車再去還車！",
+      "cutoffAlerts": [
+        "萬博紀念公園 09:30 開園（2026/4/1 起小中學生入園免費・大人 ¥450）",
+        "梅田還車門市多於 19:00–20:00 打烊（目標 17:15 前還完＋省下威斯汀 ¥2,000/日停車費）",
+        "威斯汀 26F 行政酒廊兒童限至 18:00"
+      ],
+      "slots": [
+        {
+          "kind": "event",
+          "id": "d2_onsen_morning",
+          "startTime": "08:00",
+          "endTime": "09:15",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 0,
+          "transitMode": "none",
+          "title": "不死王閣 晨湯・早餐・09:15 退房裝車出發",
+          "status": "planned",
+          "category": "hotel",
+          "summary": "將行李搬上後車廂（最晚退房上限為 10:00），09:15 先行出發前往萬博紀念公園時間最充裕！"
+        },
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day2_morning"
+        },
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day2_outlet"
+        },
+        {
+          "kind": "event",
+          "id": "d2_westin_dropoff",
+          "startTime": "15:55",
+          "endTime": "16:25",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 0,
+          "transitMode": "car",
+          "title": "抵達大阪威斯汀酒店：門廳卸行李與妻小先 Check-in",
+          "status": "confirmed",
+          "category": "hotel",
+          "summary": "先請飯店門房把行李下車、辦入住進房安頓妻小，車上保持空車再去還車點最輕鬆！入住已確認 2 大 2 小免加床費。",
+          "place": {
+            "nameJa": "ウェスティンホテル大阪",
+            "addressJa": "大阪府大阪市北区大淀中1-1-20",
+            "phone": "06-6440-1111",
+            "hours": "Check-in 15:00",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Westin+Osaka+1-1-20+Oyodonaka+Kita-ku+Osaka"
+          }
+        },
+        {
+          "kind": "event",
+          "id": "d2_car_return",
+          "startTime": "16:35",
+          "endTime": "17:15",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 10,
+          "transitMode": "car",
+          "transitNote": "在威斯汀附近加油站加滿油 → 開至梅田門市還車 → 步行回飯店（詳細地址待租車單補上）",
+          "title": "梅田營業所還車（含加滿油箱・結清 ETC・檢查車身・TBD）",
+          "status": "pending",
+          "category": "car",
+          "summary": "務必先問清楚滿油（レギュラー汽油單據保留）與門市最晚收車時間；17:15 前還完即可免付威斯汀過夜停車費 ¥2,000/日。"
+        },
+        {
+          "kind": "event",
+          "id": "d2_westin_lounge",
+          "startTime": "17:20",
+          "endTime": "17:55",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 5,
+          "transitMode": "walk",
+          "title": "威斯汀 26F 行政酒廊（⚠️ 12 歲以下限至 18:00）",
+          "status": "confirmed",
+          "category": "lounge",
+          "summary": "白金會員全家 4 人免費享用飲料與輕食；記得在 18:00 兒童時段結束前帶小孩下樓。"
+        },
+        {
+          "kind": "event",
+          "id": "d2_dinner",
+          "startTime": "18:15",
+          "endTime": "20:00",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 15,
+          "transitMode": "walk",
+          "title": "新梅田城 / Grand Front Osaka 晚餐",
+          "status": "planned",
+          "category": "meal",
+          "summary": "步行 2–7 分鐘即達飯店對面地下「瀧見小路」或 Grand Front 南北館餐廳街（大阪燒、串炸、拉麵、壽司皆有）。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-20",
+      "dayLabel": "Day 3｜12/20（日）",
+      "title": "大阪市區探索 ＋ 16:30 酒廊充電 ＋ 晚上長居公園 teamLab",
+      "theme": "白天彈性玩法 ＋ 16:30 回飯店暖身換衣 ＋ 夜間光影花園",
+      "hasRentalCar": false,
+      "transportMode": "步行 ／ 飯店免費接駁 ／ 大阪 Metro 地鐵 ／ JR 環狀線（本日已無租車）",
+      "energyNote": "為了晚上帶兩位孩子去長居公園看夜間 teamLab（需在戶外暗路行走 75–85 分），白天行程刻意排在 16:30 前回威斯汀酒廊喝熱飲換上羽絨衣，再去梅田搭紅線免轉車直達長居；如遇下雨或小孩沒電也可隨時切回早休備案！",
+      "cutoffAlerts": [
+        "威斯汀 26F 行政酒廊兒童入場限至 18:00（規劃 16:30–17:30 使用）",
+        "長居公園 teamLab 冬季 18:00–21:30（最後入場 20:30・禁穿兒童發光鞋！）"
+      ],
+      "slots": [
+        {
+          "kind": "event",
+          "id": "d3_breakfast",
+          "startTime": "08:00",
+          "endTime": "09:10",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 0,
+          "transitMode": "none",
+          "title": "大阪威斯汀 3F Amadeus 白金免費早餐（4 人）",
+          "status": "confirmed",
+          "category": "meal",
+          "summary": "吃飽後檢查全家交通 IC 卡（ICOCA / Android 手機 ICOCA 或 Suica；兒童半價記得用記名兒童 ICOCA 或售票機購半價票）。"
+        },
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day3_plan"
+        },
+        {
+          "kind": "event",
+          "id": "d3_lounge",
+          "startTime": "16:30",
+          "endTime": "17:30",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 30,
+          "transitMode": "metro",
+          "title": "返抵威斯汀 26F 行政酒廊充電 ＋ 加穿防寒羽絨（18:00 兒童截止前）",
+          "status": "confirmed",
+          "category": "lounge",
+          "summary": "回飯店休息補充茶點、順便給小孩穿上防風厚外套與確認沒穿發光鞋，準備 17:40 出發吃晚餐＆去 teamLab！"
+        },
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day3_evening"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-21",
+      "dayLabel": "Day 4｜12/21（一）",
+      "title": "日本環球影城 USJ 全日（聖誕旺季 09:00–21:00）",
+      "theme": "App 事前綁票＋快通 vs 早鳥雙策略",
+      "hasRentalCar": false,
+      "transportMode": "JR 大阪站 → JR 環狀線／夢咲線「環球城站」（約 15 分，大人 ¥200／兒童 ¥100）",
+      "energyNote": "冬季在戶外排隊體感溫度低，建議準備暖暖包與摺疊坐墊；切勿漏掉出發前把 4 張票掃進官方 USJ App。",
+      "cutoffAlerts": [
+        "2026/12/21 官方營業時間 09:00–21:00（聖誕週常提前約 30–45 分放行入園）",
+        "請先於下方切換「有快速通關」或「早鳥搶免費整理券」策略"
+      ],
+      "slots": [
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day4_usj"
+        },
+        {
+          "kind": "event",
+          "id": "d4_return_dinner",
+          "startTime": "19:50",
+          "endTime": "21:10",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 35,
+          "transitMode": "jr",
+          "transitNote": "從環球城站搭 JR 夢咲線／環狀線約 15 分回 JR 大阪站（若改在 CityWalk 吃晚餐則約 20:30 搭 JR 回飯店）",
+          "title": "Universal CityWalk 或 梅田晚餐 → 回威斯汀泡澡休息",
+          "status": "planned",
+          "category": "meal",
+          "summary": "注意本日回飯店時已超過酒廊 18:00 兒童門禁，直接回房舒服泡澡、幫隔天半日遊與收行李保留精神。"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dayLabel": "Day 5｜12/22（二）",
+      "title": "梅田半日遊 ＋ 前往關西機場 T1 → 長榮 BR129 返台",
+      "theme": "硬半日截點（13:55 取行李出發）・HARUKA vs 利木津巴士",
+      "hasRentalCar": false,
+      "transportMode": "步行 / 飯店接駁 / JR HARUKA 特急（梅北口）或 KATE 利木津巴士",
+      "energyNote": "12/22 只有上午＋午餐約 3.5 小時可用；已自動避開「週二公休」的日清杯麵博物館，並確保無論選哪種機場交通都能 15:35 前抵 KIX T1 櫃檯。",
+      "cutoffAlerts": [
+        "威斯汀 12:00 退房截止（可免費大廳寄放行李到 13:55）",
+        "⚠️ 日清杯麵博物館大阪池田「每週二公休」不可排在今日",
+        "BR129 18:10 KIX T1 起飛，最晚建議 15:30–16:00 抵達報到；請攜帶原購票信用卡"
+      ],
+      "slots": [
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day5_morning"
+        },
+        {
+          "kind": "optionGroupRef",
+          "optionGroupId": "day5_kix_transfer"
+        },
+        {
+          "kind": "event",
+          "id": "d5_kix_checkin",
+          "startTime": "15:40",
+          "endTime": "17:30",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Tokyo",
+          "transitMinutes": 5,
+          "transitMode": "walk",
+          "title": "關西機場第一航廈 (KIX T1) 長榮航空報到・託運・安檢・免稅店",
+          "status": "confirmed",
+          "category": "airport",
+          "summary": "保留 ≥150 分鐘超充裕報到緩衝！報到後進管制區吃點點心與最後採買伴手禮（白色戀人、Royce 等）直接帶上機。",
+          "tips": [
+            "長榮航空規定：請持卡人攜帶原購票信用卡備查。",
+            "每人 1 件免費託運 + 7 kg 手提，戰利品超重記得先在飯店大廳分配好。"
+          ],
+          "place": {
+            "nameJa": "関西国際空港 第1ターミナル 4F 国際線出発",
+            "addressJa": "大阪府泉佐野市泉州空港北1",
+            "phone": "072-455-2500",
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1"
+          }
+        },
+        {
+          "kind": "event",
+          "id": "d5_flight_br129",
+          "startTime": "18:10",
+          "endTime": "20:25",
+          "startTz": "Asia/Tokyo",
+          "endTz": "Asia/Taipei",
+          "transitMinutes": 30,
+          "transitMode": "flight",
+          "transitNote": "17:40 前務必至登機門候機",
+          "title": "長榮航空 BR129（18:10 KIX T1 → 20:25 CST 桃園機場 T2）",
+          "status": "confirmed",
+          "category": "flight",
+          "summary": "B787-10 機型，2 份兒童餐（CHML）已確認；降落為桃園「第二航廈 (T2)」請留意接送與停車位置。"
+        }
+      ]
+    }
+  ],
+  "checklists": [
+    {
+      "id": "chk_docs",
+      "title": "出發前必備證件與手機準備",
+      "items": [
+        {
+          "id": "doc_1",
+          "text": "全家 4 本護照正本（效期 6 個月以上）＋ Visit Japan Web QR 截圖",
+          "priority": "high"
+        },
+        {
+          "id": "doc_2",
+          "text": "台灣駕照正本 ＋ 日文譯本（正副駕駛皆帶，取車必查）",
+          "priority": "high"
+        },
+        {
+          "id": "doc_3",
+          "text": "長榮購票信用卡正本（EVA 條款提醒報到櫃檯可能查驗）",
+          "priority": "high"
+        },
+        {
+          "id": "doc_4",
+          "text": "行動電源每人限 2 顆 ≤100 Wh、一律放隨身包包（虎航機上禁用且不可放頭頂櫃）",
+          "priority": "high"
+        }
+      ]
+    },
+    {
+      "id": "chk_apps",
+      "title": "Android 手機必裝與出發前設定",
+      "items": [
+        {
+          "id": "app_1",
+          "text": "USJ 官方 App（務必將 4 張門票預先綁定於同一支手機，入園秒抽整理券用）",
+          "priority": "high"
+        },
+        {
+          "id": "app_2",
+          "text": "Google Wallet / 手機版 ICOCA 或實體 ICOCA（幫 7/10 歲小孩準備記名兒童卡省半價）",
+          "priority": "medium"
+        },
+        {
+          "id": "app_3",
+          "text": "離線旅遊手冊 PWA「加入主畫面」並於出發前一晚連 Wi-Fi 點開一次更新至最新版",
+          "priority": "medium"
+        },
+        {
+          "id": "app_4",
+          "text": "Google Maps 預先下載「關西／大阪・神戶」離線地圖",
+          "priority": "medium"
+        },
+        {
+          "id": "app_5",
+          "text": "teamLab Botanical Garden Osaka 官網預購電子票（免排隊且當日 21:00 前可免費改期 3 次）；切勿讓小孩穿發光鞋",
+          "priority": "high"
+        }
+      ]
+    },
+    {
+      "id": "chk_rental",
+      "title": "KIX 取車・還車檢核表（12/18–12/19）",
+      "items": [
+        {
+          "id": "car_1",
+          "text": "取車現場拍照存證四面車身＋確認已備好兒童增高墊 / 安全座椅",
+          "priority": "high"
+        },
+        {
+          "id": "car_2",
+          "text": "確認插妥 ETC 卡，若溫泉飯店在山區確認是否配雪胎（スタッドレス）",
+          "priority": "high"
+        },
+        {
+          "id": "car_3",
+          "text": "12/19 先到威斯汀放妻小與行李，再到最後加油站加滿 Regular 汽油並保留收據還車",
+          "priority": "high"
+        }
+      ]
+    }
+  ],
+  "hostingOptions": [
+    {
+      "id": "cf_pages_access",
+      "name": "方案 1：Cloudflare Pages + Cloudflare Access（最推薦・零信任保護＋完整訂位代號）",
+      "recommended": true,
+      "cost": "免費（Pages 每月 500 次部署免費；Access 50 人以下免費）",
+      "pwaInstallable": true,
+      "offlineCapable": true,
+      "privacyModel": "使用 dist-private/ 完整版，但外網進入前會被 Cloudflare Access 擋住，僅允許你跟太太的 Gmail OTP 驗證登入後觀看。",
+      "updateEffort": "極低（10 秒重新發布）：轉寄新確認信給我們 → 更新 trip.json → wrangler 部署 → 夫妻手機同一個固定網址打開即同步更新。",
+      "pros": [
+        "完整支援 Android Chrome「加入主畫面」安裝成獨立 App（PWA）。",
+        "Service Worker 支援日本地下鐵／USJ 斷訊離線閱讀。",
+        "只有你們夫妻兩組 Email 能打開，可安心顯示完整 PNR、飯店單號與電子機票。",
+        "免費自訂或 *.pages.dev HTTPS 網址，無需維護任何後端伺服器。"
+      ],
+      "cons": [
+        "初次需要登入一次免費 Cloudflare 帳號並設定 Pages ＋ Zero Trust Access Policy（約 5 分鐘一次搞定）。"
+      ],
+      "deploySteps": [
+        "登入免費 Cloudflare 帳號並建立 Pages 專案（直接上傳 dist-private/ 或綁定私人 GitHub Repo）。",
+        "至 Cloudflare Zero Trust → Access → Applications，為 *.pages.dev 加上 Allow 政策，只允許你與太太兩人的 Email（One-Time Pin 免密碼驗證碼）。",
+        "你們夫妻在 Android Chrome 開啟網址並選「加到主畫面」，之後出國前由 AI 更新重推即可自動同步。"
+      ]
+    },
+    {
+      "id": "github_or_cf_public",
+      "name": "方案 2：GitHub Pages / Cloudflare Pages 公開遮罩版（免設定登入・最快上線）",
+      "recommended": false,
+      "cost": "完全免費（GitHub Pages 或 Cloudflare Pages 靜態託管）",
+      "pwaInstallable": true,
+      "offlineCapable": true,
+      "privacyModel": "使用自動化 PII 掃描過關的 dist-public/（0 筆個資！所有 PNR、機票號、卡號末四碼與個人電話皆已遮罩，原始編號留 Gmail 查）。",
+      "updateEffort": "極低：連結 GitHub Repo 後，每次推 commit 即自動更新 PWA 網址。",
+      "pros": [
+        "同樣擁有完整的 Android「加入主畫面」PWA 與離線閱讀能力。",
+        "完全不必設定 Zero Trust 登入牆，家人長輩或點開就能瀏覽所有時間表與導航連結。",
+        "建置管線內建正則掃描確保 0 筆訂位號或手機號公開外洩。"
+      ],
+      "cons": [
+        "為了保護隱私，網頁上不會印出實際訂位代號（6 碼 PNR、飯店單號）或電子機票號，機場報到時要切回 Gmail／Google Wallet 查編號。",
+        "目前本雲端環境的 gh CLI 尚未登入你的 GitHub 帳號，若選 GitHub Pages 需連接 Repo 或本地推送。"
+      ],
+      "deploySteps": [
+        "建立一個免費 GitHub Repo（或 Cloudflare Pages 公開專案），上傳 dist-public/ 內容或推上分支開啟 Pages。",
+        "夫妻手機 Android Chrome 開啟該 https:// 網址 → 點「加到主畫面」即完成。"
+      ]
+    },
+    {
+      "id": "standalone_html",
+      "name": "方案 3：單檔離線 HTML（免申請任何免費託管帳號・直接存手機 / Google Drive）",
+      "recommended": false,
+      "cost": "免費（零第三方伺服器帳號）",
+      "pwaInstallable": false,
+      "offlineCapable": true,
+      "privacyModel": "預先產出 PII 遮罩版單檔 HTML（dist-standalone/osaka-trip-standalone.html），只存放在你們的手機與私人雲端硬碟。",
+      "updateEffort": "中等（每次改完行程需把新 HTML 重新傳到兩支手機或覆蓋 Google Drive 檔案）。",
+      "pros": [
+        "零帳號、零設定，把單一 .html 傳進 LINE／Google Drive 下載到 Android 手機就能開。",
+        "所有行程資料、切換選項與 .ics 行事曆匯出全部內嵌在單一檔案內，完全不依賴網路。"
+      ],
+      "cons": [
+        "file:// 本地檔案無法啟用 Service Worker，所以不能享受「自動背景拉取新版」，每次改版都要兩人重新覆蓋舊檔。",
+        "部分 Android 檔案管理員開本地 HTML 時預設呼叫簡陋預覽器，建議改從 Chrome 開啟或放私人書籤。"
+      ],
+      "deploySteps": [
+        "從本機取出 dist-standalone/osaka-trip-standalone.html（或預覽匯出檔）。",
+        "傳送給太太並各自在 Android 下載，使用 Chrome 開啟並設為書籤。"
+      ]
+    },
+    {
+      "id": "netlify_drop",
+      "name": "方案 4：Netlify Drop 拖拉一鍵上線公開遮罩版（30 秒試用體驗）",
+      "recommended": false,
+      "cost": "免費（Starter 方案）",
+      "pwaInstallable": true,
+      "offlineCapable": true,
+      "privacyModel": "僅可上傳已去除個資的 dist-public/（Netlify 免費版不含密碼保護頁功能）。",
+      "updateEffort": "低（直接把新編譯的 dist-public/ 資料夾拖進網頁即覆蓋同網址）。",
+      "pros": [
+        "完全不會用到 Git 或指令列，打開 app.netlify.com/drop 滑鼠拖進去就拿到免費 HTTPS PWA 網址。"
+      ],
+      "cons": [
+        "同樣僅能放遮罩個資後的 dist-public/；且若要綁定固定自訂網域或團隊權限需進一步登入設定。"
+      ],
+      "deploySteps": [
+        "將 dist-public/ 資料夾拖入 app.netlify.com/drop。",
+        "複製產生的 https://*.netlify.app 網址給夫妻手機「加到主畫面」。"
+      ]
+    }
+  ],
+  "icsEvents": [
+    {
+      "uid": "osaka2026-flight-out@trip",
+      "summary": "去程班機 台灣虎航 IT210 (TPE T1 07:00 → KIX T1 10:25)",
+      "startIso": "2026-12-18T07:00:00",
+      "endIso": "2026-12-18T10:25:00",
+      "timezone": "Asia/Taipei",
+      "endTimezone": "Asia/Tokyo",
+      "location": "桃園國際機場第一航廈 (TPE T1) → 關西國際機場第一航廈 (KIX T1)",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 180,
+      "descriptionPublic": "04:30 開櫃 / 06:15 關櫃。4 人 20kg 託運＋10kg 手提。行動電源限2顆≤100Wh且全程隨身禁用。訂位明細見 Gmail/私密版。"
+    },
+    {
+      "uid": "osaka2026-car-pickup@trip",
+      "summary": "[TBD] 關西機場取車 → 日清杯麵館／伏尾温泉 不死王閣",
+      "startIso": "2026-12-18T11:30:00",
+      "endIso": "2026-12-18T15:30:00",
+      "timezone": "Asia/Tokyo",
+      "location": "KIX Aeroplaza 租車櫃檯（待轉寄確認單更新）",
+      "status": "TENTATIVE",
+      "alarmMinutesBefore": 30,
+      "descriptionPublic": "待太太轉寄租車與溫泉飯店確認信後補齊營業所與地址。取車記得核對台灣駕照＋日文譯本＋ETC＋雪胎。"
+    },
+    {
+      "uid": "osaka2026-fushioukaku@trip",
+      "summary": "伏尾温泉 不死王閣 Check-in（大阪池田・1 晚）",
+      "startIso": "2026-12-18T15:00:00",
+      "endIso": "2026-12-18T17:30:00",
+      "timezone": "Asia/Tokyo",
+      "location": "伏尾温泉 不死王閣, 大阪府池田市伏尾町128-1 (TEL 072-751-3540)",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 60,
+      "descriptionPublic": "15:00 入住／翌日 10:00 退房，免費停車 300 台；距日清杯麵博物館僅 10 分鐘。晚餐時段待補確認單。"
+    },
+    {
+      "uid": "osaka2026-westin-checkin@trip",
+      "summary": "大阪威斯汀酒店 Check-in（連住 3 晚 12/19–12/22）",
+      "startIso": "2026-12-19T15:00:00",
+      "endIso": "2026-12-19T16:30:00",
+      "timezone": "Asia/Tokyo",
+      "location": "The Westin Osaka, 大阪府大阪市北区大淀中1-1-20",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 60,
+      "descriptionPublic": "2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小再去梅田還車。"
+    },
+    {
+      "uid": "osaka2026-car-return@trip",
+      "summary": "[TBD] 梅田門市還車（建議 17:15 前完成・避免威斯汀過夜停車費）",
+      "startIso": "2026-12-19T16:35:00",
+      "endIso": "2026-12-19T17:15:00",
+      "timezone": "Asia/Tokyo",
+      "location": "梅田周邊還車營業所（待租車單更新）",
+      "status": "TENTATIVE",
+      "alarmMinutesBefore": 60,
+      "descriptionPublic": "出發前加滿油保留收據並結清 ETC；17:20 前返抵威斯汀趕上 26F 酒廊兒童最後時段。"
+    },
+    {
+      "uid": "osaka2026-teamlab@trip",
+      "summary": "長居公園 teamLab Botanical Garden Osaka（冬季夜間光影）",
+      "startIso": "2026-12-20T19:00:00",
+      "endIso": "2026-12-20T20:30:00",
+      "timezone": "Asia/Tokyo",
+      "location": "チームラボ ボタニカルガーデン 大阪, 大阪府大阪市東住吉区長居公園1-23",
+      "status": "TENTATIVE",
+      "alarmMinutesBefore": 90,
+      "descriptionPublic": "冬季 18:00-21:30（最後入場 20:30）。梅田搭御堂筋線直達長居站約 24 分免轉車。禁穿發光鞋與園內飲食；記得保暖。"
+    },
+    {
+      "uid": "osaka2026-usj-day@trip",
+      "summary": "日本環球影城 USJ 全日（09:00–21:00）",
+      "startIso": "2026-12-21T09:00:00",
+      "endIso": "2026-12-21T20:00:00",
+      "timezone": "Asia/Tokyo",
+      "location": "Universal Studios Japan, 大阪府大阪市此花区桜島2-1-33",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 120,
+      "descriptionPublic": "JR 大阪站搭環狀線/夢咲線至環球城站約 15 分。請務必於前一晚在官方 USJ App 綁好全部 4 張門票 QR Code。"
+    },
+    {
+      "uid": "osaka2026-westin-checkout@trip",
+      "summary": "大阪威斯汀酒店 Check-out ＆ 行李寄放截止",
+      "startIso": "2026-12-22T12:00:00",
+      "endIso": "2026-12-22T12:15:00",
+      "timezone": "Asia/Tokyo",
+      "location": "The Westin Osaka, 大阪府大阪市北区大淀中1-1-20",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 60,
+      "descriptionPublic": "12:00 前退房可免費寄放大廳到 13:55 取回；之後從梅北地下月台搭 14:14 HARUKA 或 Herbis 巴士赴 KIX。"
+    },
+    {
+      "uid": "osaka2026-flight-back@trip",
+      "summary": "回程班機 長榮航空 BR129 (KIX T1 18:10 → TPE T2 20:25)",
+      "startIso": "2026-12-22T18:10:00",
+      "endIso": "2026-12-22T20:25:00",
+      "timezone": "Asia/Tokyo",
+      "endTimezone": "Asia/Taipei",
+      "location": "關西國際機場第一航廈 (KIX T1) → 桃園國際機場第二航廈 (TPE T2)",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 180,
+      "descriptionPublic": "建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落為桃園第二航廈 (T2)。訂位明細見 Gmail/私密版。"
+    }
+  ]
+}

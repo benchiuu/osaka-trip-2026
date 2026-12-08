@@ -1,0 +1,26 @@
+{
+  "name": "2026 大阪親子冬季五日遊 行程中樞",
+  "short_name": "大阪親子2026",
+  "description": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#F8FAFC",
+  "theme_color": "#1E3A8A",
+  "lang": "zh-Hant-TW",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
