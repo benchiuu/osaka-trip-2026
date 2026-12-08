@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.3.0",
-    "updatedAt": "2026-12-08 15:25 CST",
+    "version": "1.4.0",
+    "updatedAt": "2026-12-08 17:00 CST",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -156,15 +156,52 @@
         "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
       },
       "details": [
-        "無論選擇快速通關或免費整理券，務必於出發前把全部 4 張門票預先登錄在同一支手機的 USJ 官方 App。",
+        "USJ 現場售票亭已永久關閉，所有入園 1 日券與快速通關一律須提前於線上購買電子 QR Code。",
+        "無論選擇快速通關或免費整理券，務必於出發前把全部 4 張門票預先登錄在同一支手機的最新版 USJ 官方 App。",
         "超級任天堂世界（含 5 週年活動＆咚奇剛國度）於聖誕高峰期幾乎全日需區域入場整理券或快速通關保障入場。"
       ],
       "warnings": [
-        "12/21 為聖誕當週的週一，人潮預期偏高；需在『加購快速通關』與『07:45 到大門卡位搶免費整理券』之間擇一。"
+        "12/21 為聖誕當週的週一，人潮預期偏高；需在『加購快速通關』與『07:45 到大門卡位搶免費整理券』之間擇一。",
+        "勿誤買『Holiday Kids Free Pass（兒童免費票）』：該活動限定日本國內在住者並須上傳日本住址/年齡證件審核，台灣旅客請購買一般 1 日券。"
       ],
       "blocks": [
         "day4_usj_strategy"
-      ]
+      ],
+      "ticketGuide": {
+        "targetDate": "2026/12/21（一）",
+        "partySpec": "1 日券：成人（12 歲+）× 2 ＋ 兒童（4–11 歲）× 2（7 歲・10 歲皆買兒童票）；快通另購且全齡同價",
+        "priceNote": "1 日券浮動票價（12/21 預估成人約 ¥9,900 起、兒童約 ¥5,500–¥6,800）；快速通關約 ¥12,000–¥25,000+/人",
+        "policyHighlight": "現場已無售票亭，請直接線上購買電子 QR Code；若台灣信用卡在官網遇 3D 驗證擋刷，改用 Klook / KKday 授權電子票最順。",
+        "cautions": [
+          "⚠️ 勿誤買「Holiday Kids Free Pass（ホリデー・キッズフリー・パス）」：僅限日本國內在住者申請。",
+          "快速通關不含入園門票，大人小孩同價，且購買後不可退票或改期；加購時請認明含「超級任天堂世界™ 區域入場保證券」。",
+          "留意 7 歲小孩身高限制：《瑪利歐賽車》與《咚奇剛的瘋狂礦車》陪同門檻皆為 107 cm，《耀西冒險》為 86 cm。",
+          "買完後請在出發前將全部 4 張 1 日券 QR Code 綁定在同一支手機的最新版 USJ 官方 App。"
+        ],
+        "links": [
+          {
+            "label": "🎟️ USJ 海外官方購票網（直購 1 日券／快通）",
+            "url": "https://www.usjticketing.com/",
+            "primary": true,
+            "note": "英文介面・免註冊日文會員"
+          },
+          {
+            "label": "🟠 Klook 台灣授權購票",
+            "url": "https://www.klook.com/zh-TW/destination/p50014852-universal-studios-japan/1-things-to-do/",
+            "note": "台幣結帳・免擋海外卡"
+          },
+          {
+            "label": "🔵 KKday 台灣授權購票",
+            "url": "https://www.kkday.com/zh-tw/product/productlist/usj",
+            "note": "台幣結帳・官方授權 QR"
+          },
+          {
+            "label": "📖 USJ 官方繁中票券說明",
+            "url": "https://www.usj.co.jp/web/zh/tw/tickets",
+            "note": "票種與 App 整理券教學"
+          }
+        ]
+      }
     },
     {
       "id": "teamlab_tickets",
@@ -172,7 +209,7 @@
       "status": "pending",
       "title": "夜間展覽：長居公園 teamLab Botanical Garden Osaka（待線上購票）",
       "summary": "2026 冬季開放 18:00–21:30（最後入場 20:30），12/19–12/21 皆正常營業；從威斯汀搭御堂筋線免轉車 24 分直達長居站。",
-      "windowText": "暫排 2026/12/20（日）19:00 入場（官網購票可於入場日 21:00 前免費改期 3 次）",
+      "windowText": "暫排 2026/12/20（日）19:00 入場（官網購票可於入場日 21:00 前免費改期 3 次或退票）",
       "location": {
         "nameJa": "チームラボ ボタニカルガーデン 大阪（長居植物園）",
         "addressJa": "大阪府大阪市東住吉区長居公園1-23",
@@ -183,7 +220,7 @@
       },
       "details": [
         "官網動態票價（預購比現場省 ¥200 且免排隊）：大人約 ¥2,000–¥2,200、小中學生 ¥600–¥700、未就學免費。",
-        "改期彈性極高：於 teamLab 官方票務網站購票後，最多可免費變更入場日期與時段 3 次（至預定日 21:00 止）；如 12/20 遇強風大雨或 12/19 傍晚體力很好也可彈性互調。",
+        "改期與退票彈性極高：於 teamLab 官方售票網購票後，最多可免費變更入場日期與時段 3 次，亦可於入場日當日 21:00 JST 前辦理退票（非官網平台通常不適用）。",
         "交通極順：從梅田搭大阪 Metro 御堂筋線一車直達「長居站」（約 24 分 ¥290），3 號出口穿過長居公園步行約 10 分即抵。"
       ],
       "warnings": [
@@ -192,7 +229,31 @@
       ],
       "blocks": [
         "day3_teamlab_entry"
-      ]
+      ],
+      "ticketGuide": {
+        "targetDate": "2026/12/20（日）19:00 場次",
+        "partySpec": "大人（高中生以上）× 2 ＋ 小・中學生 × 2（7 歲・10 歲皆選小中學生票）",
+        "priceNote": "官網預購：大人約 ¥2,000–¥2,200、小中學生 ¥600–¥700（全家合計約 ¥5,200–¥5,800）",
+        "policyHighlight": "強烈建議直接於官方售票網刷卡購買：可免費改期最多 3 次，亦可於入場日當日 21:00 JST 前退票，遇雨或小孩沒電零風險！",
+        "cautions": [
+          "請確認信箱可正常接收 @botanicalgarden.ticket.teamlab.art 通知信，入場前 24 小時即可點信內連結開 QR Code（免印紙本）。",
+          "⚠️ 園內嚴禁兒童穿發光鞋／亮燈運動鞋、閃光手環或帶螢光棒；禁止飲食（可攜帶附蓋水壺／瓶裝水）。",
+          "建議選 19:00 場次（16:30–17:30 先回威斯汀酒廊熱飲保暖＋梅田快速晚餐，御堂筋線一車 24 分直達長居站）。"
+        ],
+        "links": [
+          {
+            "label": "🎟️ 前往 teamLab 官方售票網購票（推薦・可免費改退）",
+            "url": "https://botanicalgarden.ticket.teamlab.art/#/order",
+            "primary": true,
+            "note": "唯一支援改期 3 次與退票"
+          },
+          {
+            "label": "📖 官方繁體中文參觀與購票指南",
+            "url": "https://www.teamlab.art/zh-hant/e/botanicalgarden/",
+            "note": "查詢營業時間與氣象公告"
+          }
+        ]
+      }
     }
   ],
   "dependencies": [
@@ -937,7 +998,7 @@
                 "園內夜間光線暗且有未鋪裝砂石斜坡，一定要穿防滑好走的球鞋，12 月戶外寒冷建議戴毛帽手套與貼暖暖包。",
                 "強烈建議在 teamLab 官網買電子票（手機存 QR 碼），比現場便宜且最晚可在當日 21:00 前免費改期最多 3 次。"
               ],
-              "rainFallback": "若當晚遇大雨或發發布大雨特報，直接於官網點選改期並切換成方案 B「梅田晚餐早休」。",
+              "rainFallback": "若當晚遇大雨或發布大雨特報，直接於官網點選改期或退票，並切換成方案 B「梅田晚餐早休」。",
               "place": {
                 "nameJa": "チームラボ ボタニカルガーデン 大阪（長居植物園）",
                 "addressJa": "大阪府大阪市東住吉区長居公園1-23",
@@ -945,6 +1006,29 @@
                 "hours": "冬季（11/9–1/31）18:00 – 21:30（最後入場 20:30）",
                 "closedDay": "2026/12/14 公休，12/20（日）正常開放",
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka"
+              },
+              "ticketGuide": {
+                "targetDate": "2026/12/20（日）19:00 場次",
+                "partySpec": "大人（高中生以上）× 2 ＋ 小・中學生 × 2（7 歲・10 歲）",
+                "priceNote": "官網預購全家約 ¥5,200–¥5,800（大人 ¥2,000–¥2,200／小中學生 ¥600–¥700）",
+                "policyHighlight": "官網買可免費改期 3 次＋當日 21:00 JST 前可退票，入場前 24 小時開啟 QR Code。",
+                "cautions": [
+                  "嚴禁兒童穿發光鞋／亮燈運動鞋或發光手環；禁止飲食（可帶附蓋水壺）。",
+                  "請確認信箱能收 @botanicalgarden.ticket.teamlab.art 確認信。"
+                ],
+                "links": [
+                  {
+                    "label": "🎟️ 前往 teamLab 官方售票網購票",
+                    "url": "https://botanicalgarden.ticket.teamlab.art/#/order",
+                    "primary": true,
+                    "note": "推薦・唯一可免費改退"
+                  },
+                  {
+                    "label": "📖 官方繁中參觀指南",
+                    "url": "https://www.teamlab.art/zh-hant/e/botanicalgarden/",
+                    "note": "氣象停展與規則公告"
+                  }
+                ]
               }
             },
             {
@@ -1050,6 +1134,40 @@
                 "phone": "0570-20-0606",
                 "hours": "2026/12/21 官方表定 09:00 – 21:00",
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+              },
+              "ticketGuide": {
+                "targetDate": "2026/12/21（一）",
+                "partySpec": "1 日券：成人（12 歲+）× 2 ＋ 兒童（4–11 歲）× 2；快速通關另購 4 張（全齡同價）",
+                "priceNote": "1 日券浮動票價（成人約 ¥9,900 起、兒童約 ¥5,500–¥6,800）；快速通關約 ¥12,000–¥25,000+/人",
+                "policyHighlight": "USJ 現場售票亭已永久關閉！加購快速通關請認明含「超級任天堂世界™ 區域入場保證券」，購買後不可退改。",
+                "cautions": [
+                  "⚠️ 勿誤買「Holiday Kids Free Pass」：僅限日本國內在住者申請。",
+                  "留意 7 歲小孩身高限制：《瑪利歐賽車》與《咚奇剛的瘋狂礦車》陪同門檻 107 cm，《耀西冒險》86 cm。",
+                  "出發前務必把 4 張 1 日券 QR Code 登錄於同一支手機的最新版 USJ 官方 App。"
+                ],
+                "links": [
+                  {
+                    "label": "🎟️ USJ 海外官方購票網（1 日券／快通）",
+                    "url": "https://www.usjticketing.com/",
+                    "primary": true,
+                    "note": "官方直售・英文介面"
+                  },
+                  {
+                    "label": "🟠 Klook 台灣授權購票",
+                    "url": "https://www.klook.com/zh-TW/destination/p50014852-universal-studios-japan/1-things-to-do/",
+                    "note": "台幣結帳・避免海外卡被擋"
+                  },
+                  {
+                    "label": "🔵 KKday 台灣授權購票",
+                    "url": "https://www.kkday.com/zh-tw/product/productlist/usj",
+                    "note": "台幣結帳・官方授權 QR"
+                  },
+                  {
+                    "label": "📖 USJ 繁中票券與規則",
+                    "url": "https://www.usj.co.jp/web/zh/tw/tickets",
+                    "note": "官方中文說明"
+                  }
+                ]
               }
             },
             {
@@ -1132,6 +1250,39 @@
                 "phone": "0570-20-0606",
                 "hours": "2026/12/21 官方表定 09:00 – 21:00（常提前入園）",
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+              },
+              "ticketGuide": {
+                "targetDate": "2026/12/21（一）",
+                "partySpec": "只需買 1 日券：成人（12 歲+）× 2 ＋ 兒童（4–11 歲）× 2（免加購快速通關）",
+                "priceNote": "1 日券浮動票價（12/21 預估成人約 ¥9,900 起、兒童約 ¥5,500–¥6,800）",
+                "policyHighlight": "USJ 現場售票亭已永久關閉！買完電子 QR Code 後，出發前務必先掃進同一支手機的最新版 USJ 官方 App，入園瞬間才能秒搶免費整理券。",
+                "cautions": [
+                  "⚠️ 勿誤買「Holiday Kids Free Pass」：僅限日本國內在住者申請。",
+                  "所有 4 張 1 日券 QR Code 務必登錄在同一支手機的 USJ 官方 App，入園刷閘門後 30 秒內一次幫 4 人抽任天堂免費整理券。"
+                ],
+                "links": [
+                  {
+                    "label": "🎟️ USJ 海外官方購票網（1 日券）",
+                    "url": "https://www.usjticketing.com/",
+                    "primary": true,
+                    "note": "官方直售・英文介面"
+                  },
+                  {
+                    "label": "🟠 Klook 台灣授權購票",
+                    "url": "https://www.klook.com/zh-TW/destination/p50014852-universal-studios-japan/1-things-to-do/",
+                    "note": "台幣結帳・官方 QR 可綁 App"
+                  },
+                  {
+                    "label": "🔵 KKday 台灣授權購票",
+                    "url": "https://www.kkday.com/zh-tw/product/productlist/usj",
+                    "note": "台幣結帳・官方 QR 可綁 App"
+                  },
+                  {
+                    "label": "📖 USJ 官方 App 整理券教學",
+                    "url": "https://www.usj.co.jp/web/zh/tw/enjoy/numbered-ticket/timed-entry-ticket",
+                    "note": "出發前必看綁票步驟"
+                  }
+                ]
               }
             },
             {
