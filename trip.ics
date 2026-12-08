@@ -30,7 +30,7 @@ DTSTART;TZID=Asia/Taipei:20261218T070000
 DTEND;TZID=Asia/Tokyo:20261218T102500
 SUMMARY:去程班機 台灣虎航 IT210 (TPE T1 07:00 → KIX T1 10:25)
 LOCATION:桃園國際機場第一航廈 (TPE T1) → 關西國際機場第一航廈 (KIX T1)
-DESCRIPTION:04:30 開櫃 / 06:15 關櫃。4 人 20kg 託運＋10kg 手提。行動電源限2顆≤100Wh且全程隨身禁用。訂位明細見 Gmail/私密版。
+DESCRIPTION:04:30 開櫃 / 06:15 關櫃（tripool 送機請預約桃園第一航廈 T1）。4 人 20kg 託運＋10kg 手提。行動電源限2顆≤100Wh且全程隨身禁用。訂位明細見 Gmail/私密版。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -60,7 +60,7 @@ DTSTART;TZID=Asia/Tokyo:20261218T150000
 DTEND;TZID=Asia/Tokyo:20261218T173000
 SUMMARY:伏尾温泉 不死王閣 Check-in（露天風呂客房・美山會席一泊二食）
 LOCATION:伏尾温泉 不死王閣\, 大阪府池田市伏尾町128-1 (TEL 072-751-3540)
-DESCRIPTION:附露天風呂客房＋和牛涮涮鍋＆鐵板燒牛排「美山會席」早晚餐（2大2小已預付 ¥74\,550・免費停車 300 台・退房 10:00）。⚠️ 訂單登記 15:00 抵達，若先去日清杯麵館（15:40 才到）務必提前修改抵達時間或致電 072-751-3540！
+DESCRIPTION:附露天風呂客房＋和牛涮涮鍋＆鐵板燒牛排「美山會席」早晚餐（2大2小已預付 ¥74\,550・免費停車 300 台・翌 10:00 退房）。⚠️ 訂單登記 15:00 抵達，若先去日清杯麵館（15:40 才到）務必提前修改抵達時間或致電 072-751-3540！
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -71,11 +71,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:osaka2026-westin-checkin@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261219T150000
-DTEND;TZID=Asia/Tokyo:20261219T163000
+DTSTART;TZID=Asia/Tokyo:20261219T162000
+DTEND;TZID=Asia/Tokyo:20261219T164000
 SUMMARY:大阪威斯汀酒店 Check-in（連住 3 晚 12/19–12/22）
 LOCATION:The Westin Osaka\, 大阪府大阪市北区大淀中1-1-20
-DESCRIPTION:2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小再去 Grand Front 大阪還車。
+DESCRIPTION:2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小入住（妻小可先上酒廊），再去 Grand Front 大阪還車。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -86,15 +86,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:osaka2026-car-return@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261219T163500
-DTEND;TZID=Asia/Tokyo:20261219T171500
-SUMMARY:ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:15 還完）
+DTSTART;TZID=Asia/Tokyo:20261219T165000
+DTEND;TZID=Asia/Tokyo:20261219T172000
+SUMMARY:ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:20 還完）
 LOCATION:オリックスレンタカー グランフロント大阪店\, 大阪府大阪市北区大深町3-1 北館 B1F (TEL 06-6359-2460)
-DESCRIPTION:先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀趕 18:00 前酒廊（省 ¥2\,000/日停車費）。
+DESCRIPTION:先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀會合趕 18:00 前酒廊（省 ¥2\,000/日停車費）。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:15 還完）
+DESCRIPTION:行程提醒：ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:20 還完）
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
@@ -150,7 +150,7 @@ DTSTART;TZID=Asia/Tokyo:20261222T181000
 DTEND;TZID=Asia/Taipei:20261222T202500
 SUMMARY:回程班機 長榮航空 BR129 (KIX T1 18:10 → TPE T2 20:25)
 LOCATION:關西國際機場第一航廈 (KIX T1) → 桃園國際機場第二航廈 (TPE T2)
-DESCRIPTION:建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落為桃園第二航廈 (T2)。訂位明細見 Gmail/私密版。
+DESCRIPTION:建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落桃園第二航廈 (T2)，tripool 接機請預約 T2。訂位明細見 Gmail/私密版。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY

@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.5.0",
-    "updatedAt": "2026-12-08 21:00 CST",
+    "version": "1.6.0",
+    "updatedAt": "2026-12-08 21:20 CST",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -90,7 +90,7 @@
         "停車費率：飯店地下停車場 ¥1,000／小時、房客 ¥2,000／日（因此 12/19 傍晚還車即可省下 3 晚停車費）。"
       ],
       "warnings": [
-        "26F 行政酒廊門禁：12 歲以下兒童僅可入場至每日 18:00，因此 12/19、12/20 行程刻意排在 17:15 左右返抵飯店。"
+        "26F 行政酒廊門禁：12 歲以下兒童僅可入場至每日 18:00，因此 12/19、12/20 行程刻意排在 16:20–17:30 返抵飯店。"
       ]
     },
     {
@@ -126,7 +126,7 @@
       "status": "confirmed",
       "title": "租車：ORIX Rent-A-Car（關西機場 Aeroplaza 1F 取 → Grand Front 大阪北館 B1F 還）",
       "summary": "樂天旅遊已確認並線上預付 ¥31,518（含碰撞險＋特約碰撞險・禁菸・GPS・ETC 機・已備註 IT210）",
-      "windowText": "2026/12/18（五）12:00 KIX 取車 － 2026/12/19（六）20:00 Grand Front 大阪還車（目標 17:10 滿油歸還）",
+      "windowText": "2026/12/18（五）12:00 KIX 取車 － 2026/12/19（六）20:00 Grand Front 大阪還車（目標 17:20 滿油歸還）",
       "publicRef": "預約編號與確認碼已隱私遮罩（請於 Gmail 搜尋樂天旅遊租車確認信，或見私密版）",
       "location": {
         "nameJa": "オリックスレンタカー 関西空港店（エアロプラザ 1F）",
@@ -147,6 +147,50 @@
         "共同駕駛人登記：訂單主駕駛為太太，若 Ben 也要開車務必於現場加登共同駕駛，且「雙方皆須攜帶台灣駕照正本＋日文譯本＋護照」。",
         "取車現場必確認 3 件事：① 租借實體 ETC 卡（訂單僅含車載器 ¥0）、② 池田山區冬季雪胎需求、③ 7 歲小孩是否需要增高墊（日本法定汽座僅限未滿 6 歲，訂單填 0）。"
       ]
+    },
+    {
+      "id": "tpe_airport_transfer",
+      "category": "transfer",
+      "status": "pending",
+      "title": "台灣機場接送：tripool（旅步）桃園機場來回專車（待預約）",
+      "summary": "TBD — 台灣住家 ↔ 桃園機場來回（去程 12/18 TPE T1・回程 12/22 TPE T2・需分兩筆訂單預訂）",
+      "windowText": "去程 2026/12/18（五）04:30 抵 TPE T1 ／ 回程 2026/12/22（二）20:25 抵 TPE T2",
+      "details": [
+        "去程送機（12/18 週五）：紅眼航班 IT210（04:30 開櫃／06:15 關櫃／07:00 起飛），請預約凌晨出發、目標 04:30 抵達「桃園第一航廈 (TPE T1)」。",
+        "回程接機（12/22 週二）：長榮 BR129 預計 20:25 降落「桃園第二航廈 (TPE T2)」，請預約接機航班號 BR129。",
+        "tripool（旅步）規則：來回須分兩筆訂單預訂；浮動計價愈早訂愈優惠；提前取消最高可全額退款；乘車前一天 21:00 會 Email 寄送司機姓名、電話與車牌。"
+      ],
+      "warnings": [
+        "去回程不同航廈！去程 12/18 為「桃園第一航廈 T1」、回程 12/22 為「桃園第二航廈 T2」，下單時務必核對航廈。",
+        "2 大 2 小＋最多 4 件 20 kg 託運大行李（回程可能還有戰利品），請依實際行李箱吋數與數量挑選五人座休旅或九人座商旅。"
+      ],
+      "blocks": [
+        "day1_tpe_transfer",
+        "day5_tpe_transfer"
+      ],
+      "ticketGuide": {
+        "targetDate": "2026/12/18 去程 T1 ＋ 12/22 回程 T2",
+        "partySpec": "2 大 2 小（7 歲・10 歲）＋ 4 件 20 kg 大行李（建議確認休旅或九人座空間；兩趟分別下單）",
+        "priceNote": "tripool 官網即時浮動報價（愈早訂愈便宜；提前取消最高全額退款）",
+        "policyHighlight": "去程填「桃園機場第一航廈 T1（IT210・目標 04:30 到）」；回程填「桃園機場第二航廈 T2（BR129・20:25 抵達）」！",
+        "cautions": [
+          "⚠️ 來回需分開下 2 筆訂單，且去程是 T1、回程是 T2，請務必分開核對航廈。",
+          "乘車前一天 21:00 會收到司機與車牌通知信，記得開手機確認；訂完後把兩筆訂單確認信轉寄給我就能加入行程與行事曆。"
+        ],
+        "links": [
+          {
+            "label": "🚐 前往 tripool（旅步）桃園機場接送即時試算＆預約",
+            "url": "https://www.tripool.app/airport-transfer/taiwan/taoyuan-airport",
+            "primary": true,
+            "note": "官方線上查價・24H 派車"
+          },
+          {
+            "label": "🌐 tripool（旅步）官網首頁",
+            "url": "https://www.tripool.app/",
+            "note": "查詢訂單與常見問題"
+          }
+        ]
+      }
     },
     {
       "id": "usj_tickets",
@@ -270,7 +314,7 @@
       "status": "resolved",
       "title": "✅ 已確認：伏尾温泉 不死王閣（露天風呂客房・美山會席一泊二食）",
       "impacts": [
-        "12/18 登記抵達 15:00（若先逛杯麵館 15:40 才到須提前改 16:00 或致電 072-751-3540）、12/19 10:00 退房",
+        "12/18 登記抵達 15:00、12/19 10:00 準時退房（不提早）",
         "2 大 2 小已預付 ¥74,550（含早晚餐、入湯稅與免費停車 300 台，不需接駁車）"
       ],
       "actionWhenEmailArrives": "已整合不死王閣確認信內容（訂房編號僅保存於私密版）。"
@@ -282,10 +326,45 @@
       "title": "✅ 已確認：ORIX 關西機場 Aeroplaza 1F 取車 → Grand Front 大阪北館 B1F 還車",
       "impacts": [
         "12/18 12:00 準時於 KIX Aeroplaza 1F 取車（免接駁車；延誤須致電 072-456-8780）",
-        "12/19 最晚 20:00 前於 Grand Front 大阪北館 B1F 還車（距威斯汀僅步程 7–9 分；目標 17:10 滿油歸還）",
-        "取車現場確認：加登共同駕駛（雙方駕照＋譯本＋護照）、實體 ETC 卡、雪胎與 7 歲增高墊"
+        "12/19 最晚 20:00 前於 Grand Front 大阪北館 B1F 還車（距威斯汀僅步程 7–9 分；目標 17:20 滿油歸還）"
       ],
       "actionWhenEmailArrives": "已整合樂天旅遊 ORIX 確認信與周邊加油站／還車導航資訊（訂單號與確認碼僅保存於私密版）。"
+    },
+    {
+      "id": "dep_tpe_tripool",
+      "upstreamBookingId": "tpe_airport_transfer",
+      "status": "pending",
+      "title": "台灣機場來回叫車待辦：預約 tripool（旅步）桃園機場接送（去程 T1 ／ 回程 T2）",
+      "impacts": [
+        "去程 12/18（五）紅眼航班 IT210：預約凌晨送機、目標 04:30 抵「桃園第一航廈 T1」（06:15 關櫃）",
+        "回程 12/22（二）長榮 BR129：20:25 降落「桃園第二航廈 T2」（⚠️ 與去程不同航廈！tripool 來回須分 2 筆下單）",
+        "2 大 2 小＋4 件 20 kg 託運行李請確認車型空間（浮動計價愈早訂愈便宜；前一日 21:00 寄司機資訊）"
+      ],
+      "actionWhenEmailArrives": "從上方「線上購票＆叫車預約專區」點開 tripool 完成來回兩筆預約後，把確認信轉寄或告訴我上車時間，即更新進行程與 `.ics`。"
+    },
+    {
+      "id": "dep_driving_prep",
+      "upstreamBookingId": "car_rental",
+      "status": "pending",
+      "title": "日本自駕必辦＆ORIX 取車待確認：雙方「台灣駕照正本＋日文譯本＋護照」＆ ETC 卡／雪胎／增高墊",
+      "impacts": [
+        "出發前至監理站或線上辦妥「太太與 Ben 兩人」的台灣駕照日文譯本，連同台灣駕照正本與護照一併收進隨身證件袋",
+        "ORIX 訂單主駕駛為太太；若 Ben 也要輪流開車，12/18 取車務必現場加登共同駕駛人",
+        "取車櫃檯現場確認 3 件事：① 租借實體 ETC 卡（訂單僅含車載器 ¥0）、② 池田山區冬季雪胎、③ 7 歲小孩是否需要增高墊（訂單填 0）"
+      ],
+      "actionWhenEmailArrives": "辦妥雙方日文譯本並決定好現場加購項目後告訴我，即可將此待辦標記完成。"
+    },
+    {
+      "id": "dep_fushioukaku_eta",
+      "upstreamBookingId": "onsen_hotel",
+      "status": "pending",
+      "title": "不死王閣 12/18 抵達時間待確認（訂單登記 15:00；先逛杯麵館 15:40 到須提前改 16:00 或致電）",
+      "impacts": [
+        "確認信提醒逾時未聯恐視同自動取消；走方案 A 先逛日清杯麵博物館約 15:40 才到不死王閣",
+        "出發前於不死王閣訂房管理頁改為 16:00 抵達（或當天 14:30 前電 072-751-3540），並可視方便印一份確認信紙本備查",
+        "若改走方案 B 直奔溫泉則剛好 15:00 準時入住，無須變更"
+      ],
+      "actionWhenEmailArrives": "完成線上改為 16:00 抵達（或拍板直奔方案 B）後告訴我，即可將此項標記完成。"
     },
     {
       "id": "dep_usj_strategy",
@@ -367,7 +446,7 @@
           "label": "方案 B：取車後直奔不死王閣（準時 15:00 入住早泡湯・早起備案）",
           "shortLabel": "B 直奔溫泉",
           "badge": "準時15:00入住・早補眠",
-          "recommendedFor": "清晨搭紅眼虎航後 7 歲或 10 歲小孩需要提早進旅館午睡、且想準時對上訂單登記的 15:00 抵達時間時使用；杯麵館可延至 12/19 09:30 開館玩",
+          "recommendedFor": "清晨搭紅眼虎航後 7 歲或 10 歲小孩需要提早進旅館午睡、且想準時對上訂單登記的 15:00 抵達時間時使用；杯麵館可延至 12/19 10:00 退房後順路玩",
           "summary": "在機場吃飽並 12:00 取車後放慢車速開往池田山谷，剛好 15:00 準時抵達不死王閣 Check-in 進露天風呂客房先午睡泡湯，完全不需改抵達時間！",
           "transitSummary": "ORIX 關西機場店（Aeroplaza）→（阪神高速約 75–80 分）伏尾温泉 不死王閣",
           "costEstimate": "旅館 300 台免費平面停車",
@@ -388,7 +467,7 @@
               "title": "自駕直奔伏尾温泉 不死王閣（準時 15:00 抵達辦理入住）",
               "status": "planned",
               "category": "car",
-              "summary": "讓小孩在車上小睡補眠，準時對上訂單登記的 15:00 抵達時間停進免費停車場、慢步進房享受私人露天風呂；杯麵館改排明天 12/19 09:30。",
+              "summary": "讓小孩在車上小睡補眠，準時對上訂單登記的 15:00 抵達時間停進免費停車場、慢步進房享受私人露天風呂；杯麵館改排明天 12/19 10:00 退房後順路玩。",
               "tips": [
                 "汽車導航可直接輸入不死王閣電話「072-751-3540」最方便定位。",
                 "走此方案可準時於 15:00 抵達，無須另外聯繫旅館延後入住時間。"
@@ -408,33 +487,33 @@
     "day2_morning": {
       "id": "day2_morning",
       "dayDate": "2026-12-19",
-      "title": "12/19（六）上午離開不死王閣後（萬博公園 vs 補逛杯麵館）",
-      "subtitle": "從不死王閣出發走國道／中國自動車道約 25–30 分即達萬博紀念公園；若昨天 12/18 沒去杯麵館也可趁早玩完再往萬博！",
+      "title": "12/19（六）10:00 退房離開不死王閣後（萬博公園 vs 補逛杯麵館）",
+      "subtitle": "充分享受不死王閣晨湯與早餐至 10:00 退房！開車約 25–30 分即達萬博紀念公園；若昨天 12/18 沒去杯麵館也可 10:15 順路玩完再往萬博！",
       "defaultOptionId": "d2_expo_first",
       "options": [
         {
           "id": "d2_expo_first",
-          "label": "方案 A：不死王閣 → 萬博紀念公園（太陽之塔＋EXPOCITY 午餐・照你需求最順）",
+          "label": "方案 A：10:00 退房 → 萬博紀念公園（太陽之塔＋EXPOCITY 午餐・照你需求最順）",
           "shortLabel": "A 萬博公園",
           "badge": "照需求・小孩免費",
-          "recommendedFor": "昨天 12/18 已順利完成日清杯麵博物館；今天從從容容退房後直接來萬博紀念公園＋EXPOCITY 吃午餐，下午順路去門真 Outlet！",
-          "summary": "萬博紀念公園自 2026/4/1 起小中學生入園免費（大人 ¥450）！帶孩子拍太陽之塔、逛自然文化園跟超長滾輪溜滑梯，中午步行 5 分到隔壁 LaLaport EXPOCITY 吃飯。",
-          "transitSummary": "不死王閣 →（車程約 25–30 分）萬博紀念公園東／中央停車場 →（步行）EXPOCITY 午餐",
+          "recommendedFor": "昨天 12/18 已順利完成日清杯麵博物館；今天睡飽泡完晨湯 10:00 準時退房，10:30 輕鬆進萬博紀念公園＋EXPOCITY 吃午餐，下午順路去門真 Outlet！",
+          "summary": "萬博紀念公園自 2026/4/1 起小中學生入園免費（大人 ¥450）！10:30–12:15 帶孩子拍太陽之塔、逛自然文化園跟超長滾輪溜滑梯，12:20 步行 5 分到隔壁 LaLaport EXPOCITY 吃飯。",
+          "transitSummary": "不死王閣（10:00 退房）→（車程約 25–30 分）萬博紀念公園東／中央停車場 →（步行）EXPOCITY 午餐",
           "costEstimate": "入園費大人 ¥450 × 2 ＋ 國小生免費 = ¥900（另加公園停車費假日 ¥1,300 起或停 EXPOCITY 享消費折抵）",
           "rainFallback": "遇冷雨直接改停一旁的 LaLaport EXPOCITY 室內大型停車場，逛商場＆全室內互動館 NIFREL 零淋雨。",
           "exitTransitMinutes": 0,
-          "exitNote": "12:55 於 EXPOCITY 午餐完畢取車出發前往下午的 Outlet（開往三井門真僅 20–25 分）。",
+          "exitNote": "13:20 於 EXPOCITY 午餐完畢取車出發前往下午的 Outlet（開往三井門真僅 20–25 分）。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_expo_park",
-              "startTime": "09:45",
-              "endTime": "11:50",
+              "startTime": "10:30",
+              "endTime": "12:15",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 30,
               "transitMode": "car",
-              "transitNote": "09:15 離開不死王閣 → 走國道 171 / 中國吹田方向約 25–30 分抵達萬博紀念公園",
+              "transitNote": "10:00 退房離開不死王閣 → 走國道 171 / 中國吹田方向約 25–30 分抵達萬博紀念公園",
               "title": "萬博紀念公園（自然文化園・太陽之塔・大型親子溜滑梯）",
               "status": "planned",
               "category": "park",
@@ -456,8 +535,8 @@
             {
               "kind": "event",
               "id": "opt_d2_expo_lunch",
-              "startTime": "11:55",
-              "endTime": "12:55",
+              "startTime": "12:20",
+              "endTime": "13:20",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 5,
@@ -479,31 +558,31 @@
         },
         {
           "id": "d2_cupnoodles_expo",
-          "label": "方案 B：09:30 先補玩杯麵館 ＋ 11:15 萬博公園太陽之塔速遊（昨天沒去杯麵適用）",
+          "label": "方案 B：10:15 順路補玩杯麵館 ＋ 11:55 萬博公園太陽之塔速遊（昨天沒去杯麵適用）",
           "shortLabel": "B 杯麵＋萬博",
           "badge": "12/18 沒去杯麵補排",
-          "recommendedFor": "若 12/18 抵達選擇直奔不死王閣休息沒去杯麵館，可趁退房後 09:30 開館一早進杯麵館 DIY，再去萬博公園拍太陽之塔＋吃飯",
-          "summary": "09:30 準時開館進杯麵館搶頭香完成 DIY，10:45 開往萬博公園拍太陽之塔＆小孩放電 1 小時，12:00 EXPOCITY 吃飯。",
-          "transitSummary": "不死王閣 →（10–15 分）池田杯麵館 →（25–30 分）萬博紀念公園 ＆ EXPOCITY",
+          "recommendedFor": "若 12/18 抵達選擇直奔不死王閣休息沒去杯麵館，可 10:00 退房後順路 10 分鐘車程進杯麵館 DIY，再去萬博公園拍太陽之塔＋吃飯",
+          "summary": "10:00 退房順路 10:15 進杯麵館完成 DIY（70 分鐘），11:55 抵萬博公園拍太陽之塔＆ 12:30 進 EXPOCITY 吃午餐。",
+          "transitSummary": "不死王閣（10:00 退房）→（10–15 分）池田杯麵館 →（25–30 分）萬博紀念公園 ＆ EXPOCITY",
           "costEstimate": "杯麵 DIY ¥500/杯 × 4 ＋ 萬博公園大人 ¥450 × 2（兒童免費）",
           "rainFallback": "下午直接切至全室內「三井 Outlet 大阪門真」或留 EXPOCITY 逛街。",
           "exitTransitMinutes": 0,
-          "exitNote": "12:55 午餐後可直接往三井 Outlet 大阪門真出發。",
+          "exitNote": "13:20 午餐後可直接往三井 Outlet 大阪門真出發。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_cupnoodles_am",
-              "startTime": "09:30",
-              "endTime": "10:45",
+              "startTime": "10:15",
+              "endTime": "11:25",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 15,
               "transitMode": "car",
-              "transitNote": "從不死王閣往池田車站南下僅約 10–15 分鐘直達杯麵館",
-              "title": "日清杯麵博物館 大阪池田（09:30 開館第一批 DIY・補排專用）",
+              "transitNote": "10:00 退房離開不死王閣往池田車站南下僅約 10–15 分鐘直達杯麵館",
+              "title": "日清杯麵博物館 大阪池田（10:00 退房順路 DIY・補排專用）",
               "status": "planned",
               "category": "activity",
-              "summary": "週六建議 09:30 開門就入場做 My CUPNOODLES（75 分鐘充裕完成＋拍照買紀念品）。",
+              "summary": "退房順路 10:15 入場做 My CUPNOODLES（70 分鐘完成彩繪封膜＋買紀念品；週六人潮較週五稍多建議先排 DIY）。",
               "place": {
                 "nameJa": "カップヌードルミュージアム 大阪池田",
                 "addressJa": "大阪府池田市満寿美町8-25",
@@ -515,8 +594,8 @@
             {
               "kind": "event",
               "id": "opt_d2_expo_quick",
-              "startTime": "11:15",
-              "endTime": "12:55",
+              "startTime": "11:55",
+              "endTime": "13:20",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 30,
@@ -525,7 +604,7 @@
               "title": "萬博紀念公園（太陽之塔廣場拍照）＋ EXPOCITY 午餐",
               "status": "planned",
               "category": "park",
-              "summary": "拍太陽之塔正背面＋自然文化園快閃散步，約 12:00 進 LaLaport EXPOCITY 吃午餐。",
+              "summary": "拍太陽之塔正背面＋自然文化園快閃散步，約 12:30 進 LaLaport EXPOCITY 吃午餐。",
               "place": {
                 "nameJa": "万博記念公園（太陽の塔・自然文化園）",
                 "addressJa": "大阪府吹田市千里万博公園1-1",
@@ -541,8 +620,8 @@
     "day2_outlet": {
       "id": "day2_outlet",
       "dayDate": "2026-12-19",
-      "title": "12/19 午後 Outlet 分支（萬博出發・15:55 抵威斯汀卸行李）",
-      "subtitle": "從萬博紀念公園出發，最順路首選為沿中央環狀線南下僅 20–25 分的「三井 Outlet 大阪門真」（全室內不怕冷！），皆嚴格控制 15:55 到威斯汀＆趕上還車與 26F 酒廊。",
+      "title": "12/19 午後 Outlet 分支（萬博出發・16:20 抵威斯汀卸行李）",
+      "subtitle": "從萬博紀念公園出發，最順路首選為沿中央環狀線南下僅 20–25 分的「三井 Outlet 大阪門真」（全室內不怕冷！），16:20 抵威斯汀卸行李讓妻小進房／酒廊，再去 7–9 分外的 Grand Front 北館還車。",
       "defaultOptionId": "branch_kadoma",
       "options": [
         {
@@ -550,19 +629,19 @@
           "label": "分支 A：三井 Outlet 大阪門真 & LaLaport（萬博直通 20 分・全室內最推）",
           "shortLabel": "A 大阪門真",
           "badge": "距萬博20分・全室內",
-          "recommendedFor": "離開萬博紀念公園往南直開中央環狀線只要 20 分！全館有空調不受冬天冷風下雨影響，且回梅田威斯汀只要 35–40 分最不趕車。",
-          "summary": "Mitsui Outlet Park（2F）與 LaLaport 門真（1F・3F）雙合體約 250 店；13:20–15:15 連逛近 2 小時後順路走阪神高速回威斯汀卸行李與還車。",
+          "recommendedFor": "離開萬博紀念公園往南直開中央環狀線只要 20 分！全館有空調不受冬天冷風下雨影響，逛滿近 2 小時回梅田威斯汀只要 35–40 分最不趕車。",
+          "summary": "Mitsui Outlet Park（2F）與 LaLaport 門真（1F・3F）雙合體約 250 店；13:45–15:40 連逛近 2 小時後順路走阪神高速回威斯汀卸行李與還車。",
           "transitSummary": "萬博／EXPOCITY →（中央環狀線南下約 20–25 分）門真 Outlet →（阪神高速約 35–40 分）大阪威斯汀",
           "costEstimate": "近畿／阪神高速過路費約 ¥900–¥1,300",
           "rainFallback": "100% 全室內商場，寒流雨天零影響。",
           "exitTransitMinutes": 40,
-          "exitNote": "15:15 準時由門真出發回威斯汀，約 35–40 分即可抵達大廳卸行李（15:55）。",
+          "exitNote": "15:40 準時由門真出發回威斯汀，約 35–40 分抵達大廳卸行李（16:20）。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_kadoma",
-              "startTime": "13:20",
-              "endTime": "15:15",
+              "startTime": "13:45",
+              "endTime": "15:40",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 25,
@@ -573,7 +652,7 @@
               "category": "shopping",
               "summary": "營業時間 10:00–21:00；2F 集結運動與精品 Outlet，1F 有黑門市場美食街與超市，戰利品直接塞後車廂！",
               "tips": [
-                "週六下午車潮較多，建議 15:10 去取車、15:15 準時駛上高速回梅田威斯汀。"
+                "週六下午車潮較多，若要趕威斯汀 18:00 前酒廊建議 15:35 取車、15:40 出發；若改跳過本日酒廊（ORIX 營業至 20:00），也可彈性逛到 17:00 再回市區。"
               ],
               "rainFallback": "全室內冷暖氣購物中心，完全不怕下雨。",
               "place": {
@@ -592,28 +671,28 @@
           "label": "分支 B：神戶三田 Premium Outlets（規模最大・須抓緊回程時間）",
           "shortLabel": "B 神戶三田",
           "badge": "西日本最大・較趕",
-          "recommendedFor": "特別想逛西日本最大 210 店室外 Outlet 園區（注意：從萬博往北西需 40–45 分，加上回梅田 65 分，建議 14:50 必出發）",
+          "recommendedFor": "特別想逛西日本最大 210 店室外 Outlet 園區（注意：從萬博往北西需 40–45 分，加上回梅田 65 分，建議 15:15 必出發）",
           "summary": "有空橋直連 AEON Mall 神戶北與 LEGO／Nike／童裝品牌，免費停車；但這趟走萬博線再轉神戶三田合計會比門真多花約 45 分行車。",
           "transitSummary": "萬博／EXPOCITY →（中國道約 40–45 分）神戶三田 →（中國・阪神高速約 60–65 分）大阪威斯汀",
           "costEstimate": "往返高速公路過路費約 ¥2,000–¥2,800；Outlet 免費停車",
           "rainFallback": "經連通天橋改逛全室內 AEON Mall 神戶北。",
           "exitTransitMinutes": 65,
-          "exitNote": "最晚 14:50 出發往大阪市區，預留 65 分車程於 15:55 抵威斯汀大廳。",
+          "exitNote": "最晚 15:15 出發往大阪市區，預留 65 分車程於 16:20 抵威斯汀大廳。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_kobe_sanda",
-              "startTime": "13:40",
-              "endTime": "14:50",
+              "startTime": "14:05",
+              "endTime": "15:15",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 45,
               "transitMode": "car",
               "transitNote": "從萬博由中國吹田 IC 上中國自動車道往神戶三田約 40–45 分",
-              "title": "神戶三田 Premium Outlets 快閃血拼（14:50 準時上車回城）",
+              "title": "神戶三田 Premium Outlets 快閃血拼（15:15 準時上車回城）",
               "status": "planned",
               "category": "shopping",
-              "summary": "營業時間 10:00–20:00；挑重點品牌快逛 70 分鐘後立即上高速回大阪，避免趕不上梅田還車。",
+              "summary": "營業時間 10:00–20:00；挑重點品牌快逛 70 分鐘後立即上高速回大阪（若跳過本日 18:00 酒廊，因 ORIX 開到 20:00 亦可多逛至 16:45）。",
               "tips": [
                 "山區冬日氣溫比市區低 2–3°C，注意幫孩子防風。"
               ],
@@ -633,19 +712,19 @@
           "label": "分支 C：免換車地點！午後續逛 LaLaport EXPOCITY ＆ NIFREL 水生館",
           "shortLabel": "C 續逛 EXPOCITY",
           "badge": "免移動・親子最強",
-          "recommendedFor": "如果午飯後不想再趕車換點、或小孩還想看海遊館姊妹館「NIFREL」跟大摩天輪，直接原地玩滿到 15:15 回威斯汀！",
+          "recommendedFor": "如果午飯後不想再趕車換點、或小孩還想看海遊館姊妹館「NIFREL」跟大摩天輪，直接原地玩滿到 15:40 回威斯汀！",
           "summary": "EXPOCITY 本身就是約 300 間店的大型商場（含童裝、運動、大摩天輪 Redhorse Osaka Wheel 與全室內 NIFREL 活生生博物館），全程免再開車找車位。",
           "transitSummary": "原地不動直接逛 EXPOCITY →（新御堂／阪神高速約 35–40 分）大阪威斯汀",
           "costEstimate": "NIFREL 大人 ¥2,200・小學生 ¥1,100；商場逛街享停車折抵",
           "rainFallback": "全室內 NIFREL 與 LaLaport 百貨，遇雨 0 影響。",
           "exitTransitMinutes": 40,
-          "exitNote": "15:15 從 EXPOCITY 出發沿新御堂筋南下梅田，約 35–40 分抵達威斯汀（15:55）。",
+          "exitNote": "15:40 從 EXPOCITY 出發沿新御堂筋南下梅田，約 35–40 分抵達威斯汀（16:20）。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_expocity_pm",
-              "startTime": "13:05",
-              "endTime": "15:15",
+              "startTime": "13:30",
+              "endTime": "15:40",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 10,
@@ -654,7 +733,7 @@
               "title": "LaLaport EXPOCITY 逛街 ＆ NIFREL 互動水生動物園",
               "status": "planned",
               "category": "activity",
-              "summary": "帶孩子近距離看白老虎、迷你河馬、水豚放養區與光影球廳「WONDER MOMENTS」（全程室內約 1.5–2 小時），買完東西輕鬆開回飯店。",
+              "summary": "帶孩子近距離看白老虎、迷你河馬、水豚放養區與光影球廳「WONDER MOMENTS」（全程室內約 2 小時），買完東西輕鬆開回飯店。",
               "place": {
                 "nameJa": "NIFREL（ニフレル／EXPOCITY内）",
                 "addressJa": "大阪府吹田市千里万博公園2-1",
@@ -1696,7 +1775,7 @@
           "category": "airport",
           "summary": "確認 4 件 20 kg 託運＋手提 ≤10 kg/人；把行動電源全數放在隨身包包裡、不要放託運也不要在機上使用。",
           "tips": [
-            "務必從桃園「第一航廈」出發（回程才降落第二航廈，機場接送或停車請看清楚）。",
+            "去程叫 tripool（旅步）送機請務必填「桃園第一航廈 (TPE T1)」（回程 12/22 才降落第二航廈），目標 04:30 抵航廈，出發前一日 21:00 確認司機與車牌。",
             "起飛前 45 分鐘（06:15）準時關閉報到櫃檯。"
           ]
         },
@@ -1812,14 +1891,14 @@
     {
       "date": "2026-12-19",
       "dayLabel": "Day 2｜12/19（六）",
-      "title": "不死王閣 → 萬博紀念公園 → 門真 Outlet → 威斯汀 ＆ 還車",
-      "theme": "北大阪環狀自駕精華（免繞遠路＋17:15 前還車省 ¥2,000/日）",
+      "title": "不死王閣 10:00 退房 → 萬博公園 → 門真 Outlet → 威斯汀 ＆ 還車",
+      "theme": "睡飽泡完晨湯 10:00 退房 ＋ 北大阪環狀自駕 ＋ 17:20 還車省停車費",
       "hasRentalCar": true,
       "transportMode": "ORIX 自駕（傍晚於 Grand Front 大阪北館還車，之後全程大眾運輸）",
-      "energyNote": "一早從不死王閣出發只需 25–30 分就到萬博紀念公園＆EXPOCITY；下午優先接只要 20 分車程且全室內的「三井 Outlet 大阪門真」，把戰利品全部放車廂直到 15:55 開到威斯汀大廳卸完人車再去 7–9 分步程外的 Grand Front 北館還車！",
+      "energyNote": "享受不死王閣露天風呂客房與早餐到最晚 10:00 準時退房不趕早！開車 25–30 分即抵萬博紀念公園＆EXPOCITY，午後直奔全室內「三井 Outlet 大阪門真」逛到 15:40，16:20 先到威斯汀放行李讓妻小先進房／上酒廊，再去 7–9 分步程外的 Grand Front 北館還車，17:30 還能會合趕上 18:00 前酒廊！",
       "cutoffAlerts": [
-        "不死王閣退房上限 10:00（建議 09:15 出發）；萬博紀念公園 09:30 開園（小中學生免費・大人 ¥450）",
-        "ORIX GRAND FRONT 大阪店預約還車至 20:00（門市營業 08:00–20:00・目標 17:10 還完省威斯汀 ¥2,000/日停車費）",
+        "不死王閣最晚退房 10:00（充分享受露天風呂晨湯＆早餐，10:00 準時退房出發）",
+        "ORIX GRAND FRONT 大阪店預約還車至 20:00（營業 08:00–20:00・目標 17:20 還完省威斯汀 ¥2,000/日停車費；若想逛久一點也能晚點還）",
         "威斯汀 26F 行政酒廊兒童限至 18:00"
       ],
       "slots": [
@@ -1827,15 +1906,15 @@
           "kind": "event",
           "id": "d2_onsen_morning",
           "startTime": "08:00",
-          "endTime": "09:15",
+          "endTime": "10:00",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
           "transitMinutes": 0,
           "transitMode": "none",
-          "title": "不死王閣 露天風呂晨湯・早餐・09:15 退房裝車出發",
+          "title": "不死王閣 露天風呂晨湯・早餐・10:00 準時退房裝車出發",
           "status": "confirmed",
           "category": "hotel",
-          "summary": "享用含在方案內的飯店早餐與客房露天風呂晨湯；將行李搬上後車廂（退房截止 10:00，已預付免現場大額結帳），09:15 先行出發前往萬博紀念公園時間最充裕！"
+          "summary": "不提早退房！從容享用含在方案內的飯店早餐並再泡一次客房私人露天風呂，悠閒整理行李裝車，對準最晚退房時間 10:00 退房出發（房費已預付，手續快速）。"
         },
         {
           "kind": "optionGroupRef",
@@ -1848,8 +1927,8 @@
         {
           "kind": "event",
           "id": "d2_westin_dropoff",
-          "startTime": "15:55",
-          "endTime": "16:25",
+          "startTime": "16:20",
+          "endTime": "16:40",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
           "transitMinutes": 0,
@@ -1857,7 +1936,7 @@
           "title": "抵達大阪威斯汀酒店：門廳卸行李與妻小先 Check-in",
           "status": "confirmed",
           "category": "hotel",
-          "summary": "先請飯店門房把行李下車、辦入住進房安頓妻小，車上保持空車再去還車點最輕鬆！入住已確認 2 大 2 小免加床費。",
+          "summary": "請飯店門房卸行李並先讓妻小 Check-in 進房（妻小甚至可先去 26F 行政酒廊吃點心！），空車去還車最輕鬆。入住已確認 2 大 2 小免加床費。",
           "place": {
             "nameJa": "ウェスティンホテル大阪",
             "addressJa": "大阪府大阪市北区大淀中1-1-20",
@@ -1869,8 +1948,8 @@
         {
           "kind": "event",
           "id": "d2_car_return",
-          "startTime": "16:35",
-          "endTime": "17:10",
+          "startTime": "16:50",
+          "endTime": "17:20",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
           "transitMinutes": 10,
@@ -1879,11 +1958,11 @@
           "title": "ORIX GRAND FRONT 大阪店還車（北館 B1F 櫃檯／地下停車場）",
           "status": "confirmed",
           "category": "car",
-          "summary": "訂單最晚還車時間為 20:00（門市 08:00–20:00）；目標 17:10 前滿油歸還並確認 ETC 費用，還車後經 Grand Green Osaka 步行僅 7–9 分鐘即回威斯汀，輕鬆趕上 18:00 前酒廊且省 3 晚停車費 ¥6,000！",
+          "summary": "訂單最晚還車時間為 20:00（門市 08:00–20:00）；目標 17:20 前滿油歸還並確認 ETC 費用，還車後經 Grand Green Osaka 步行僅 7–9 分鐘回威斯汀會合（省 3 晚停車費 ¥6,000）！",
           "tips": [
             "鄰近加油站①：ENEOS 鷺洲 SS（大阪府大阪市福島区福島6-13-16・週六 08:00–19:00・距約 940m）。",
             "鄰近加油站②：Cosmo 豊崎 SS／セルフピュア豊崎（大阪府大阪市北区豊崎5-3-20・24 小時營業・距約 1.0km）或 ENEOS 浄正橋 SS（週六 07:00–21:00）。",
-            "加滿 Regular（レギュラー）後務必保留加油收據交給 ORIX 櫃檯查驗；車內檢查手機充電線、ETC 卡與小孩物品是否全數拿齊。"
+            "加滿 Regular（レギュラー）後務必保留加油收據交給 ORIX 櫃檯查驗；因預約還車至 20:00，若當天門真 Outlet 想多逛 1 小時（跳過本日酒廊，隔天 12/20 仍有酒廊）也非常有餘裕。"
           ],
           "place": {
             "nameJa": "オリックスレンタカー グランフロント大阪店（北館 B1F）",
@@ -1896,17 +1975,17 @@
         {
           "kind": "event",
           "id": "d2_westin_lounge",
-          "startTime": "17:20",
+          "startTime": "17:30",
           "endTime": "17:55",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
           "transitMinutes": 9,
           "transitMode": "walk",
-          "transitNote": "從 Grand Front 大阪北館經 Grand Green Osaka 步行約 7–9 分鐘返抵威斯汀",
+          "transitNote": "從 Grand Front 大阪北館經 Grand Green Osaka 步行約 7–9 分鐘返抵威斯汀與妻小會合",
           "title": "威斯汀 26F 行政酒廊（⚠️ 12 歲以下限至 18:00）",
           "status": "confirmed",
           "category": "lounge",
-          "summary": "白金會員全家 4 人免費享用飲料與輕食；記得在 18:00 兒童時段結束前帶小孩下樓。"
+          "summary": "白金會員全家 4 人免費享用飲料與輕食（妻小可於 16:40 先進場，還車回來剛好會合）；記得在 18:00 兒童時段結束前帶小孩下樓。"
         },
         {
           "kind": "event",
@@ -2068,7 +2147,10 @@
           "title": "長榮航空 BR129（18:10 KIX T1 → 20:25 CST 桃園機場 T2）",
           "status": "confirmed",
           "category": "flight",
-          "summary": "B787-10 機型，2 份兒童餐（CHML）已確認；降落為桃園「第二航廈 (T2)」請留意接送與停車位置。"
+          "summary": "B787-10 機型，2 份兒童餐（CHML）已確認；降落為桃園「第二航廈 (T2)」請留意 tripool 接機上車點。",
+          "tips": [
+            "回程降落桃園「第二航廈 (TPE T2)」（與去程第一航廈不同！），預約 tripool（旅步）接機請務必填寫 T2 並留意前一日 21:00 寄送的司機資訊。"
+          ]
         }
       ]
     }
@@ -2076,7 +2158,7 @@
   "checklists": [
     {
       "id": "chk_docs",
-      "title": "出發前必備證件與手機準備",
+      "title": "出發前必備證件與交通預約準備",
       "items": [
         {
           "id": "doc_1",
@@ -2085,7 +2167,7 @@
         },
         {
           "id": "doc_2",
-          "text": "台灣駕照正本 ＋ 日文譯本（正副駕駛皆帶，取車必查）",
+          "text": "【待辦】雙方皆辦妥「台灣駕照日文譯本」（監理站／線上申請），連同台灣駕照正本與護照一併帶齊（ORIX 主駕駛太太＋共同駕駛 Ben 皆須查驗）",
           "priority": "high"
         },
         {
@@ -2096,6 +2178,11 @@
         {
           "id": "doc_4",
           "text": "行動電源每人限 2 顆 ≤100 Wh、一律放隨身包包（虎航機上禁用且不可放頭頂櫃）",
+          "priority": "high"
+        },
+        {
+          "id": "doc_5",
+          "text": "【待辦】預約台灣 tripool（旅步）桃園機場來回專車（去程 12/18 凌晨送至 TPE T1 趕 04:30 開櫃；回程 12/22 20:25 抵 TPE T2 接機；兩趟分開下單，乘車前一日 21:00 查收司機資訊）",
           "priority": "high"
         }
       ]
@@ -2260,7 +2347,7 @@
       "location": "桃園國際機場第一航廈 (TPE T1) → 關西國際機場第一航廈 (KIX T1)",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 180,
-      "descriptionPublic": "04:30 開櫃 / 06:15 關櫃。4 人 20kg 託運＋10kg 手提。行動電源限2顆≤100Wh且全程隨身禁用。訂位明細見 Gmail/私密版。"
+      "descriptionPublic": "04:30 開櫃 / 06:15 關櫃（tripool 送機請預約桃園第一航廈 T1）。4 人 20kg 託運＋10kg 手提。行動電源限2顆≤100Wh且全程隨身禁用。訂位明細見 Gmail/私密版。"
     },
     {
       "uid": "osaka2026-car-pickup@trip",
@@ -2282,29 +2369,29 @@
       "location": "伏尾温泉 不死王閣, 大阪府池田市伏尾町128-1 (TEL 072-751-3540)",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 60,
-      "descriptionPublic": "附露天風呂客房＋和牛涮涮鍋＆鐵板燒牛排「美山會席」早晚餐（2大2小已預付 ¥74,550・免費停車 300 台・退房 10:00）。⚠️ 訂單登記 15:00 抵達，若先去日清杯麵館（15:40 才到）務必提前修改抵達時間或致電 072-751-3540！"
+      "descriptionPublic": "附露天風呂客房＋和牛涮涮鍋＆鐵板燒牛排「美山會席」早晚餐（2大2小已預付 ¥74,550・免費停車 300 台・翌 10:00 退房）。⚠️ 訂單登記 15:00 抵達，若先去日清杯麵館（15:40 才到）務必提前修改抵達時間或致電 072-751-3540！"
     },
     {
       "uid": "osaka2026-westin-checkin@trip",
       "summary": "大阪威斯汀酒店 Check-in（連住 3 晚 12/19–12/22）",
-      "startIso": "2026-12-19T15:00:00",
-      "endIso": "2026-12-19T16:30:00",
+      "startIso": "2026-12-19T16:20:00",
+      "endIso": "2026-12-19T16:40:00",
       "timezone": "Asia/Tokyo",
       "location": "The Westin Osaka, 大阪府大阪市北区大淀中1-1-20",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 60,
-      "descriptionPublic": "2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小再去 Grand Front 大阪還車。"
+      "descriptionPublic": "2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小入住（妻小可先上酒廊），再去 Grand Front 大阪還車。"
     },
     {
       "uid": "osaka2026-car-return@trip",
-      "summary": "ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:15 還完）",
-      "startIso": "2026-12-19T16:35:00",
-      "endIso": "2026-12-19T17:15:00",
+      "summary": "ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:20 還完）",
+      "startIso": "2026-12-19T16:50:00",
+      "endIso": "2026-12-19T17:20:00",
       "timezone": "Asia/Tokyo",
       "location": "オリックスレンタカー グランフロント大阪店, 大阪府大阪市北区大深町3-1 北館 B1F (TEL 06-6359-2460)",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 60,
-      "descriptionPublic": "先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀趕 18:00 前酒廊（省 ¥2,000/日停車費）。"
+      "descriptionPublic": "先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀會合趕 18:00 前酒廊（省 ¥2,000/日停車費）。"
     },
     {
       "uid": "osaka2026-teamlab@trip",
@@ -2349,7 +2436,7 @@
       "location": "關西國際機場第一航廈 (KIX T1) → 桃園國際機場第二航廈 (TPE T2)",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 180,
-      "descriptionPublic": "建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落為桃園第二航廈 (T2)。訂位明細見 Gmail/私密版。"
+      "descriptionPublic": "建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落桃園第二航廈 (T2)，tripool 接機請預約 T2。訂位明細見 Gmail/私密版。"
     }
   ]
 }
