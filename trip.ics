@@ -41,15 +41,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:osaka2026-car-pickup@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261218T113000
-DTEND;TZID=Asia/Tokyo:20261218T153000
-SUMMARY:[TBD] 關西機場取車 → 日清杯麵館／伏尾温泉 不死王閣
-LOCATION:KIX Aeroplaza 租車櫃檯（待轉寄確認單更新）
-DESCRIPTION:待太太轉寄租車與溫泉飯店確認信後補齊營業所與地址。取車記得核對台灣駕照＋日文譯本＋ETC＋雪胎。
-STATUS:TENTATIVE
+DTSTART;TZID=Asia/Tokyo:20261218T120000
+DTEND;TZID=Asia/Tokyo:20261218T123500
+SUMMARY:ORIX 關西機場店取車（Aeroplaza 1F・12:00 準時取車）
+LOCATION:オリックスレンタカー 関西空港店\, 大阪府泉南郡田尻町泉州空港中1 エアロプラザ 1F (TEL 072-456-8780)
+DESCRIPTION:樂天旅遊 ORIX 租車（已付 ¥31\,518・含碰撞險/GPS/ETC 機）。若延誤務必致電 072-456-8780 以免取消。攜帶台灣駕照正本＋日文譯本＋護照（正副駕駛皆帶）；現場確認實體 ETC 卡與雪胎。訂位明細見 Gmail/私密版。
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：[TBD] 關西機場取車 → 日清杯麵館／伏尾温泉 不死王閣
+DESCRIPTION:行程提醒：ORIX 關西機場店取車（Aeroplaza 1F・12:00 準時取車）
 TRIGGER:-PT30M
 END:VALARM
 END:VEVENT
@@ -58,13 +58,13 @@ UID:osaka2026-fushioukaku@trip
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20261218T150000
 DTEND;TZID=Asia/Tokyo:20261218T173000
-SUMMARY:伏尾温泉 不死王閣 Check-in（大阪池田・1 晚）
+SUMMARY:伏尾温泉 不死王閣 Check-in（露天風呂客房・美山會席一泊二食）
 LOCATION:伏尾温泉 不死王閣\, 大阪府池田市伏尾町128-1 (TEL 072-751-3540)
-DESCRIPTION:15:00 入住／翌日 10:00 退房，免費停車 300 台；距日清杯麵博物館僅 10 分鐘。晚餐時段待補確認單。
+DESCRIPTION:附露天風呂客房＋和牛涮涮鍋＆鐵板燒牛排「美山會席」早晚餐（2大2小已預付 ¥74\,550・免費停車 300 台・退房 10:00）。⚠️ 訂單登記 15:00 抵達，若先去日清杯麵館（15:40 才到）務必提前修改抵達時間或致電 072-751-3540！
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：伏尾温泉 不死王閣 Check-in（大阪池田・1 晚）
+DESCRIPTION:行程提醒：伏尾温泉 不死王閣 Check-in（露天風呂客房・美山會席一泊二食）
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
@@ -75,7 +75,7 @@ DTSTART;TZID=Asia/Tokyo:20261219T150000
 DTEND;TZID=Asia/Tokyo:20261219T163000
 SUMMARY:大阪威斯汀酒店 Check-in（連住 3 晚 12/19–12/22）
 LOCATION:The Westin Osaka\, 大阪府大阪市北区大淀中1-1-20
-DESCRIPTION:2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小再去梅田還車。
+DESCRIPTION:2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小再去 Grand Front 大阪還車。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -88,13 +88,13 @@ UID:osaka2026-car-return@trip
 DTSTAMP:20261208T000000Z
 DTSTART;TZID=Asia/Tokyo:20261219T163500
 DTEND;TZID=Asia/Tokyo:20261219T171500
-SUMMARY:[TBD] 梅田門市還車（建議 17:15 前完成・避免威斯汀過夜停車費）
-LOCATION:梅田周邊還車營業所（待租車單更新）
-DESCRIPTION:出發前加滿油保留收據並結清 ETC；17:20 前返抵威斯汀趕上 26F 酒廊兒童最後時段。
-STATUS:TENTATIVE
+SUMMARY:ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:15 還完）
+LOCATION:オリックスレンタカー グランフロント大阪店\, 大阪府大阪市北区大深町3-1 北館 B1F (TEL 06-6359-2460)
+DESCRIPTION:先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀趕 18:00 前酒廊（省 ¥2\,000/日停車費）。
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：[TBD] 梅田門市還車（建議 17:15 前完成・避免威斯汀過夜停車費）
+DESCRIPTION:行程提醒：ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:15 還完）
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
