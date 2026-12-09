@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.7.0",
-    "updatedAt": "2026-12-08 21:45 CST",
+    "version": "1.8.0",
+    "updatedAt": "2026-12-09 13:35 CST",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -14,7 +14,8 @@
         7
       ],
       "summary": "2 位大人 + 2 位兒童（7 歲、10 歲）"
-    }
+    },
+    "heroImage": "overview.webp"
   },
   "bookings": [
     {
@@ -151,46 +152,22 @@
     {
       "id": "tpe_airport_transfer",
       "category": "transfer",
-      "status": "pending",
-      "title": "台灣機場接送：tripool（旅步）桃園機場來回專車（待預約）",
-      "summary": "TBD — 台灣住家 ↔ 桃園機場來回（去程 12/18 TPE T1・回程 12/22 TPE T2・需分兩筆訂單預訂）",
-      "windowText": "去程 2026/12/18（五）04:30 抵 TPE T1 ／ 回程 2026/12/22（二）20:25 抵 TPE T2",
+      "status": "confirmed",
+      "title": "台灣機場接送：tripool（旅步）九座箱型車來回專車（已成立）",
+      "summary": "去回程兩筆訂單皆已成立（九座箱型車・4 人・3 大箱＋4 隨身包・合計 NT$4,669）",
+      "windowText": "去程 2026/12/18（五）04:30 住家出發 → TPE T1 ／ 回程 2026/12/22（二）21:15 TPE T2 23 號會面點接機",
+      "publicRef": "兩筆訂單編號與接送住址已隱私遮罩（請於 Gmail 搜尋 tripool 或見私密版）",
       "details": [
-        "去程送機（12/18 週五）：紅眼航班 IT210（04:30 開櫃／06:15 關櫃／07:00 起飛），請預約凌晨出發、目標 04:30 抵達「桃園第一航廈 (TPE T1)」。",
-        "回程接機（12/22 週二）：長榮 BR129 預計 20:25 降落「桃園第二航廈 (TPE T2)」，請預約接機航班號 BR129。",
-        "tripool（旅步）規則：來回須分兩筆訂單預訂；浮動計價愈早訂愈優惠；提前取消最高可全額退款；乘車前一天 21:00 會 Email 寄送司機姓名、電話與車牌。"
+        "去程送機（12/18 週五・NT$2,455）：司機 04:30 抵台灣住家 → 預估行車 45 分（約 05:15）抵「桃園國際機場 第一航廈 (TPE T1)」，保留 60 分鐘充裕辦理虎航 IT210 報到（06:15 關櫃）。",
+        "回程接機（12/22 週二・NT$2,214）：已備註長榮 BR129（20:25 抵達），司機 21:15 抵「桃園國際機場 第二航廈外 23 號會面點」（留 50 分通關領行李緩衝），車程約 47 分返家。",
+        "預訂車型與行李：皆為「九座箱型車」，乘客 4 人，登記行李為 3 件 22–28 吋大行李箱 ＋ 4 件小型隨身包（未加租嬰兒／兒童座椅或增高墊）。",
+        "司機資訊推播時間：去程於 12/17（四）20:00、回程於 12/21（一）20:00 透過 tripool App 推播或 Email 發送司機姓名、車牌與聯絡方式；出發前 30 分鐘可於 App 即時追蹤司機位置。",
+        "等待與修改取消：送機免費等 10 分、接機免費等 30 分（超時每 30 分 NT$300 現金付司機）；修改訂單最遲乘車前一日 06:00 前通知客服；10 天前取消全額退、4–9 天 85%、1–3 天 80%。"
       ],
       "warnings": [
-        "去回程不同航廈！去程 12/18 為「桃園第一航廈 T1」、回程 12/22 為「桃園第二航廈 T2」，下單時務必核對航廈。",
-        "2 大 2 小＋最多 4 件 20 kg 託運大行李（回程可能還有戰利品），請依實際行李箱吋數與數量挑選五人座休旅或九人座商旅。"
-      ],
-      "blocks": [
-        "day1_tpe_transfer",
-        "day5_tpe_transfer"
-      ],
-      "ticketGuide": {
-        "targetDate": "2026/12/18 去程 T1 ＋ 12/22 回程 T2",
-        "partySpec": "2 大 2 小（7 歲・10 歲）＋ 4 件 20 kg 大行李（建議確認休旅或九人座空間；兩趟分別下單）",
-        "priceNote": "tripool 官網即時浮動報價（愈早訂愈便宜；提前取消最高全額退款）",
-        "policyHighlight": "去程填「桃園機場第一航廈 T1（IT210・目標 04:30 到）」；回程填「桃園機場第二航廈 T2（BR129・20:25 抵達）」！",
-        "cautions": [
-          "⚠️ 來回需分開下 2 筆訂單，且去程是 T1、回程是 T2，請務必分開核對航廈。",
-          "乘車前一天 21:00 會收到司機與車牌通知信，記得開手機確認；訂完後把兩筆訂單確認信轉寄給我就能加入行程與行事曆。"
-        ],
-        "links": [
-          {
-            "label": "🚐 前往 tripool（旅步）桃園機場接送即時試算＆預約",
-            "url": "https://www.tripool.app/airport-transfer/taiwan/taoyuan-airport",
-            "primary": true,
-            "note": "官方線上查價・24H 派車"
-          },
-          {
-            "label": "🌐 tripool（旅步）官網首頁",
-            "url": "https://www.tripool.app/",
-            "note": "查詢訂單與常見問題"
-          }
-        ]
-      }
+        "去程 04:30 準時上車（送機免費僅等 10 分鐘至 04:40），請於 12/17 20:00 先查收司機與車牌並確認行李已裝妥。",
+        "回程 12/22 接機點為「桃園第二航廈外 23 號會面點」（免費等待 30 分鐘至 21:45）；另訂單目前登記 3 件 22–28 吋大箱（23 吋以上胖胖箱算 2 件），若回程戰利品多出第 4 件大箱，請最晚於 12/21 06:00 前先告知客服避免現場加收 NT$500。"
+      ]
     },
     {
       "id": "usj_tickets",
@@ -333,14 +310,13 @@
     {
       "id": "dep_tpe_tripool",
       "upstreamBookingId": "tpe_airport_transfer",
-      "status": "pending",
-      "title": "台灣機場來回叫車待辦：預約 tripool（旅步）桃園機場接送（去程 T1 ／ 回程 T2）",
+      "status": "resolved",
+      "title": "✅ 已確認：tripool（旅步）桃園機場九座箱型車來回專車",
       "impacts": [
-        "去程 12/18（五）紅眼航班 IT210：預約凌晨送機、目標 04:30 抵「桃園第一航廈 T1」（06:15 關櫃）",
-        "回程 12/22（二）長榮 BR129：20:25 降落「桃園第二航廈 T2」（⚠️ 與去程不同航廈！tripool 來回須分 2 筆下單）",
-        "2 大 2 小＋4 件 20 kg 託運行李請確認車型空間（浮動計價愈早訂愈便宜；前一日 21:00 寄司機資訊）"
+        "去程 12/18 04:30 台灣住家出發 → 約 05:15 抵桃園 T1（NT$2,455・12/17 20:00 收司機資訊）",
+        "回程 12/22 21:15 桃園 T2 外 23 號會面點接機（已備註 BR129 20:25・NT$2,214・12/21 20:00 收司機資訊）"
       ],
-      "actionWhenEmailArrives": "從上方「線上購票＆叫車預約專區」點開 tripool 完成來回兩筆預約後，把確認信轉寄或告訴我上車時間，即更新進行程與 `.ics`。"
+      "actionWhenEmailArrives": "已整合 tripool 去回程兩筆訂單（訂單編號與住址僅保存於私密版）。"
     },
     {
       "id": "dep_driving_prep",
@@ -875,7 +851,8 @@
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Aquarium+Kaiyukan&destination=The+Westin+Osaka&travelmode=transit"
               }
             ]
-          }
+          },
+          "image": "day3.webp"
         },
         {
           "id": "opt_castle_namba",
@@ -999,7 +976,8 @@
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Shinsaibashi+PARCO&destination=The+Westin+Osaka&travelmode=transit"
               }
             ]
-          }
+          },
+          "image": "opt_castle.webp"
         },
         {
           "id": "opt_kids_indoor",
@@ -1120,7 +1098,8 @@
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=CUPNOODLES+MUSEUM+OSAKA+IKEDA&destination=The+Westin+Osaka&travelmode=transit"
               }
             ]
-          }
+          },
+          "image": "opt_kidsplaza.webp"
         }
       ]
     },
@@ -1697,7 +1676,8 @@
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station+South+Gate+Building&destination=The+Westin+Osaka&travelmode=walking"
               }
             ]
-          }
+          },
+          "image": "day5.webp"
         },
         {
           "id": "day5_sky",
@@ -1793,7 +1773,8 @@
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Sky+Building&travelmode=walking"
               }
             ]
-          }
+          },
+          "image": "day5.webp"
         },
         {
           "id": "day5_kidsplaza",
@@ -1896,7 +1877,8 @@
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=The+Westin+Osaka&travelmode=transit"
               }
             ]
-          }
+          },
+          "image": "opt_kidsplaza.webp"
         }
       ]
     },
@@ -2047,15 +2029,33 @@
       "transportMode": "飛機（虎航 IT210）＋ ORIX 租車自駕",
       "energyNote": "孩子清晨起飛較累；下機先在關西機場吃熱湯飯再於 12:00 準時至 Aeroplaza 1F 取車，下午若體力 OK 可 14:00 順路玩就在不死王閣旁 10 分鐘的「日清杯麵博物館」（⚠️ 務必提前改抵達時間或電洽旅館）；想準時 15:00 入住早泡湯也可一鍵切去『直奔溫泉』。",
       "cutoffAlerts": [
-        "04:30 TPE T1 開櫃；06:15 準時關櫃（起飛前 45 分鐘）",
+        "04:30 tripool 準時住家發車（免費等 10 分）；05:15 抵 TPE T1；06:15 虎航準時關櫃",
         "12:00 ORIX 關西機場店取車（Aeroplaza 1F・延誤須致電 072-456-8780 以免取消）",
         "⚠️ 不死王閣登記 15:00 抵達（逾時未聯恐視同取消）！若先去杯麵館（15:40 到）務必提前改 16:00 或 14:30 前電 072-751-3540"
       ],
       "slots": [
         {
           "kind": "event",
-          "id": "d1_tpe_checkin",
+          "id": "d1_tripool_out",
           "startTime": "04:30",
+          "endTime": "05:15",
+          "startTz": "Asia/Taipei",
+          "endTz": "Asia/Taipei",
+          "transitMinutes": 0,
+          "transitMode": "shuttle",
+          "title": "tripool 旅步九座箱型車送機（台灣住家 → 桃園機場第一航廈 T1）",
+          "status": "confirmed",
+          "category": "transit",
+          "summary": "已成立（NT$2,455・九座箱型車・4 人・3 件大箱＋4 隨身包）；預計車程 45 分、約 05:15 抵達桃園 T1，12/17 20:00 透過 App／Email 收取司機與車牌。",
+          "tips": [
+            "送機免費等待時間僅 10 分鐘（至 04:40，超時每 30 分 NT$300），請於 04:25 先把行李移至門口。",
+            "行程前 30 分鐘可於 tripool App 即時追蹤司機位置；司機直接送達「桃園機場第一航廈 (TPE T1)」。"
+          ]
+        },
+        {
+          "kind": "event",
+          "id": "d1_tpe_checkin",
+          "startTime": "05:15",
           "endTime": "06:15",
           "startTz": "Asia/Taipei",
           "endTz": "Asia/Taipei",
@@ -2064,9 +2064,9 @@
           "title": "桃園機場第一航廈 (TPE T1) 虎航報到・託運・安檢（台北時間）",
           "status": "confirmed",
           "category": "airport",
-          "summary": "確認 4 件 20 kg 託運＋手提 ≤10 kg/人；把行動電源全數放在隨身包包裡、不要放託運也不要在機上使用。",
+          "summary": "約 05:15 下車直進桃園 T1 虎航櫃檯（04:30 已開櫃・保留整整 60 分鐘充裕報到）；確認 4 件 20 kg 託運＋手提 ≤10 kg/人，行動電源一律放隨身包。",
           "tips": [
-            "去程叫 tripool（旅步）送機請務必填「桃園第一航廈 (TPE T1)」（回程 12/22 才降落第二航廈），目標 04:30 抵航廈，出發前一日 21:00 確認司機與車牌。",
+            "去程在桃園「第一航廈 (TPE T1)」出發（回程 12/22 才降落第二航廈）。",
             "起飛前 45 分鐘（06:15）準時關閉報到櫃檯。"
           ]
         },
@@ -2177,6 +2177,14 @@
             "辦理入住時與櫃檯確認當晚實際開席時間與隔日早餐時段。"
           ]
         }
+      ],
+      "heroImage": "day1.webp",
+      "visualStops": [
+        "🚐 04:30 tripool",
+        "✈️ 07:00 虎航IT210",
+        "🚗 12:00 ORIX取車",
+        "🍜 14:00 杯麵館",
+        "♨️ 15:40 不死王閣"
       ]
     },
     {
@@ -2328,6 +2336,14 @@
             ]
           }
         }
+      ],
+      "heroImage": "day2.webp",
+      "visualStops": [
+        "♨️ 10:00 退房",
+        "🗼 10:30 萬博公園",
+        "🛍️ 13:45 門真Outlet",
+        "🏨 16:20 威斯汀",
+        "🚗 16:50 還車"
       ]
     },
     {
@@ -2416,7 +2432,14 @@
             "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station&destination=The+Westin+Osaka&travelmode=walking"
           }
         ]
-      }
+      },
+      "heroImage": "day3.webp",
+      "visualStops": [
+        "🥐 08:00 威斯汀早餐",
+        "🦈 09:50 海遊館／市區",
+        "🥂 16:30 酒廊充電",
+        "✨ 19:00 長居teamLab"
+      ]
     },
     {
       "date": "2026-12-21",
@@ -2487,7 +2510,14 @@
             "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
           }
         ]
-      }
+      },
+      "heroImage": "day4.webp",
+      "visualStops": [
+        "🚃 JR直達環球城",
+        "🍄 超級任天堂世界",
+        "🏰 哈利波特",
+        "🎄 聖誕點燈"
+      ]
     },
     {
       "date": "2026-12-22",
@@ -2548,9 +2578,28 @@
           "title": "長榮航空 BR129（18:10 KIX T1 → 20:25 CST 桃園機場 T2）",
           "status": "confirmed",
           "category": "flight",
-          "summary": "B787-10 機型，2 份兒童餐（CHML）已確認；降落為桃園「第二航廈 (T2)」請留意 tripool 接機上車點。",
+          "summary": "B787-10 機型，2 份兒童餐（CHML）已確認；20:25 降落桃園「第二航廈 (T2)」，通關領行李後走至外頭「23 號會面點」搭 tripool 專車回家！",
           "tips": [
-            "回程降落桃園「第二航廈 (TPE T2)」（與去程第一航廈不同！），預約 tripool（旅步）接機請務必填寫 T2 並留意前一日 21:00 寄送的司機資訊。"
+            "已預約 21:15 tripool 九座箱型車於「桃園第二航廈外 23 號會面點」接機（預留 50 分通關領行李＋30 分免費等待至 21:45）。"
+          ]
+        },
+        {
+          "kind": "event",
+          "id": "d5_tripool_back",
+          "startTime": "21:15",
+          "endTime": "22:02",
+          "startTz": "Asia/Taipei",
+          "endTz": "Asia/Taipei",
+          "transitMinutes": 45,
+          "transitMode": "walk",
+          "transitNote": "20:25 抵桃園 T2 入境通關領行李（留 50 分緩衝）→ 出關走至二航廈外「23 號會面點」上車",
+          "title": "tripool 旅步九座箱型車接機（桃園 T2 23 號會面點 → 返抵台灣住家）",
+          "status": "confirmed",
+          "category": "transit",
+          "summary": "已成立（NT$2,214・九座箱型車・已備註 BR129 20:25・3 大箱＋4 隨身包）；車程約 47 分、約 22:02 平安到家，12/21 20:00 收司機與車牌通知。",
+          "tips": [
+            "接機上車點：桃園國際機場第二航廈外「23 號會面點」（免費等待 30 分鐘至 21:45，超時每 30 分 NT$300）。",
+            "如回程戰利品多出第 4 件 22–28 吋大行李箱或胖胖箱，最遲請於 12/21 06:00 前通知 tripool 客服確認。"
           ]
         }
       ],
@@ -2576,7 +2625,14 @@
             "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
           }
         ]
-      }
+      },
+      "heroImage": "day5.webp",
+      "visualStops": [
+        "🏙️ 梅田半日遊",
+        "🚄 14:14 HARUKA",
+        "✈️ 18:10 長榮BR129",
+        "🚐 21:15 tripool返家"
+      ]
     }
   ],
   "checklists": [
@@ -2606,7 +2662,7 @@
         },
         {
           "id": "doc_5",
-          "text": "【待辦】預約台灣 tripool（旅步）桃園機場來回專車（去程 12/18 凌晨送至 TPE T1 趕 04:30 開櫃；回程 12/22 20:25 抵 TPE T2 接機；兩趟分開下單，乘車前一日 21:00 查收司機資訊）",
+          "text": "tripool（旅步）九座箱型車已成立：12/17 20:00 查收去程司機（12/18 04:30 準時上車送 T1）；12/21 20:00 查收回程司機（12/22 21:15 桃園 T2 外 23 號會面點）",
           "priority": "high"
         }
       ]
@@ -2762,6 +2818,17 @@
   ],
   "icsEvents": [
     {
+      "uid": "osaka2026-tripool-out@trip",
+      "summary": "tripool 旅步九座箱型車送機（台灣住家 → 桃園機場第一航廈 T1）",
+      "startIso": "2026-12-18T04:30:00",
+      "endIso": "2026-12-18T05:15:00",
+      "timezone": "Asia/Taipei",
+      "location": "台灣住家 → 桃園國際機場第一航廈 (TPE T1)",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 60,
+      "descriptionPublic": "tripool 九座箱型車（NT$2,455・4 人・3 大箱＋4 隨身包・免費等 10 分）。12/17 20:00 App／Email 通知司機資訊；約 05:15 抵 TPE T1。訂單編號與住址見 Gmail／私密版。"
+    },
+    {
       "uid": "osaka2026-flight-out@trip",
       "summary": "去程班機 台灣虎航 IT210 (TPE T1 07:00 → KIX T1 10:25)",
       "startIso": "2026-12-18T07:00:00",
@@ -2861,6 +2928,17 @@
       "status": "CONFIRMED",
       "alarmMinutesBefore": 180,
       "descriptionPublic": "建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落桃園第二航廈 (T2)，tripool 接機請預約 T2。訂位明細見 Gmail/私密版。"
+    },
+    {
+      "uid": "osaka2026-tripool-back@trip",
+      "summary": "tripool 旅步九座箱型車接機（桃園 T2 23 號會面點 → 返家）",
+      "startIso": "2026-12-22T21:15:00",
+      "endIso": "2026-12-22T22:02:00",
+      "timezone": "Asia/Taipei",
+      "location": "桃園國際機場第二航廈外 23 號會面點 → 台灣住家",
+      "status": "CONFIRMED",
+      "alarmMinutesBefore": 60,
+      "descriptionPublic": "tripool 九座箱型車（NT$2,214・已備註 BR129 20:25・免費等 30 分至 21:45）。12/21 20:00 App／Email 通知司機資訊；約 22:02 抵家。訂單編號與住址見 Gmail／私密版。"
     }
   ]
 }

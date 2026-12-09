@@ -1,5 +1,5 @@
 /* Auto-generated Service Worker (Network-First for HTML & JSON) */
-const CACHE_NAME = "osaka-trip-v1.7.0";
+const CACHE_NAME = "osaka-trip-v1.8.0";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -7,7 +7,15 @@ const CORE_ASSETS = [
   "./trip.ics",
   "./manifest.webmanifest",
   "./icons/icon-192.png",
-  "./icons/icon-512.png"
+  "./icons/icon-512.png",
+  "./images/day1.webp",
+  "./images/day2.webp",
+  "./images/day3.webp",
+  "./images/day4.webp",
+  "./images/day5.webp",
+  "./images/opt_castle.webp",
+  "./images/opt_kidsplaza.webp",
+  "./images/overview.webp"
 ];
 
 self.addEventListener("install", (event) => {
