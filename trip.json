@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.8.0",
-    "updatedAt": "2026-12-09 13:35 CST",
+    "version": "1.9.0",
+    "updatedAt": "2026-12-09（v1.9.0 全面圖解化：全五日交通路線圖 SVG ＋ 梅田徒步樞紐圖 ＋ 票卡視覺條 ＋ 16 張 Nano Banana 插畫）",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -42,7 +42,8 @@
         "去程是「桃園 T1」，回程是「桃園 T2」，桃園機場停車或接送務必留意不同航廈。",
         "虎航行動電源規範：每人限隨身攜帶最多 2 顆 ≤100 Wh 行動電源，機上全程禁止使用且不可放入上方行李櫃。",
         "孩子台灣時間凌晨 03:30–04:00 起床，12/18 抵達日本後切忌安排過密行程。"
-      ]
+      ],
+      "image": "day1.webp"
     },
     {
       "id": "flight_return",
@@ -67,7 +68,8 @@
       "warnings": [
         "長榮官方條款提醒：網路購票時刷卡持卡人報到時需攜帶「原購票信用卡」備查，請務必放在隨身皮夾。",
         "12/22 實際僅能使用上午至午餐時段，最晚須於 14:15 前從梅田出發往關西機場。"
-      ]
+      ],
+      "image": "opt_haruka.webp"
     },
     {
       "id": "hotel_westin",
@@ -92,7 +94,8 @@
       ],
       "warnings": [
         "26F 行政酒廊門禁：12 歲以下兒童僅可入場至每日 18:00，因此 12/19、12/20 行程刻意排在 16:20–17:30 返抵飯店。"
-      ]
+      ],
+      "image": "opt_westin.webp"
     },
     {
       "id": "onsen_hotel",
@@ -119,7 +122,8 @@
       "warnings": [
         "逾時抵達取消風險：訂單登記預計抵達時間為 15:00，若未依時抵達且未聯繫旅館可能視同自動取消！12/18 若先逛日清杯麵館（約 15:40 才到），務必提前於訂房管理頁改為 16:00 或當日 14:30 前電 072-751-3540。",
         "旅館確認信建議若有印表機可列印一份訂房確認信攜帶備查（或於手機備妥確認信畫面）。"
-      ]
+      ],
+      "image": "opt_onsen.webp"
     },
     {
       "id": "car_rental",
@@ -147,7 +151,8 @@
         "逾時取車取消風險：若班機延誤超過 12/18 12:00，務必致電關西機場店 072-456-8780 通知，否則預約可能被取消。",
         "共同駕駛人登記：訂單主駕駛為太太，若 Ben 也要開車務必於現場加登共同駕駛，且「雙方皆須攜帶台灣駕照正本＋日文譯本＋護照」。",
         "取車現場必確認 3 件事：① 租借實體 ETC 卡（訂單僅含車載器 ¥0）、② 池田山區冬季雪胎需求、③ 7 歲小孩是否需要增高墊（日本法定汽座僅限未滿 6 歲，訂單填 0）。"
-      ]
+      ],
+      "image": "day1.webp"
     },
     {
       "id": "tpe_airport_transfer",
@@ -167,7 +172,8 @@
       "warnings": [
         "去程 04:30 準時上車（送機免費僅等 10 分鐘至 04:40），請於 12/17 20:00 先查收司機與車牌並確認行李已裝妥。",
         "回程 12/22 接機點為「桃園第二航廈外 23 號會面點」（免費等待 30 分鐘至 21:45）；另訂單目前登記 3 件 22–28 吋大箱（23 吋以上胖胖箱算 2 件），若回程戰利品多出第 4 件大箱，請最晚於 12/21 06:00 前先告知客服避免現場加收 NT$500。"
-      ]
+      ],
+      "image": "overview.webp"
     },
     {
       "id": "usj_tickets",
@@ -229,7 +235,8 @@
             "note": "票種與 App 整理券教學"
           }
         ]
-      }
+      },
+      "image": "day4.webp"
     },
     {
       "id": "teamlab_tickets",
@@ -281,7 +288,8 @@
             "note": "查詢營業時間與氣象公告"
           }
         ]
-      }
+      },
+      "image": "opt_teamlab.webp"
     }
   ],
   "dependencies": [
@@ -415,7 +423,56 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
               }
             }
-          ]
+          ],
+          "image": "opt_cupnoodles.webp",
+          "transitGuide": {
+            "headline": "KIX 取車 → 阪神高速 55 分抵日清杯麵館 → 山路 10 分抵不死王閣",
+            "fareSummary": "高速 ETC 約 ¥2,100 ＋ 杯麵館停車約 ¥600（入館免費，DIY ¥500/杯）",
+            "steps": [
+              {
+                "leg": "自駕路線：關西機場 → 池田杯麵館 → 不死王閣",
+                "duration": "55分 ＋ 10分",
+                "fare": "ETC 約 ¥2,100",
+                "route": "12:30 關西機場出發走阪神高速 4 號灣岸線轉 11 號池田線 → 13:50 抵日清杯麵博物館 → 15:25 往北開山路 10 分直抵不死王閣",
+                "exitTip": "⚠️ 不死王閣原登記 15:00 抵達，若走此方案務必提前改 16:00 或 14:30 前電 072-751-3540。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Cup%20Noodles%20Museum%20Osaka%20Ikeda&destination=Fushioukaku%2C%20Ikeda%2C%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "KIX",
+                      "label": "ORIX關西",
+                      "color": "#7C3AED",
+                      "sub": "12:30"
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "日清杯麵館",
+                      "color": "#EA580C",
+                      "sub": "14:00 DIY"
+                    },
+                    {
+                      "code": "♨️",
+                      "label": "不死王閣",
+                      "color": "#B45309",
+                      "sub": "15:40入住"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "阪神高速 55分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    },
+                    {
+                      "label": "山路自駕 10分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         },
         {
           "id": "d1_direct_onsen",
@@ -456,7 +513,57 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
               }
             }
-          ]
+          ],
+          "image": "opt_onsen.webp",
+          "transitGuide": {
+            "headline": "KIX 取車直奔伏尾温泉 不死王閣（零繞路・準時 15:00 入住泡湯）",
+            "fareSummary": "高速 ETC 約 ¥2,100（不死王閣免費停車）",
+            "steps": [
+              {
+                "leg": "自駕直達：關西機場 → 伏尾温泉 不死王閣",
+                "duration": "約 65–75 分",
+                "fare": "ETC 約 ¥2,100",
+                "route": "12:30 關西機場 Aeroplaza 出發 → 阪神高速 4 號灣岸線轉 11 號池田線下「池田木部」→ 沿國道 423 號北上 10 分即抵旅館免費停車場",
+                "exitTip": "最輕鬆節奏！剛好吻合原登記 15:00 抵達時間，免改時間直接泡露天風呂。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kansai%20International%20Airport%20Aeroplaza&destination=Fushioukaku%2C%20Ikeda%2C%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "KIX",
+                      "label": "ORIX關西",
+                      "color": "#7C3AED",
+                      "sub": "12:30"
+                    },
+                    {
+                      "code": "IC",
+                      "label": "池田木部IC",
+                      "color": "#7C3AED",
+                      "sub": "下交流道",
+                      "transfer": true
+                    },
+                    {
+                      "code": "♨️",
+                      "label": "不死王閣",
+                      "color": "#B45309",
+                      "sub": "15:00準時到"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "阪神高速 55分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    },
+                    {
+                      "label": "國道423 10分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -530,7 +637,45 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LaLaport+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka"
               }
             }
-          ]
+          ],
+          "image": "day2.webp",
+          "transitGuide": {
+            "headline": "10:00 退房直開萬博紀念公園（25 分直達・太陽之塔＋草地放電）",
+            "fareSummary": "平面／中央環狀線 ¥0 ＋ 停車約 ¥1,000",
+            "steps": [
+              {
+                "leg": "上午自駕：不死王閣 → 萬博紀念公園",
+                "duration": "約 25 分",
+                "fare": "平面免過路費",
+                "route": "10:00 不死王閣退房 → 沿國道 423 → 國道 171／府道 2 號中央環狀線約 25 分直抵萬博紀念公園停車場",
+                "exitTip": "車機設「万博記念公園 中央駐車場」，下車走 5 分即到太陽之塔正面廣場。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Fushioukaku%2C%20Ikeda%2C%20Osaka&destination=Expo%20%2770%20Commemorative%20Park%2C%20Suita%2C%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "♨️",
+                      "label": "不死王閣",
+                      "color": "#B45309",
+                      "sub": "10:00退房"
+                    },
+                    {
+                      "code": "🗼",
+                      "label": "萬博公園",
+                      "color": "#7C3AED",
+                      "sub": "10:30太陽之塔"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "自駕 25分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         },
         {
           "id": "d2_cupnoodles_expo",
@@ -589,7 +734,56 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka"
               }
             }
-          ]
+          ],
+          "image": "opt_cupnoodles.webp",
+          "transitGuide": {
+            "headline": "10:00 退房順路 10 分補玩日清杯麵館 → 20 分續赴萬博公園",
+            "fareSummary": "平面道路 ¥0 ＋ 停車共約 ¥1,400",
+            "steps": [
+              {
+                "leg": "上午兩站自駕：不死王閣 → 杯麵館 → 萬博公園",
+                "duration": "10分 ＋ 20分",
+                "fare": "平面免過路費",
+                "route": "10:00 退房南下 10 分抵日清杯麵博物館（10:15–11:25 DIY）→ 11:30 走國道 171 往東 20 分抵萬博紀念公園",
+                "exitTip": "若週五下機太累改直奔溫泉，週六 10:00 退房走這條完全無繞路！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Cup%20Noodles%20Museum%20Osaka%20Ikeda&destination=Expo%20%2770%20Commemorative%20Park%2C%20Suita%2C%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "♨️",
+                      "label": "不死王閣",
+                      "color": "#B45309",
+                      "sub": "10:00退房"
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "杯麵館DIY",
+                      "color": "#EA580C",
+                      "sub": "10:15"
+                    },
+                    {
+                      "code": "🗼",
+                      "label": "萬博公園",
+                      "color": "#7C3AED",
+                      "sub": "11:50"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "山路 10分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    },
+                    {
+                      "label": "國道171 20分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -640,7 +834,56 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui+Outlet+Park+Osaka+Kadoma+1-11+Matsuocho+Kadoma"
               }
             }
-          ]
+          ],
+          "image": "day2.webp",
+          "transitGuide": {
+            "headline": "萬博 → 三井 Outlet 大阪門真（全室內 20 分）→ 威斯汀卸行李",
+            "fareSummary": "近畿道／平面約 ¥500 ＋ 門真購物滿額折抵停車",
+            "steps": [
+              {
+                "leg": "午後自駕：萬博公園 → 三井門真 → 大阪威斯汀",
+                "duration": "20分 ＋ 25分",
+                "fare": "ETC 約 ¥500–¥900",
+                "route": "13:20 萬博公園上中央環狀線南下 20 分抵三井 Outlet 門真（全室內不吹風）→ 15:50 走國道 163／阪神高速 25 分抵大阪威斯汀",
+                "exitTip": "全室內 LaLaport＋黑門市場＋三井 Outlet 共構，冬天帶小孩最舒適！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Mitsui%20Outlet%20Park%20Osaka%20Kadoma&destination=The%20Westin%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🗼",
+                      "label": "萬博公園",
+                      "color": "#7C3AED",
+                      "sub": "13:20"
+                    },
+                    {
+                      "code": "🛍️",
+                      "label": "門真Outlet",
+                      "color": "#BE185D",
+                      "sub": "13:45室內"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:20卸行李"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "自駕 20分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    },
+                    {
+                      "label": "自駕 25分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         },
         {
           "id": "branch_kobe_sanda",
@@ -681,7 +924,56 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe-Sanda+Premium+Outlets+7-3+Kozudai+Kita-ku+Kobe"
               }
             }
-          ]
+          ],
+          "image": "day2.webp",
+          "transitGuide": {
+            "headline": "萬博 → 神戶三田 Premium Outlets（40 分・品牌最多）→ 威斯汀",
+            "fareSummary": "中國道／阪神高速 ETC 約 ¥1,800–¥2,200（停車免費）",
+            "steps": [
+              {
+                "leg": "午後自駕：萬博 → 神戶三田 Outlet → 大阪威斯汀",
+                "duration": "40分 ＋ 50分",
+                "fare": "ETC 約 ¥2,000",
+                "route": "13:00 萬博上中國道西行 40 分抵神戶三田 Outlet → 15:25 準時收手走阪神高速北神戶線回市區（預留 50 分免塞車）→ 16:20 抵威斯汀",
+                "exitTip": "⚠️ 戶外動線較冷，且週六下午回梅田車流量較大，最晚 15:25 務必發車！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kobe-Sanda%20Premium%20Outlets&destination=The%20Westin%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🗼",
+                      "label": "萬博公園",
+                      "color": "#7C3AED",
+                      "sub": "13:00"
+                    },
+                    {
+                      "code": "🛍️",
+                      "label": "神戶三田",
+                      "color": "#BE185D",
+                      "sub": "13:40戶外"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:20卸行李"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "中國道 40分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    },
+                    {
+                      "label": "回市區 50分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         },
         {
           "id": "branch_expocity_only",
@@ -718,7 +1010,57 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NIFREL+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka"
               }
             }
-          ]
+          ],
+          "image": "opt_expocity.webp",
+          "transitGuide": {
+            "headline": "免再移動！萬博旁步行 5 分直進 EXPOCITY ＆ NIFREL → 威斯汀",
+            "fareSummary": "免多段停車 ＋ 回梅田 ETC 約 ¥600",
+            "steps": [
+              {
+                "leg": "零換車午後：萬博旁 EXPOCITY → 大阪威斯汀",
+                "duration": "步行 5分 ＋ 開車 25分",
+                "fare": "ETC 約 ¥600",
+                "route": "萬博公園直接步行 5 分進 LaLaport EXPOCITY 逛 NIFREL 互動水族館與美食街 → 15:50 輕鬆開車走新御堂筋南下 25 分直抵大阪威斯汀",
+                "exitTip": "小孩最省體力方案！逛完直接沿新御堂筋南下梅田，完全不用多找停車場。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=LaLaport%20EXPOCITY%2C%20Suita%2C%20Osaka&destination=The%20Westin%20Osaka&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🗼",
+                      "label": "萬博公園",
+                      "color": "#7C3AED",
+                      "sub": "同園區"
+                    },
+                    {
+                      "code": "🐯",
+                      "label": "NIFREL",
+                      "color": "#0EA5E9",
+                      "sub": "13:30水族館"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:20卸行李"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 5分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "新御堂筋 25分",
+                      "mode": "car",
+                      "color": "#7C3AED"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         }
       ]
     },
@@ -833,14 +1175,97 @@
                 "duration": "約 35 分",
                 "fare": "大人 ¥290／兒童 ¥150（全家 ¥880）",
                 "exitTip": "大阪港站「1 號出口」沿大馬路直走約 5 分鐘即看到紅色摩天輪與海遊館。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Aquarium+Kaiyukan&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Aquarium+Kaiyukan&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "出發"
+                    },
+                    {
+                      "code": "M16",
+                      "label": "梅田",
+                      "color": "#E5171F",
+                      "sub": "御堂筋線"
+                    },
+                    {
+                      "code": "M18/C16",
+                      "label": "本町",
+                      "color": "#019A66",
+                      "sub": "站內轉中央線",
+                      "transfer": true
+                    },
+                    {
+                      "code": "C11",
+                      "label": "大阪港",
+                      "color": "#019A66",
+                      "sub": "1號出口"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 8分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "紅線 2站 4分",
+                      "mode": "metro",
+                      "color": "#E5171F"
+                    },
+                    {
+                      "label": "綠線 5站 11分",
+                      "mode": "metro",
+                      "color": "#019A66"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "港區內移動",
                 "route": "海遊館 ↔ 天保山 Marketplace（浪花美食橫丁／樂高樂園 3F／大摩天輪）全程徒步 2 分鐘連通",
                 "duration": "步行 2 分",
                 "fare": "¥0",
-                "exitTip": "全程無障礙平坦動線，無須再搭車。"
+                "exitTip": "全程無障礙平坦動線，無須再搭車。",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "C11",
+                      "label": "大阪港站",
+                      "color": "#019A66",
+                      "sub": "1號出口"
+                    },
+                    {
+                      "code": "🦈",
+                      "label": "海遊館",
+                      "color": "#0284C7",
+                      "sub": "鯨鯊主水槽"
+                    },
+                    {
+                      "code": "🎡",
+                      "label": "天保山Mall",
+                      "color": "#EA580C",
+                      "sub": "美食/樂高"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 5分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "連通 2分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回程：大阪港 → 威斯汀酒廊",
@@ -848,7 +1273,54 @@
                 "duration": "約 35 分",
                 "fare": "大人 ¥290／兒童 ¥150（持一日券 ¥0）",
                 "exitTip": "16:30 前返抵飯店先去 26F 行政酒廊充電換羽絨衣（18:00 兒童門禁）。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Aquarium+Kaiyukan&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Aquarium+Kaiyukan&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "C11",
+                      "label": "大阪港",
+                      "color": "#019A66",
+                      "sub": "15:50發"
+                    },
+                    {
+                      "code": "C16/M18",
+                      "label": "本町",
+                      "color": "#E5171F",
+                      "sub": "轉御堂筋線",
+                      "transfer": true
+                    },
+                    {
+                      "code": "M16",
+                      "label": "梅田",
+                      "color": "#E5171F",
+                      "sub": "北改札"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:30酒廊"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "綠線 5站 11分",
+                      "mode": "metro",
+                      "color": "#019A66"
+                    },
+                    {
+                      "label": "紅線 2站 4分",
+                      "mode": "metro",
+                      "color": "#E5171F"
+                    },
+                    {
+                      "label": "步行 8分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           },
@@ -957,7 +1429,42 @@
                 "duration": "約 25–30 分",
                 "fare": "JR 大人 ¥180／兒童 ¥90（全家 ¥540）",
                 "exitTip": "從 JR 大阪城公園站入園可搭遊園小火車（ロードトレイン）直上天守閣旁省小孩腿力；若搭地鐵由谷町四丁目 1-B 出口步行約 12 分。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Castle+Tenshukaku&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Castle+Tenshukaku&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "步行7分"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "大阪 2番",
+                      "color": "#E60012",
+                      "sub": "環狀線外回"
+                    },
+                    {
+                      "code": "🏯",
+                      "label": "大阪城公園",
+                      "color": "#E60012",
+                      "sub": "4站10分"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "JR環狀 10分",
+                      "mode": "jr",
+                      "color": "#E60012"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "第 2 段：大阪城 → 心齋橋／道頓堀",
@@ -965,7 +1472,42 @@
                 "duration": "約 25 分",
                 "fare": "大人 ¥240／兒童 ¥120（全家 ¥720）",
                 "exitTip": "心齋橋站「6 號出口」即抵心齋橋筋商店街與心齋橋 PARCO，南走 5 分即達道頓堀戎橋固力果看板。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle+Tenshukaku&destination=Shinsaibashi+PARCO&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle+Tenshukaku&destination=Shinsaibashi+PARCO&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏯",
+                      "label": "大阪城",
+                      "color": "#E60012",
+                      "sub": "北東側"
+                    },
+                    {
+                      "code": "N21",
+                      "label": "商務園區",
+                      "color": "#84B327",
+                      "sub": "長堀線"
+                    },
+                    {
+                      "code": "N15",
+                      "label": "心齋橋",
+                      "color": "#84B327",
+                      "sub": "道頓堀商圈"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 8分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "黃綠線 6站 11分",
+                      "mode": "metro",
+                      "color": "#84B327"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "第 3 段：心齋橋／難波 → 威斯汀酒廊",
@@ -973,7 +1515,42 @@
                 "duration": "約 25–30 分",
                 "fare": "大人 ¥240／兒童 ¥120（全家 ¥720）",
                 "exitTip": "御堂筋線班距僅 3–4 分鐘，從「梅田站北改札」出站走 Grand Front／Grand Green 最順路。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Shinsaibashi+PARCO&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Shinsaibashi+PARCO&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "M19/20",
+                      "label": "心齋橋/難波",
+                      "color": "#E5171F",
+                      "sub": "15:55發"
+                    },
+                    {
+                      "code": "M16",
+                      "label": "梅田",
+                      "color": "#E5171F",
+                      "sub": "3-4站8分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:30酒廊"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "紅線 8分",
+                      "mode": "metro",
+                      "color": "#E5171F"
+                    },
+                    {
+                      "label": "步行 8分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           },
@@ -1079,7 +1656,42 @@
                 "duration": "約 20 分",
                 "fare": "JR 大人 ¥150／兒童 ¥70（全家 ¥440）",
                 "exitTip": "出 JR 天滿站往西走 3 分鐘即達 Kids Plaza；中午過馬路就是天神橋筋商店街四丁目。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Kids+Plaza+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Kids+Plaza+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "步行7分"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "大阪 2番",
+                      "color": "#E60012",
+                      "sub": "環狀線外回"
+                    },
+                    {
+                      "code": "🎈",
+                      "label": "JR天滿",
+                      "color": "#E60012",
+                      "sub": "1站2分!"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "JR環狀 1站 2分",
+                      "mode": "jr",
+                      "color": "#E60012"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "午後分岐：若補去日清杯麵館（池田）",
@@ -1087,7 +1699,42 @@
                 "duration": "約 35 分",
                 "fare": "JR ¥440 ＋ 阪急大人 ¥280／兒童 ¥140（全家 ¥840）",
                 "exitTip": "阪急池田站出「滿壽美町方面」出口步行 5 分即抵日清杯麵博物館（最後入館 15:30）。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=CUPNOODLES+MUSEUM+OSAKA+IKEDA&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=CUPNOODLES+MUSEUM+OSAKA+IKEDA&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "JR",
+                      "label": "JR天滿",
+                      "color": "#E60012",
+                      "sub": "1站回大阪"
+                    },
+                    {
+                      "code": "HK",
+                      "label": "阪急梅田",
+                      "color": "#800020",
+                      "sub": "寶塚線急行",
+                      "transfer": true
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "阪急池田",
+                      "color": "#800020",
+                      "sub": "杯麵館"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "JR 2分+走5分",
+                      "mode": "jr",
+                      "color": "#E60012"
+                    },
+                    {
+                      "label": "阪急急行 20分",
+                      "mode": "hankyu",
+                      "color": "#800020"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回程：池田（或天滿）→ 威斯汀酒廊",
@@ -1095,7 +1742,42 @@
                 "duration": "約 35 分",
                 "fare": "阪急全家 ¥840（或 JR 全家 ¥440）",
                 "exitTip": "16:30 抵威斯汀 26F 行政酒廊補充熱飲與換保暖外套。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=CUPNOODLES+MUSEUM+OSAKA+IKEDA&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=CUPNOODLES+MUSEUM+OSAKA+IKEDA&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🍜",
+                      "label": "阪急池田",
+                      "color": "#800020",
+                      "sub": "或JR天滿"
+                    },
+                    {
+                      "code": "HK",
+                      "label": "大阪梅田",
+                      "color": "#800020",
+                      "sub": "急行20分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:30酒廊"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "阪急 20分",
+                      "mode": "hankyu",
+                      "color": "#800020"
+                    },
+                    {
+                      "label": "步行 10分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           },
@@ -1217,7 +1899,42 @@
                 "duration": "約 35 分（含步行）",
                 "fare": "大人 ¥290／兒童 ¥150（全家 ¥880）",
                 "exitTip": "由長居站「3 號出口」上地面後直走穿過長居公園約 10 分鐘即達長居植物園入口（夜間光線較暗，牽好小孩）。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Umeda+Station+Osaka+Metro&destination=teamLab+Botanical+Garden+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Umeda+Station+Osaka+Metro&destination=teamLab+Botanical+Garden+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "M16",
+                      "label": "梅田站",
+                      "color": "#E5171F",
+                      "sub": "往なかもず"
+                    },
+                    {
+                      "code": "M24",
+                      "label": "長居站",
+                      "color": "#E5171F",
+                      "sub": "直達免轉車!"
+                    },
+                    {
+                      "code": "✨",
+                      "label": "teamLab",
+                      "color": "#7C3AED",
+                      "sub": "3號出口"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "紅線直達 9站 24分",
+                      "mode": "metro",
+                      "color": "#E5171F"
+                    },
+                    {
+                      "label": "步行 10分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               },
               {
                 "leg": "散場回程：長居 → 大阪威斯汀",
@@ -1225,10 +1942,58 @@
                 "duration": "約 35 分",
                 "fare": "大人 ¥290／兒童 ¥150（全家 ¥880）",
                 "exitTip": "御堂筋線晚間班次仍密（約 5–7 分一班），末班車超過 23:30 不必趕車。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=teamLab+Botanical+Garden+Osaka&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=teamLab+Botanical+Garden+Osaka&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "✨",
+                      "label": "teamLab",
+                      "color": "#7C3AED",
+                      "sub": "20:20離園"
+                    },
+                    {
+                      "code": "M24",
+                      "label": "長居站",
+                      "color": "#E5171F",
+                      "sub": "往新大阪"
+                    },
+                    {
+                      "code": "M16",
+                      "label": "梅田站",
+                      "color": "#E5171F",
+                      "sub": "直達24分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "走8分/小黃3分"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 8分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "紅線直達 24分",
+                      "mode": "metro",
+                      "color": "#E5171F"
+                    },
+                    {
+                      "label": "走8分/小黃",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
-          }
+          },
+          "image": "opt_teamlab.webp"
         },
         {
           "id": "d3_umeda_rest",
@@ -1270,7 +2035,43 @@
                 "duration": "約 7–10 分",
                 "fare": "¥0",
                 "exitTip": "順路在超商買好隔天早起去 USJ 備用的飲料或小點心。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "大門出發"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "平面步道"
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "梅田美食街",
+                      "color": "#EA580C",
+                      "sub": "Grand Front/LUCUA"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "步行 3分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回程：梅田 → 大阪威斯汀",
@@ -1278,10 +2079,35 @@
                 "duration": "約 7–10 分",
                 "fare": "¥0",
                 "exitTip": "早點回房泡澡睡覺，把腿力留給明天 USJ！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🍜",
+                      "label": "梅田商圈",
+                      "color": "#EA580C",
+                      "sub": "19:30返程"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "早點回房泡澡"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 7分 / 免費接駁 10分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
-          }
+          },
+          "image": "opt_umeda_food.webp"
         }
       ]
     },
@@ -1415,7 +2241,42 @@
                 "duration": "約 28–30 分",
                 "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
                 "exitTip": "出環球城站沿 Universal CityWalk 商店街步行 5 分鐘即達 USJ 地球儀與安檢門。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "08:25從容發"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "大阪 1番",
+                      "color": "#E60012",
+                      "sub": "找直通桜島車"
+                    },
+                    {
+                      "code": "🎢",
+                      "label": "環球城站",
+                      "color": "#0072BC",
+                      "sub": "直達12分!"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "JR直通 12分(或西九条轉)",
+                      "mode": "jr",
+                      "color": "#0072BC"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回程（19:15）：USJ → 威斯汀",
@@ -1423,10 +2284,46 @@
                 "duration": "約 30–35 分",
                 "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
                 "exitTip": "若小孩玩到沒電，也可於 USJ 計程車招呼站直搭計程車回威斯汀（約 18–20 分・¥3,500 左右）。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🎢",
+                      "label": "環球城站",
+                      "color": "#0072BC",
+                      "sub": "19:15離園"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "JR大阪站",
+                      "color": "#E60012",
+                      "sub": "約15分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "回飯店休息"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "JR夢咲 15分",
+                      "mode": "jr",
+                      "color": "#0072BC"
+                    },
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
-          }
+          },
+          "image": "day4.webp"
         },
         {
           "id": "usj_ropedrop",
@@ -1553,7 +2450,54 @@
                 "duration": "約 28–30 分",
                 "fare": "JR 全家 ¥600（或計程車約 ¥3,500）",
                 "exitTip": "07:40 出站沿 CityWalk 快走 5 分即達安檢排隊區，排隊時先打開 USJ App 確認 4 張票已綁定完成！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "07:10無接駁!"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "大阪 1番",
+                      "color": "#E60012",
+                      "sub": "07:20發"
+                    },
+                    {
+                      "code": "🔄",
+                      "label": "西九条",
+                      "color": "#0072BC",
+                      "sub": "同層轉夢咲線",
+                      "transfer": true
+                    },
+                    {
+                      "code": "🎢",
+                      "label": "環球城站",
+                      "color": "#0072BC",
+                      "sub": "07:40卡位"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "環狀線 6分",
+                      "mode": "jr",
+                      "color": "#E60012"
+                    },
+                    {
+                      "label": "夢咲線 5分",
+                      "mode": "jr",
+                      "color": "#0072BC"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回程（19:15）：USJ → 威斯汀",
@@ -1561,10 +2505,46 @@
                 "duration": "約 30–35 分",
                 "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
                 "exitTip": "早鳥衝刺日體力消耗大，回程若兩位孩子快睡著，直接從 USJ 搭計程車回威斯汀大門最省力。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🎢",
+                      "label": "環球城站",
+                      "color": "#0072BC",
+                      "sub": "刷ICOCA進站"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "JR大阪站",
+                      "color": "#E60012",
+                      "sub": "15分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "或小黃18分直回"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "JR夢咲 15分",
+                      "mode": "jr",
+                      "color": "#0072BC"
+                    },
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
-          }
+          },
+          "image": "day4.webp"
         }
       ]
     },
@@ -1665,7 +2645,31 @@
                 "duration": "約 8–10 分",
                 "fare": "¥0",
                 "exitTip": "10–13F 為任天堂大阪與寶可夢中心，14–16F 為餐廳街，全棟室內連通免吹風。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Station+South+Gate+Building&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Station+South+Gate+Building&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "寄放行李"
+                    },
+                    {
+                      "code": "🛍️",
+                      "label": "LUCUA SOUTH",
+                      "color": "#BE185D",
+                      "sub": "10-13F動漫層"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 8分 / 免費接駁",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回飯店領行李（13:25 出發）",
@@ -1673,7 +2677,31 @@
                 "duration": "約 10 分",
                 "fare": "¥0",
                 "exitTip": "13:55 準時從威斯汀出發往關西機場交通站點。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station+South+Gate+Building&destination=The+Westin+Osaka&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station+South+Gate+Building&destination=The+Westin+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🛍️",
+                      "label": "LUCUA",
+                      "color": "#BE185D",
+                      "sub": "13:25出發"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀大廳",
+                      "color": "#B45309",
+                      "sub": "13:40領行李"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "Grand Green 步行 10分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           },
@@ -1770,7 +2798,31 @@
                 "duration": "步行 2 分",
                 "fare": "¥0",
                 "exitTip": "13:45 走回飯店大廳取行李，完全不怕延誤去機場！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Sky+Building&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Sky+Building&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀大門",
+                      "color": "#B45309",
+                      "sub": "零交通接駁!"
+                    },
+                    {
+                      "code": "🏙️",
+                      "label": "藍天大廈",
+                      "color": "#0284C7",
+                      "sub": "39F展望+B1午餐"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "穿過中庭步行 2分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           },
@@ -1866,7 +2918,42 @@
                 "duration": "約 20 分",
                 "fare": "大人 ¥150／兒童 ¥70（全家 ¥440）",
                 "exitTip": "確認 12/22（週二）正常開館 09:30–17:00，建議 09:30 開門入場玩足 2 小時。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Kids+Plaza+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Kids+Plaza+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "09:05發"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "大阪 2番",
+                      "color": "#E60012",
+                      "sub": "環狀線外回"
+                    },
+                    {
+                      "code": "🎈",
+                      "label": "JR天滿",
+                      "color": "#E60012",
+                      "sub": "走3分抵館"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "JR環狀 1站 2分",
+                      "mode": "jr",
+                      "color": "#E60012"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "回程（13:20）：天滿 → 威斯汀領行李",
@@ -1874,7 +2961,42 @@
                 "duration": "約 15–20 分",
                 "fare": "大人 ¥150／兒童 ¥70（全家 ¥440）",
                 "exitTip": "13:55 整隊出發往 HARUKA 梅北月台或 Herbis 利木津巴士站。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🎈",
+                      "label": "JR天滿",
+                      "color": "#E60012",
+                      "sub": "13:20發"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "JR大阪",
+                      "color": "#E60012",
+                      "sub": "1站2分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀",
+                      "color": "#B45309",
+                      "sub": "13:40領行李"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "JR內回 2分",
+                      "mode": "jr",
+                      "color": "#E60012"
+                    },
+                    {
+                      "label": "步行 7分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           },
@@ -1939,7 +3061,43 @@
                 "duration": "步行 6–7 分",
                 "fare": "¥0",
                 "exitTip": "認明指標「うめきた地下口（Umekita Underground Entrance）／関空特急はるか」，不要走到舊 JR 中央口。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=JR+Osaka+Station+Umekita+Underground+Exit&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=JR+Osaka+Station+Umekita+Underground+Exit&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀大廳",
+                      "color": "#B45309",
+                      "sub": "13:55推行李"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "全平面無階梯"
+                    },
+                    {
+                      "code": "21番",
+                      "label": "梅北地下口",
+                      "color": "#0072BC",
+                      "sub": "電梯下月台"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "推車 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "電梯 3分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               },
               {
                 "leg": "第 2 段（14:14）：JR 特急 HARUKA → KIX",
@@ -1947,10 +3105,46 @@
                 "duration": "47 分（直達）",
                 "fare": "大人 ¥1,900／兒童 ¥950（全家 ¥5,700）",
                 "exitTip": "抵達關西機場站出改札後過聯絡空橋步行 5 分進 KIX 第一航廈，搭電梯直上 4F 國際線出發大廳長榮櫃檯。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=JR+Osaka+Station+Umekita+Underground+Exit&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=JR+Osaka+Station+Umekita+Underground+Exit&destination=Kansai+International+Airport+Terminal+1&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "21番",
+                      "label": "JR大阪梅北",
+                      "color": "#0072BC",
+                      "sub": "14:14發"
+                    },
+                    {
+                      "code": "KIX",
+                      "label": "關西機場站",
+                      "color": "#1E3A8A",
+                      "sub": "15:01直達"
+                    },
+                    {
+                      "code": "✈️",
+                      "label": "KIX T1 4F",
+                      "color": "#1E3A8A",
+                      "sub": "長榮櫃檯"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "HARUKA 32號 47分",
+                      "mode": "jr",
+                      "color": "#0072BC"
+                    },
+                    {
+                      "label": "過空橋 5分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
-          }
+          },
+          "image": "opt_haruka.webp"
         },
         {
           "id": "kix_bus",
@@ -2003,7 +3197,30 @@
                 "duration": "車程 3–5 分",
                 "fare": "計程車約 ¥1,000",
                 "exitTip": "可直接點擊下方大字卡給司機看「ハービスOSAKA 関西空港リムジンバス乗り場 (UM2)」。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&travelmode=driving"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&travelmode=driving",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "威斯汀大門",
+                      "color": "#B45309",
+                      "sub": "13:55禮賓叫車"
+                    },
+                    {
+                      "code": "UM2",
+                      "label": "Herbis巴士站",
+                      "color": "#0284C7",
+                      "sub": "下層放行李"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "計程車 3-5分 (約¥1,000)",
+                      "mode": "taxi",
+                      "color": "#D97706"
+                    }
+                  ]
+                }
               },
               {
                 "leg": "第 2 段（14:18）：KATE 利木津巴士 → KIX T1 4F",
@@ -2011,10 +3228,34 @@
                 "duration": "約 70 分",
                 "fare": "大人 ¥1,800／兒童 ¥900（全家 ¥5,400）",
                 "exitTip": "第一停靠站就是第 1 航廈（我們要下車），下車推行李走 3 分就到長榮航空報到櫃檯！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "UM2",
+                      "label": "Herbis UM2",
+                      "color": "#0284C7",
+                      "sub": "14:18發"
+                    },
+                    {
+                      "code": "KIX",
+                      "label": "KIX T1 4F",
+                      "color": "#1E3A8A",
+                      "sub": "15:30門口下車"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "KATE 利木津巴士 70分直達",
+                      "mode": "bus",
+                      "color": "#0284C7"
+                    }
+                  ]
+                }
               }
             ]
-          }
+          },
+          "image": "opt_limobus.webp"
         }
       ]
     }
@@ -2185,7 +3426,121 @@
         "🚗 12:00 ORIX取車",
         "🍜 14:00 杯麵館",
         "♨️ 15:40 不死王閣"
-      ]
+      ],
+      "transitGuide": {
+        "headline": "台灣專車送機 → 虎航飛關西 → Aeroplaza 1F 取車北上池田",
+        "passTip": "自駕必備：台灣駕照正本＋日文譯本（兩位駕駛皆帶）；領車時確認 ETC 卡、雪胎（冬季山區建議）與 7 歲兒童增高墊。",
+        "fareSummary": "tripool NT$2,455（已訂）＋ ORIX 兩日租車 ¥31,518（已預付含全險＋異地還車）＋ 阪神高速 ETC 約 ¥1,900–¥2,300",
+        "steps": [
+          {
+            "leg": "第 1 段：台灣住家 → 桃園 T1 → 關西 KIX",
+            "duration": "車 45分 ＋ 飛 2h25m",
+            "fare": "已預訂（tripool＋虎航）",
+            "route": "04:30 tripool 九座車出發 → 05:15 抵桃園第一航廈 → 07:00 虎航 IT210 → 10:25 JST 抵關西機場 T1",
+            "exitTip": "抵達 KIX T1 後先帶小孩吃午餐，11:50 過 2F 空橋步行 3 分至 Aeroplaza 1F ORIX 櫃檯。",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "HOME",
+                  "label": "台灣住家",
+                  "color": "#0F766E",
+                  "sub": "04:30出發"
+                },
+                {
+                  "code": "TPE1",
+                  "label": "桃園 T1",
+                  "color": "#1E3A8A",
+                  "sub": "05:15報到"
+                },
+                {
+                  "code": "KIX1",
+                  "label": "關西 T1",
+                  "color": "#1E3A8A",
+                  "sub": "10:25抵達"
+                },
+                {
+                  "code": "CAR",
+                  "label": "ORIX取車",
+                  "color": "#7C3AED",
+                  "sub": "12:00"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "tripool 45分",
+                  "mode": "shuttle",
+                  "color": "#0F766E"
+                },
+                {
+                  "label": "IT210 2h25m",
+                  "mode": "flight",
+                  "color": "#1E3A8A"
+                },
+                {
+                  "label": "步行 3分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                }
+              ]
+            }
+          },
+          {
+            "leg": "第 2 段：關西機場 → 池田（阪神高速）",
+            "duration": "自駕約 65–80 分",
+            "fare": "ETC 約 ¥2,100",
+            "route": "KIX Aeroplaza 1F 取車 → 關西機場聯絡橋 → 阪神高速 4 號灣岸線轉 11 號池田線 → 下「池田木部」往不死王閣／或「池田」往杯麵館",
+            "exitTip": "車機可直接輸入電話：不死王閣 072-751-3540、杯麵館 072-752-3484。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kansai%20International%20Airport%20Aeroplaza&destination=Fushioukaku%2C%20Ikeda%2C%20Osaka&travelmode=driving",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "KIX",
+                  "label": "ORIX 關西",
+                  "color": "#7C3AED",
+                  "sub": "12:00出發"
+                },
+                {
+                  "code": "HWY",
+                  "label": "阪神高速",
+                  "color": "#7C3AED",
+                  "sub": "灣岸→池田線",
+                  "transfer": true
+                },
+                {
+                  "code": "🍜",
+                  "label": "杯麵館(選)",
+                  "color": "#EA580C",
+                  "sub": "14:00"
+                },
+                {
+                  "code": "♨️",
+                  "label": "不死王閣",
+                  "color": "#B45309",
+                  "sub": "15:00/15:40"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "自駕 55分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                },
+                {
+                  "label": "下池田 10分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                },
+                {
+                  "label": "山路 10分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                }
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-19",
@@ -2295,7 +3650,43 @@
                 "duration": "步行 7–9 分",
                 "fare": "¥0",
                 "exitTip": "從此開始至 12/22 返台全程改搭大眾運輸與步行！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=ORIX+Rent-A-Car+Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=ORIX+Rent-A-Car+Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🚗",
+                      "label": "ORIX北館B1",
+                      "color": "#7C3AED",
+                      "sub": "還車完畢"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "全平面公園"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "26F酒廊"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "上1F西側 2分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "平面步行 6分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           }
@@ -2323,7 +3714,31 @@
                 "duration": "步行 2 分",
                 "fare": "¥0",
                 "exitTip": "小孩如果今天玩累了，走 2 分鐘吃飽馬上回房最輕鬆！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Takimi+Koji+Shin+Umeda+City&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Takimi+Koji+Shin+Umeda+City&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "1F大門"
+                    },
+                    {
+                      "code": "🏮",
+                      "label": "瀧見小路B1",
+                      "color": "#EA580C",
+                      "sub": "藍天大廈"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "過中庭步行 2分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               },
               {
                 "leg": "餐廳最多：Grand Front Osaka 南／北館",
@@ -2331,7 +3746,43 @@
                 "duration": "步行 6–8 分",
                 "fare": "¥0",
                 "exitTip": "回程步行原路返回或搭威斯汀免費接駁車（桜橋口西側）。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "1F大門"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "平面步道"
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "Grand Front",
+                      "color": "#EA580C",
+                      "sub": "7-8F美食街"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "步行 3分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           }
@@ -2344,7 +3795,112 @@
         "🛍️ 13:45 門真Outlet",
         "🏨 16:20 威斯汀",
         "🚗 16:50 還車"
-      ]
+      ],
+      "transitGuide": {
+        "headline": "10:00 退房自駕萬博＆Outlet → 16:20 威斯汀卸行李 → 17:20 滿油還車",
+        "passTip": "關鍵策略：先開到「大阪威斯汀正門」讓家人與大行李下車 Check-in，再空車開 4 分鐘去加滿油＋還車，還車後沿 Grand Green 步行 7 分輕鬆回飯店！",
+        "fareSummary": "加油約 ¥2,000–¥3,000 ＋ 高速 ETC 約 ¥1,000–¥2,000（還車後皆步行 ¥0）",
+        "showUmedaMap": true,
+        "steps": [
+          {
+            "leg": "上半場：不死王閣 → 萬博公園 → Outlet",
+            "duration": "各段 25–30 分",
+            "fare": "停車約 ¥1,000",
+            "route": "10:00 退房出發 → 沿國道 171／中央環狀線 25 分抵萬博紀念公園 → 午後開 20 分至三井 Outlet 大阪門真（或續留 EXPOCITY）",
+            "exitTip": "萬博停車優先停「日本庭園前停車場」或「中央停車場」，去太陽之塔最順路。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Fushioukaku%2C%20Ikeda%2C%20Osaka&destination=Expo%20%2770%20Commemorative%20Park%2C%20Suita%2C%20Osaka&travelmode=driving",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "♨️",
+                  "label": "不死王閣",
+                  "color": "#B45309",
+                  "sub": "10:00退房"
+                },
+                {
+                  "code": "🗼",
+                  "label": "萬博公園",
+                  "color": "#7C3AED",
+                  "sub": "10:30"
+                },
+                {
+                  "code": "🛍️",
+                  "label": "Outlet",
+                  "color": "#BE185D",
+                  "sub": "13:45"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "自駕 25分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                },
+                {
+                  "label": "自駕 20分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                }
+              ]
+            }
+          },
+          {
+            "leg": "收車完美流程：威斯汀卸行李 → 加油 → ORIX 還車 → 步行回酒廊",
+            "duration": "總計約 45 分",
+            "fare": "滿油＋步行 ¥0",
+            "route": "16:20 威斯汀大門先卸 4 人與行李 → 16:40 單人開車 4 分至附近 ENEOS 加滿油（留收據）→ 16:55 開入「Grand Front 北館 B1F」ORIX 還車 → 走 Grand Green 步行 7 分回威斯汀酒廊",
+            "exitTip": "ORIX Grand Front 大阪店電話 06-6359-2460，合約 20:00 截止，目標 17:20 前完成。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Westin%20Osaka&destination=ORIX%20Rent-A-Car%20Grand%20Front%20Osaka&travelmode=driving",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🏨",
+                  "label": "威斯汀",
+                  "color": "#B45309",
+                  "sub": "16:20卸行李"
+                },
+                {
+                  "code": "⛽",
+                  "label": "加油站",
+                  "color": "#D97706",
+                  "sub": "加滿留收據"
+                },
+                {
+                  "code": "🚗",
+                  "label": "ORIX北館B1",
+                  "color": "#7C3AED",
+                  "sub": "17:20還車",
+                  "transfer": true
+                },
+                {
+                  "code": "🥂",
+                  "label": "威斯汀酒廊",
+                  "color": "#B45309",
+                  "sub": "17:30集合"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "開車 4分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                },
+                {
+                  "label": "開車 5分",
+                  "mode": "car",
+                  "color": "#7C3AED"
+                },
+                {
+                  "label": "步行 7分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                }
+              ]
+            }
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-20",
@@ -2400,7 +3956,43 @@
                 "duration": "約 7–10 分",
                 "fare": "¥0",
                 "exitTip": "16:30 抵 26F 行政酒廊喝熱茶點心、幫孩子換羽絨衣並檢查鞋子非發光鞋。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Umeda+Station+Osaka+Metro&destination=The+Westin+Osaka&travelmode=walking"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Umeda+Station+Osaka+Metro&destination=The+Westin+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "M16",
+                      "label": "梅田北改札",
+                      "color": "#E5171F",
+                      "sub": "或JR大阪站"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "或桜橋口接駁"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "16:30酒廊"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
               }
             ]
           }
@@ -2421,7 +4013,43 @@
             "duration": "步行 6–8 分",
             "fare": "¥0",
             "exitTip": "比等接駁車更機動，且沿途平坦好走；帶孩子轉乘 JR 或御堂筋線都最直覺。",
-            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Station+Osaka+Metro&travelmode=walking"
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Station+Osaka+Metro&travelmode=walking",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🏨",
+                  "label": "大阪威斯汀",
+                  "color": "#B45309",
+                  "sub": "大門出發"
+                },
+                {
+                  "code": "🌿",
+                  "label": "Grand Green",
+                  "color": "#15803D",
+                  "sub": "平坦好推車"
+                },
+                {
+                  "code": "JR/M16",
+                  "label": "大阪／梅田",
+                  "color": "#E5171F",
+                  "sub": "北改札直達"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "步行 4分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                },
+                {
+                  "label": "步行 3分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                }
+              ]
+            }
           },
           {
             "leg": "威斯汀出發 ② 免費接駁車",
@@ -2429,9 +4057,33 @@
             "duration": "車程約 10 分",
             "fare": "¥0（房客免費）",
             "exitTip": "傍晚逛完回程累了或遇雨時最實用！請於 JR 大阪站出「桜橋口」往西側高架橋下找威斯汀專車。",
-            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station&destination=The+Westin+Osaka&travelmode=walking"
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station&destination=The+Westin+Osaka&travelmode=walking",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🏨",
+                  "label": "威斯汀1F",
+                  "color": "#B45309",
+                  "sub": "每30分一班"
+                },
+                {
+                  "code": "JR",
+                  "label": "桜橋口高架下",
+                  "color": "#0284C7",
+                  "sub": "JR大阪站"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "免費接駁車 10分",
+                  "mode": "shuttle",
+                  "color": "#0284C7"
+                }
+              ]
+            }
           }
-        ]
+        ],
+        "showUmedaMap": true
       },
       "heroImage": "day3.webp",
       "visualStops": [
@@ -2482,7 +4134,41 @@
                 "duration": "約 30–35 分",
                 "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
                 "exitTip": "若在 Universal CityWalk 吃完晚餐再搭車（約 20:30），電車人潮會比 19:30 少很多。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🎢",
+                      "label": "環球城站",
+                      "color": "#0072BC",
+                      "sub": "避開排票機"
+                    },
+                    {
+                      "code": "JR",
+                      "label": "JR大阪站",
+                      "color": "#E60012",
+                      "sub": "15分"
+                    },
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "桜橋口免費接駁"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "JR 15分",
+                      "mode": "jr",
+                      "color": "#0072BC"
+                    },
+                    {
+                      "label": "走7分/接駁10分",
+                      "mode": "shuttle",
+                      "color": "#0284C7"
+                    }
+                  ]
+                }
               }
             ]
           }
@@ -2499,7 +4185,54 @@
             "duration": "步行 7 分",
             "fare": "¥0",
             "exitTip": "看月台電子看板：標示「ユニバーサルシティ・桜島」的列車免換車 12 分直達；其他內回車於第 3 站「西九条」同層轉夢咲線 2 站即達。",
-            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit"
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🏨",
+                  "label": "威斯汀",
+                  "color": "#B45309",
+                  "sub": "出發"
+                },
+                {
+                  "code": "JR",
+                  "label": "大阪 1番",
+                  "color": "#E60012",
+                  "sub": "環狀線內回"
+                },
+                {
+                  "code": "🔄",
+                  "label": "西九条",
+                  "color": "#0072BC",
+                  "sub": "若非直通則轉",
+                  "transfer": true
+                },
+                {
+                  "code": "🎢",
+                  "label": "環球城站",
+                  "color": "#0072BC",
+                  "sub": "USJ正門"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "步行 7分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                },
+                {
+                  "label": "環狀線 3站 6分",
+                  "mode": "jr",
+                  "color": "#E60012"
+                },
+                {
+                  "label": "夢咲線 2站 5分",
+                  "mode": "jr",
+                  "color": "#0072BC"
+                }
+              ]
+            }
           },
           {
             "leg": "晚間散場回威斯汀",
@@ -2507,9 +4240,45 @@
             "duration": "約 30–35 分",
             "fare": "JR 全家 ¥600（或小黃約 ¥3,500）",
             "exitTip": "可在 Universal CityWalk 吃完晚餐避開 20:00 散場人潮再搭 JR 回大阪。",
-            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🎢",
+                  "label": "環球城站",
+                  "color": "#0072BC",
+                  "sub": "刷ICOCA免排票"
+                },
+                {
+                  "code": "JR",
+                  "label": "JR大阪站",
+                  "color": "#E60012",
+                  "sub": "15分直達/轉"
+                },
+                {
+                  "code": "🏨",
+                  "label": "大阪威斯汀",
+                  "color": "#B45309",
+                  "sub": "步行7分/接駁"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "JR夢咲 15分",
+                  "mode": "jr",
+                  "color": "#0072BC"
+                },
+                {
+                  "label": "走7分/接駁10分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                }
+              ]
+            }
           }
-        ]
+        ],
+        "showUmedaMap": true
       },
       "heroImage": "day4.webp",
       "visualStops": [
@@ -2600,7 +4369,56 @@
           "tips": [
             "接機上車點：桃園國際機場第二航廈外「23 號會面點」（免費等待 30 分鐘至 21:45，超時每 30 分 NT$300）。",
             "如回程戰利品多出第 4 件 22–28 吋大行李箱或胖胖箱，最遲請於 12/21 06:00 前通知 tripool 客服確認。"
-          ]
+          ],
+          "transitGuide": {
+            "headline": "長榮 BR129 抵台 → 領行李 → 桃園 T2 外「23 號會面點」上車返家",
+            "fareSummary": "tripool 九座箱型車 NT$2,214（已成立・免費等待 30 分至 21:45）",
+            "steps": [
+              {
+                "leg": "返台接機：TPE T2 落地 → 23 號會面點 → 台灣住家",
+                "duration": "通關 50分 ＋ 車程 47分",
+                "fare": "NT$2,214（已付）",
+                "route": "20:25 BR129 落地桃園第二航廈 → 領齊行李出入境大廳 → 外側「23 號會面點」21:15 上 tripool 九座箱型車 → 預計 22:02 返抵台灣住家",
+                "exitTip": "12/21 20:00 收司機與車牌通知；班機落地前 30 分鐘可於 tripool App 即時追蹤司機。",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "TPE2",
+                      "label": "桃園 T2",
+                      "color": "#1E3A8A",
+                      "sub": "20:25落地"
+                    },
+                    {
+                      "code": "23號",
+                      "label": "23號會面點",
+                      "color": "#0F766E",
+                      "sub": "21:15上車",
+                      "transfer": true
+                    },
+                    {
+                      "code": "HOME",
+                      "label": "台灣住家",
+                      "color": "#0F766E",
+                      "sub": "約22:02到"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "通關領行李 50分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "tripool 九座 47分",
+                      "mode": "shuttle",
+                      "color": "#0F766E"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
         }
       ],
       "transitGuide": {
@@ -2614,7 +4432,42 @@
             "duration": "約 60 分含步行",
             "fare": "全家 ¥5,700（外國人單程優惠票）",
             "exitTip": "零塞車風險！建議前一天先換好劃位車票；抵達 KIX 站後過空橋 5 分至 T1 上 4F 長榮櫃檯。",
-            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=JR+Osaka+Station+Umekita+Underground+Exit&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=JR+Osaka+Station+Umekita+Underground+Exit&destination=Kansai+International+Airport+Terminal+1&travelmode=transit",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🏨",
+                  "label": "威斯汀",
+                  "color": "#B45309",
+                  "sub": "13:55推行李"
+                },
+                {
+                  "code": "21番",
+                  "label": "梅北地下口",
+                  "color": "#0072BC",
+                  "sub": "電梯直下月台"
+                },
+                {
+                  "code": "KIX",
+                  "label": "關西機場",
+                  "color": "#1E3A8A",
+                  "sub": "15:01抵達"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "平面步行 6分",
+                  "mode": "walk",
+                  "color": "#64748B",
+                  "dashed": true
+                },
+                {
+                  "label": "HARUKA 32號 47分",
+                  "mode": "jr",
+                  "color": "#0072BC"
+                }
+              ]
+            }
           },
           {
             "leg": "赴機場備選：Herbis 利木津巴士",
@@ -2622,9 +4475,45 @@
             "duration": "約 80 分含叫車",
             "fare": "全家約 ¥6,400（含短程計程車）",
             "exitTip": "⚠️ 舊站大阪新阪急飯店已停業！請確認去 Herbis Osaka UM2，行李免扛上下月台直達長榮報到樓層。",
-            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit",
+            "diagram": {
+              "nodes": [
+                {
+                  "code": "🏨",
+                  "label": "威斯汀大門",
+                  "color": "#B45309",
+                  "sub": "13:55叫車"
+                },
+                {
+                  "code": "UM2",
+                  "label": "Herbis巴士",
+                  "color": "#0284C7",
+                  "sub": "14:18發",
+                  "transfer": true
+                },
+                {
+                  "code": "KIX",
+                  "label": "T1 4F出境口",
+                  "color": "#1E3A8A",
+                  "sub": "15:30免推車"
+                }
+              ],
+              "legs": [
+                {
+                  "label": "小黃 3分",
+                  "mode": "taxi",
+                  "color": "#D97706"
+                },
+                {
+                  "label": "利木津 70分",
+                  "mode": "bus",
+                  "color": "#0284C7"
+                }
+              ]
+            }
           }
-        ]
+        ],
+        "showUmedaMap": true
       },
       "heroImage": "day5.webp",
       "visualStops": [
