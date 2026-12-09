@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.6.0",
-    "updatedAt": "2026-12-08 21:20 CST",
+    "version": "1.7.0",
+    "updatedAt": "2026-12-08 21:45 CST",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -845,7 +845,37 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LEGOLAND+Discovery+Center+Osaka+Tempozan"
               }
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "地鐵御堂筋線 → 本町轉中央線 → 大阪港（全程約 35 分）",
+            "passTip": "強烈建議於梅田站售票機購買「Osaka Metro 假日一日券（Enjoy Eco Card 土日祝：大人 ¥620／兒童 ¥310・全家 ¥1,860）」！搭配晚上長居 teamLab 來回原本要 ¥3,520，買一日券馬上現省 ¥1,660！",
+            "fareSummary": "單買地鐵去回 大人 ¥290×2＋兒童 ¥150×2 = 全家 ¥1,760（改買假日一日券全家 ¥1,860 連晚上 teamLab 一起包！）",
+            "steps": [
+              {
+                "leg": "去程：威斯汀 → 海遊館",
+                "route": "威斯汀步行 8 分（經 Grand Green Osaka）→ 地鐵御堂筋線「M16 梅田」（往なかもず，2 站 4 分）→「M18 本町」站內轉乘中央線「C16 本町」（往夢洲／コスモスクエア，5 站 11 分）→「C11 大阪港」下車",
+                "duration": "約 35 分",
+                "fare": "大人 ¥290／兒童 ¥150（全家 ¥880）",
+                "exitTip": "大阪港站「1 號出口」沿大馬路直走約 5 分鐘即看到紅色摩天輪與海遊館。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Aquarium+Kaiyukan&travelmode=transit"
+              },
+              {
+                "leg": "港區內移動",
+                "route": "海遊館 ↔ 天保山 Marketplace（浪花美食橫丁／樂高樂園 3F／大摩天輪）全程徒步 2 分鐘連通",
+                "duration": "步行 2 分",
+                "fare": "¥0",
+                "exitTip": "全程無障礙平坦動線，無須再搭車。"
+              },
+              {
+                "leg": "回程：大阪港 → 威斯汀酒廊",
+                "route": "15:50 由「C11 大阪港」搭中央線至「C16 本町」→ 轉御堂筋線回「M16 梅田」→ 步行 8 分或於 JR 大阪站桜橋口西側搭飯店免費接駁車回威斯汀",
+                "duration": "約 35 分",
+                "fare": "大人 ¥290／兒童 ¥150（持一日券 ¥0）",
+                "exitTip": "16:30 前返抵飯店先去 26F 行政酒廊充電換羽絨衣（18:00 兒童門禁）。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Aquarium+Kaiyukan&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         },
         {
           "id": "opt_castle_namba",
@@ -938,7 +968,38 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shinsaibashi+PARCO+1-8-3+Shinsaibashisuji+Osaka"
               }
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "JR 環狀線去大阪城 → 長堀線轉心齋橋 → 御堂筋線回梅田",
+            "passTip": "若今天晚上也去長居 teamLab，推薦全改搭地鐵＋買「Osaka Metro 假日一日券（大人 ¥620／兒童 ¥310）」：去大阪城改由「T20 東梅田」搭谷町線至「T23 谷町四丁目 1-B 出口」，全天 4 趟地鐵一票包辦省 ¥1,300+！",
+            "fareSummary": "JR＋地鐵單買約 ¥1,980（2大2小）；若全程搭地鐵買假日一日券全家只要 ¥1,860（含晚上 teamLab）",
+            "steps": [
+              {
+                "leg": "第 1 段：威斯汀 → 大阪城",
+                "route": "【JR 最快】威斯汀步行 7 分 →「JR 大阪站」2 號月台搭大阪環狀線外回（4 站 10 分）→「JR 大阪城公園站」；【地鐵一日券走法】「T20 東梅田」搭谷町線 3 站至「T23 谷町四丁目」",
+                "duration": "約 25–30 分",
+                "fare": "JR 大人 ¥180／兒童 ¥90（全家 ¥540）",
+                "exitTip": "從 JR 大阪城公園站入園可搭遊園小火車（ロードトレイン）直上天守閣旁省小孩腿力；若搭地鐵由谷町四丁目 1-B 出口步行約 12 分。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Castle+Tenshukaku&travelmode=transit"
+              },
+              {
+                "leg": "第 2 段：大阪城 → 心齋橋／道頓堀",
+                "route": "出大阪城北東側步行至地鐵長堀鶴見綠地線「N21 大阪商務園區（大阪ビジネスパーク）」（往大正，6 站 11 分）→「N15 心齋橋」下車",
+                "duration": "約 25 分",
+                "fare": "大人 ¥240／兒童 ¥120（全家 ¥720）",
+                "exitTip": "心齋橋站「6 號出口」即抵心齋橋筋商店街與心齋橋 PARCO，南走 5 分即達道頓堀戎橋固力果看板。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Castle+Tenshukaku&destination=Shinsaibashi+PARCO&travelmode=transit"
+              },
+              {
+                "leg": "第 3 段：心齋橋／難波 → 威斯汀酒廊",
+                "route": "15:55 於「M19 心齋橋」或「M20 難波」搭地鐵御堂筋線（往新大阪／箕面萱野，3–4 站 7–9 分）→「M16 梅田」→ 步行 8 分或桜橋口搭飯店免費接駁車",
+                "duration": "約 25–30 分",
+                "fare": "大人 ¥240／兒童 ¥120（全家 ¥720）",
+                "exitTip": "御堂筋線班距僅 3–4 分鐘，從「梅田站北改札」出站走 Grand Front／Grand Green 最順路。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Shinsaibashi+PARCO&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         },
         {
           "id": "opt_kids_indoor",
@@ -1028,7 +1089,38 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
               }
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "JR 1 站直達天滿（Kids Plaza）→ 選配阪急赴池田或回梅田",
+            "passTip": "若 12/18 已自駕玩過日清杯麵博物館，今天下午強烈推薦從天滿搭 1 站（2 分）直接回 JR 大阪站逛 LUCUA SOUTH 或回威斯汀休息，省下 50 分往返阪急車程！",
+            "fareSummary": "僅玩 Kids Plaza＋梅田約 ¥880（2大2小）；若加去池田杯麵館合計約 ¥2,560",
+            "steps": [
+              {
+                "leg": "去程：威斯汀 → Kids Plaza",
+                "route": "威斯汀步行 7 分 →「JR 大阪站」2 號月台搭大阪環狀線外回（僅 1 站 2 分！）→「JR 天滿站」下車（或持地鐵一日券搭堺筋線至「K12 扇町」2 號出口直結 1 分）",
+                "duration": "約 20 分",
+                "fare": "JR 大人 ¥150／兒童 ¥70（全家 ¥440）",
+                "exitTip": "出 JR 天滿站往西走 3 分鐘即達 Kids Plaza；中午過馬路就是天神橋筋商店街四丁目。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Kids+Plaza+Osaka&travelmode=transit"
+              },
+              {
+                "leg": "午後分岐：若補去日清杯麵館（池田）",
+                "route": "「JR 天滿」搭環狀線內回 1 站回「JR 大阪」（2 分）→ 步行 5 分至「阪急大阪梅田站」搭阪急寶塚線急行（20 分）→「阪急池田站」下車（若不去杯麵館，下 JR 大阪站直接逛 LUCUA SOUTH！）",
+                "duration": "約 35 分",
+                "fare": "JR ¥440 ＋ 阪急大人 ¥280／兒童 ¥140（全家 ¥840）",
+                "exitTip": "阪急池田站出「滿壽美町方面」出口步行 5 分即抵日清杯麵博物館（最後入館 15:30）。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=CUPNOODLES+MUSEUM+OSAKA+IKEDA&travelmode=transit"
+              },
+              {
+                "leg": "回程：池田（或天滿）→ 威斯汀酒廊",
+                "route": "從「阪急池田」搭寶塚線急行 20 分回「大阪梅田」→ 經 Grand Front／Grand Green 步行 10 分返抵威斯汀（若在天滿則 JR 1 站回大阪步行 7 分）",
+                "duration": "約 35 分",
+                "fare": "阪急全家 ¥840（或 JR 全家 ¥440）",
+                "exitTip": "16:30 抵威斯汀 26F 行政酒廊補充熱飲與換保暖外套。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=CUPNOODLES+MUSEUM+OSAKA+IKEDA&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1134,7 +1226,30 @@
               "category": "hotel",
               "summary": "御堂筋線末班車時間充裕免煩惱，回到飯店剛好舒服泡澡早睡，備戰週一環球影城。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "大阪 Metro 御堂筋線「梅田 ↔ 長居」一車直達免轉車（24 分）",
+            "passTip": "這趟完全走大阪 Metro 紅線（御堂筋線）！如果白天已買「假日一日券（大人 ¥620／兒童 ¥310）」，這趟來回全家 ¥1,760 直接免費！",
+            "fareSummary": "單買來回 大人 ¥290×2＋兒童 ¥150×2 = 全家 ¥1,760（持一日券 ¥0！）",
+            "steps": [
+              {
+                "leg": "去程：梅田晚餐 → 長居 teamLab",
+                "route": "梅田吃完熱食進地鐵御堂筋線「M16 梅田站」（往なかもず／あびこ方向，直達免轉車 9 站約 24 分）→「M24 長居站」下車",
+                "duration": "約 35 分（含步行）",
+                "fare": "大人 ¥290／兒童 ¥150（全家 ¥880）",
+                "exitTip": "由長居站「3 號出口」上地面後直走穿過長居公園約 10 分鐘即達長居植物園入口（夜間光線較暗，牽好小孩）。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Umeda+Station+Osaka+Metro&destination=teamLab+Botanical+Garden+Osaka&travelmode=transit"
+              },
+              {
+                "leg": "散場回程：長居 → 大阪威斯汀",
+                "route": "20:20 離園走回「M24 長居站」搭御堂筋線（往新大阪／箕面萱野方向，24 分直達）→「M16 梅田站」→ 步行 8 分回威斯汀（或小孩太累直接於梅田搭計程車 3 分約 ¥700–¥900 直抵飯店大門）",
+                "duration": "約 35 分",
+                "fare": "大人 ¥290／兒童 ¥150（全家 ¥880）",
+                "exitTip": "御堂筋線晚間班次仍密（約 5–7 分一班），末班車超過 23:30 不必趕車。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=teamLab+Botanical+Garden+Osaka&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         },
         {
           "id": "d3_umeda_rest",
@@ -1164,7 +1279,30 @@
               "category": "meal",
               "summary": "推薦在 JR 大阪站 Grand Front / LUCUA 或 Yodobashi 8F 用餐，順便去超商買好明天早上車上吃的點心飲料，19:45 回房休息。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "免搭地鐵！威斯汀步行 7 分或飯店免費接駁車直達梅田商圈",
+            "passTip": "全程零鐵道車資！若傍晚下雨或寒風強，直接於威斯汀 1F 大門搭每 30 分一班的免費接駁巴士往返 JR 大阪站桜橋口最暖和。",
+            "fareSummary": "¥0（步行或飯店免費接駁車）",
+            "steps": [
+              {
+                "leg": "去程：威斯汀 → 梅田美食商圈",
+                "route": "威斯汀大門經 Grand Green Osaka 平坦步道步行 6–8 分直達 Grand Front Osaka / LUCUA / Yodobashi 8F 餐廳街（或搭飯店免費接駁車至 JR 大阪站）",
+                "duration": "約 7–10 分",
+                "fare": "¥0",
+                "exitTip": "順路在超商買好隔天早起去 USJ 備用的飲料或小點心。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking"
+              },
+              {
+                "leg": "回程：梅田 → 大阪威斯汀",
+                "route": "19:30 吃飽經 Grand Green 步行 7 分回飯店，或至「JR 大阪站 桜橋口西側高架下」搭威斯汀免費接駁車（車程約 10 分）",
+                "duration": "約 7–10 分",
+                "fare": "¥0",
+                "exitTip": "早點回房泡澡睡覺，把腿力留給明天 USJ！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1286,7 +1424,30 @@
               "category": "park",
               "summary": "穿插環球奇境室內館（史努比／Elmo 適合 7 歲＆10 歲），傍晚欣賞聖誕點燈後隨時可提早離園。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "08:25 從容步行至 JR 大阪站 → 環狀線／夢咲線直赴環球城站",
+            "passTip": "全家 4 人請刷 ICOCA（7/10 歲用記名兒童 ICOCA 享半價 ¥100）直接進出站，散場時可避開環球城站購票機前 20 分鐘以上的大排長龍！",
+            "fareSummary": "JR 來回 大人 ¥200×2＋兒童 ¥100×2 = 全家單程 ¥600／來回 ¥1,200",
+            "steps": [
+              {
+                "leg": "去程（08:25）：威斯汀 → USJ",
+                "route": "威斯汀步行 7 分經 Grand Green →「JR 大阪站」1 號月台（大阪環狀線內回）：① 認明「直通 桜島／ユニバーサルシティ」班次 12 分直達；② 若搭一般內回則 3 站（6 分）於「西九条」同層轉乘「JR ゆめ咲線（夢咲線）」2 站（5 分）抵「ユニバーサルシティ站」",
+                "duration": "約 28–30 分",
+                "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
+                "exitTip": "出環球城站沿 Universal CityWalk 商店街步行 5 分鐘即達 USJ 地球儀與安檢門。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit"
+              },
+              {
+                "leg": "回程（19:15）：USJ → 威斯汀",
+                "route": "「ユニバーサルシティ站」搭 JR 夢咲線（直通大阪或於「西九条」轉環狀線外回）→「JR 大阪站」（15 分）→ 經 Grand Green 步行 7 分或於桜橋口西側高架下搭飯店免費接駁車",
+                "duration": "約 30–35 分",
+                "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
+                "exitTip": "若小孩玩到沒電，也可於 USJ 計程車招呼站直搭計程車回威斯汀（約 18–20 分・¥3,500 左右）。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         },
         {
           "id": "usj_ropedrop",
@@ -1401,7 +1562,30 @@
               "category": "park",
               "summary": "12/21（一）排隊體感會比假日稍緩但仍屬旺季，挑小孩最想玩的 2–3 項＋看聖誕表演即可收手。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "⚠️ 07:10 早班出發無免費接駁車！步行至 JR 大阪站（或直搭計程車）",
+            "passTip": "清晨 07:10 飯店免費接駁車尚未開始營運，務必預留步行 7 分到 JR 大阪站；平日早班 JR 直通車較少，多數班次會在「西九条」換月台轉乘夢咲線（跟著人潮走 1 分鐘就到）。",
+            "fareSummary": "JR 來回全家 ¥1,200（若早上想省力直搭計程車到 USJ 下車區約 18 分 ¥3,200–¥3,800）",
+            "steps": [
+              {
+                "leg": "早鳥去程（07:10）：威斯汀 → USJ",
+                "route": "07:10 威斯汀步行 7 分經 Grand Green →「JR 大阪站」1 號月台搭環狀線內回（約 07:20 車次）→「西九条」轉乘「JR ゆめ咲線（夢咲線）」2 站 →「ユニバーサルシティ站」（備案：飯店大門直接請禮賓叫計程車 18 分直達 USJ！）",
+                "duration": "約 28–30 分",
+                "fare": "JR 全家 ¥600（或計程車約 ¥3,500）",
+                "exitTip": "07:40 出站沿 CityWalk 快走 5 分即達安檢排隊區，排隊時先打開 USJ App 確認 4 張票已綁定完成！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit"
+              },
+              {
+                "leg": "回程（19:15）：USJ → 威斯汀",
+                "route": "「ユニバーサルシティ站」刷 ICOCA 搭 JR 夢咲線（直通大阪或西九条轉環狀線）→「JR 大阪站」→ 步行 7 分或於桜橋口西側搭免費接駁車回威斯汀",
+                "duration": "約 30–35 分",
+                "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
+                "exitTip": "早鳥衝刺日體力消耗大，回程若兩位孩子快睡著，直接從 USJ 搭計程車回威斯汀大門最省力。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1490,7 +1674,30 @@
               "category": "hotel",
               "summary": "預留 15 分鐘重整隨身與託運戰利品、上洗手間，13:55 準時動身前往機場交通站點。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "步行 7–10 分（或 10:00 飯店免費接駁車）直達 JR 大阪站南門大樓",
+            "passTip": "全程在梅田站區內、零鐵道車資！先在威斯汀辦退房免費寄放行李，輕裝走 Grand Green 平坦步道往返最輕鬆。",
+            "fareSummary": "¥0（步行或飯店免費接駁車）",
+            "steps": [
+              {
+                "leg": "去程：威斯汀 → LUCUA SOUTH",
+                "route": "寄放行李後走 Grand Green Osaka 步行 7–10 分（或搭 10:00 飯店免費接駁車至 JR 大阪站桜橋口）→ 進入「JR 大阪站南門大樓（South Gate Building）」搭電梯直上 10–13F",
+                "duration": "約 8–10 分",
+                "fare": "¥0",
+                "exitTip": "10–13F 為任天堂大阪與寶可夢中心，14–16F 為餐廳街，全棟室內連通免吹風。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Osaka+Station+South+Gate+Building&travelmode=walking"
+              },
+              {
+                "leg": "回飯店領行李（13:25 出發）",
+                "route": "13:25 吃完午餐下樓經 Grand Green Osaka 平坦人行道步行 8–10 分返抵威斯汀大廳，13:40 領回行李整理戰利品",
+                "duration": "約 10 分",
+                "fare": "¥0",
+                "exitTip": "13:55 準時從威斯汀出發往關西機場交通站點。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station+South+Gate+Building&destination=The+Westin+Osaka&travelmode=walking"
+              }
+            ]
+          }
         },
         {
           "id": "day5_sky",
@@ -1571,7 +1778,22 @@
               "category": "meal",
               "summary": "大正～昭和昭和老街造型地下街，有炸豬排、きじ大阪燒、烏龍麵；13:45 走回威斯汀領回行李。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "零交通接駁！飯店正對面步行 2 分直達藍天大廈＆B1 瀧見小路",
+            "passTip": "最無壓力的返台上午！完全不用搭車或過大馬路，看完展望台還能回房間慢慢打包到 12:00 才退房。",
+            "fareSummary": "¥0（全程飯店旁步行 2 分）",
+            "steps": [
+              {
+                "leg": "去程＆午餐：威斯汀 ↔ 梅田藍天大廈",
+                "route": "出威斯汀大門穿過新梅田城中庭步行僅 2 分鐘即達「梅田藍天大廈」3F 往 39F 空中庭園專用電梯；12:00 退房寄行李後再步行 2 分至同棟 B1「瀧見小路」午餐",
+                "duration": "步行 2 分",
+                "fare": "¥0",
+                "exitTip": "13:45 走回飯店大廳取行李，完全不怕延誤去機場！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Sky+Building&travelmode=walking"
+              }
+            ]
+          }
         },
         {
           "id": "day5_kidsplaza",
@@ -1651,7 +1873,30 @@
               "category": "hotel",
               "summary": "整隊出發至 HARUKA 月台或利木津巴士站。"
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "JR 大阪站 ↔ JR 天滿站（環狀線僅 1 站 2 分鐘・來回超快）",
+            "passTip": "09:05 先完成退房並在大廳免費寄放行李再出發！因離 JR 大阪站只有 1 站（2 分鐘），13:20 吃完午餐搭車回飯店領行李時間充裕。",
+            "fareSummary": "JR 來回 大人 ¥150×2＋兒童 ¥70×2 = 全家單程 ¥440／來回 ¥880",
+            "steps": [
+              {
+                "leg": "去程（09:05）：威斯汀 → Kids Plaza",
+                "route": "威斯汀步行 7 分 →「JR 大阪站」2 號月台搭大阪環狀線外回（1 站 2 分）→「JR 天滿站」下車步行 3 分即抵 Kids Plaza",
+                "duration": "約 20 分",
+                "fare": "大人 ¥150／兒童 ¥70（全家 ¥440）",
+                "exitTip": "確認 12/22（週二）正常開館 09:30–17:00，建議 09:30 開門入場玩足 2 小時。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Kids+Plaza+Osaka&travelmode=transit"
+              },
+              {
+                "leg": "回程（13:20）：天滿 → 威斯汀領行李",
+                "route": "由「JR 天滿站」搭大阪環狀線內回（1 站 2 分）回「JR 大阪站」→ 經 Grand Green 步行 7 分於 13:40 返抵威斯汀大廳領取寄放行李",
+                "duration": "約 15–20 分",
+                "fare": "大人 ¥150／兒童 ¥70（全家 ¥440）",
+                "exitTip": "13:55 整隊出發往 HARUKA 梅北月台或 Herbis 利木津巴士站。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kids+Plaza+Osaka&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         }
       ]
     },
@@ -1700,7 +1945,30 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=JR+Osaka+Station+Umekita+Underground+Exit"
               }
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "威斯汀推行李走 6 分 → 梅北地下月台 14:14 HARUKA 32 號 → 15:01 KIX",
+            "passTip": "強烈建議前一天先在 JR 大阪站綠色自動售票機領好外國人單程優惠票（大人 ¥1,900／兒童 ¥950・全家 ¥5,700）並劃位！切記走「うめきた（梅北）地下口」比舊中央口近 8 分鐘且全平面有電梯。",
+            "fareSummary": "外國人單程優惠票 大人 ¥1,900×2＋兒童 ¥950×2 = 全家 ¥5,700（零塞車！）",
+            "steps": [
+              {
+                "leg": "第 1 段（13:55）：威斯汀 → 梅北地下口",
+                "route": "從威斯汀大廳推行李穿過 Grand Green Osaka 平坦無階梯人行道直走 6–7 分鐘 → 進入「JR 大阪站 うめきた（梅北）地下口」刷票搭電梯直下 21 號月台",
+                "duration": "步行 6–7 分",
+                "fare": "¥0",
+                "exitTip": "認明指標「うめきた地下口（Umekita Underground Entrance）／関空特急はるか」，不要走到舊 JR 中央口。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=JR+Osaka+Station+Umekita+Underground+Exit&travelmode=walking"
+              },
+              {
+                "leg": "第 2 段（14:14）：JR 特急 HARUKA → KIX",
+                "route": "搭乘「HARUKA 32 號（14:14 發 → 15:01 抵關西機場站）」（若錯過還有 14:44 → 15:31 可銜接），車廂前後設有大型行李專區",
+                "duration": "47 分（直達）",
+                "fare": "大人 ¥1,900／兒童 ¥950（全家 ¥5,700）",
+                "exitTip": "抵達關西機場站出改札後過聯絡空橋步行 5 分進 KIX 第一航廈，搭電梯直上 4F 國際線出發大廳長榮櫃檯。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=JR+Osaka+Station+Umekita+Underground+Exit&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+              }
+            ]
+          }
         },
         {
           "id": "kix_bus",
@@ -1741,7 +2009,30 @@
                 "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HERBIS+OSAKA+Airport+Limousine+Bus+Stop+2-5-25+Umeda+Kita-ku+Osaka"
               }
             }
-          ]
+          ],
+          "transitGuide": {
+            "headline": "威斯汀計程車 3 分 → Herbis Osaka UM2 14:18 利木津巴士 → 15:30 KIX T1 4F",
+            "passTip": "⚠️ 舊站「大阪新阪急飯店」已永久歇業！務必前往「Herbis Osaka（ハービスOSAKA）UM2 乘車處」，免預約每 10 分一班，直達 T1 四樓出境大廳門口完全免搬行李上下樓！",
+            "fareSummary": "短程計程車約 ¥1,000 ＋ 利木津巴士 大人 ¥1,800×2＋兒童 ¥900×2 = 全家合計約 ¥6,400",
+            "steps": [
+              {
+                "leg": "第 1 段（13:55）：威斯汀 → UM2 巴士站",
+                "route": "威斯汀大門請禮賓人員叫計程車直達「ハービスOSAKA（Herbis Osaka）UM2 關西機場巴士乘車處」（若 4 件大行李加戰利品塞不下 1 台一般計程車，可請飯店叫大型車或 2 台小黃）",
+                "duration": "車程 3–5 分",
+                "fare": "計程車約 ¥1,000",
+                "exitTip": "可直接點擊下方大字卡給司機看「ハービスOSAKA 関西空港リムジンバス乗り場 (UM2)」。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&travelmode=driving"
+              },
+              {
+                "leg": "第 2 段（14:18）：KATE 利木津巴士 → KIX T1 4F",
+                "route": "站旁售票機購票或上車刷 ICOCA，行李交給工作人員放入下層車肚；搭 14:18（或 14:28 / 14:38，約每 10 分一班）直達「關西機場 第一航廈 4F 出境大廳正門口」",
+                "duration": "約 70 分",
+                "fare": "大人 ¥1,800／兒童 ¥900（全家 ¥5,400）",
+                "exitTip": "第一停靠站就是第 1 航廈（我們要下車），下車推行李走 3 分就到長榮航空報到櫃檯！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+              }
+            ]
+          }
         }
       ]
     }
@@ -1985,7 +2276,21 @@
           "title": "威斯汀 26F 行政酒廊（⚠️ 12 歲以下限至 18:00）",
           "status": "confirmed",
           "category": "lounge",
-          "summary": "白金會員全家 4 人免費享用飲料與輕食（妻小可於 16:40 先進場，還車回來剛好會合）；記得在 18:00 兒童時段結束前帶小孩下樓。"
+          "summary": "白金會員全家 4 人免費享用飲料與輕食（妻小可於 16:40 先進場，還車回來剛好會合）；記得在 18:00 兒童時段結束前帶小孩下樓。",
+          "transitGuide": {
+            "headline": "還車後全程無車！Grand Front 北館步行 7–9 分直回威斯汀",
+            "fareSummary": "¥0（平坦步行）",
+            "steps": [
+              {
+                "leg": "還車步行回威斯汀",
+                "route": "出 ORIX GRAND FRONT 大阪北館 B1F 上 1F 西側 → 穿過「Grand Green Osaka（グラングリーン大阪）」新建人行步道與梅北公園 → 直抵大阪威斯汀酒店大廳",
+                "duration": "步行 7–9 分",
+                "fare": "¥0",
+                "exitTip": "從此開始至 12/22 返台全程改搭大眾運輸與步行！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=ORIX+Rent-A-Car+Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking"
+              }
+            ]
+          }
         },
         {
           "kind": "event",
@@ -1999,7 +2304,29 @@
           "title": "新梅田城 / Grand Front Osaka 晚餐",
           "status": "planned",
           "category": "meal",
-          "summary": "步行 2–7 分鐘即達飯店對面地下「瀧見小路」或 Grand Front 南北館餐廳街（大阪燒、串炸、拉麵、壽司皆有）。"
+          "summary": "步行 2–7 分鐘即達飯店對面地下「瀧見小路」或 Grand Front 南北館餐廳街（大阪燒、串炸、拉麵、壽司皆有）。",
+          "transitGuide": {
+            "headline": "威斯汀步行 2–7 分覓食（瀧見小路 vs Grand Front 餐廳街）",
+            "fareSummary": "¥0（步行來回）",
+            "steps": [
+              {
+                "leg": "最近選擇：新梅田城 B1 瀧見小路",
+                "route": "出威斯汀大門過對面中庭步行 2 分鐘 → 梅田藍天大廈 B1「瀧見小路」昭和復古美食街（きじ大阪燒、炸豬排、烏龍麵）",
+                "duration": "步行 2 分",
+                "fare": "¥0",
+                "exitTip": "小孩如果今天玩累了，走 2 分鐘吃飽馬上回房最輕鬆！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Takimi+Koji+Shin+Umeda+City&travelmode=walking"
+              },
+              {
+                "leg": "餐廳最多：Grand Front Osaka 南／北館",
+                "route": "沿 Grand Green Osaka 步行 6–8 分即達 Grand Front Osaka 7–8F 美食街（拉麵、迴轉壽司、串炸、漢堡排選擇豐富）",
+                "duration": "步行 6–8 分",
+                "fare": "¥0",
+                "exitTip": "回程步行原路返回或搭威斯汀免費接駁車（桜橋口西側）。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking"
+              }
+            ]
+          }
         }
       ]
     },
@@ -2046,13 +2373,50 @@
           "title": "返抵威斯汀 26F 行政酒廊充電 ＋ 加穿防寒羽絨（18:00 兒童截止前）",
           "status": "confirmed",
           "category": "lounge",
-          "summary": "回飯店休息補充茶點、順便給小孩穿上防風厚外套與確認沒穿發光鞋，準備 17:40 出發吃晚餐＆去 teamLab！"
+          "summary": "回飯店休息補充茶點、順便給小孩穿上防風厚外套與確認沒穿發光鞋，準備 17:40 出發吃晚餐＆去 teamLab！",
+          "transitGuide": {
+            "headline": "從梅田站／JR 大阪站返抵威斯汀（步行 7 分或免費接駁車）",
+            "fareSummary": "¥0（步行或飯店免費接駁）",
+            "steps": [
+              {
+                "leg": "梅田／JR 大阪 → 威斯汀",
+                "route": "① 地鐵御堂筋線「梅田站北改札」或 JR 大阪站中央北口經 Grand Green Osaka 步行 7–8 分；② 若時間剛好（整點／半點）可至 JR 大阪站「桜橋口西側高架下」搭免費接駁車（約 10 分）",
+                "duration": "約 7–10 分",
+                "fare": "¥0",
+                "exitTip": "16:30 抵 26F 行政酒廊喝熱茶點心、幫孩子換羽絨衣並檢查鞋子非發光鞋。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Umeda+Station+Osaka+Metro&destination=The+Westin+Osaka&travelmode=walking"
+              }
+            ]
+          }
         },
         {
           "kind": "optionGroupRef",
           "optionGroupId": "day3_evening"
         }
-      ]
+      ],
+      "transitGuide": {
+        "headline": "威斯汀出發 2 大接駁方式 ＋ 週日必買「Metro 假日一日券」省錢攻略",
+        "passTip": "12/20 為週日！Osaka Metro 假日一日券（Enjoy Eco Card／エンジョイエコカード 土日祝）大人只要 ¥620、兒童 ¥310（全家 ¥1,860），在梅田站地下鐵售票機就能買。只要今天選海遊館或大阪城＋晚上長居 teamLab，直接現省 ¥1,200–¥1,660！",
+        "fareSummary": "7 歲與 10 歲皆適用小學生半價（售票機選「小児」或於窗口持護照辦兒童 ICOCA）；各選項詳細路線請見下方切換卡片。",
+        "steps": [
+          {
+            "leg": "威斯汀出發 ① 步行最快",
+            "route": "出威斯汀大門沿 Grand Green Osaka 全平面步道走 6–8 分鐘 → 直抵 JR 大阪站中央北口／大阪 Metro 御堂筋線「M16 梅田站（北改札）」",
+            "duration": "步行 6–8 分",
+            "fare": "¥0",
+            "exitTip": "比等接駁車更機動，且沿途平坦好走；帶孩子轉乘 JR 或御堂筋線都最直覺。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Umeda+Station+Osaka+Metro&travelmode=walking"
+          },
+          {
+            "leg": "威斯汀出發 ② 免費接駁車",
+            "route": "威斯汀 1F 正門發車（約每 30 分一班，免費免預約）↔ JR 大阪站「桜橋口西側高架下」專用乘車處",
+            "duration": "車程約 10 分",
+            "fare": "¥0（房客免費）",
+            "exitTip": "傍晚逛完回程累了或遇雨時最實用！請於 JR 大阪站出「桜橋口」往西側高架橋下找威斯汀專車。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Osaka+Station&destination=The+Westin+Osaka&travelmode=walking"
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-21",
@@ -2084,9 +2448,46 @@
           "title": "Universal CityWalk 或 梅田晚餐 → 回威斯汀泡澡休息",
           "status": "planned",
           "category": "meal",
-          "summary": "注意本日回飯店時已超過酒廊 18:00 兒童門禁，直接回房舒服泡澡、幫隔天半日遊與收行李保留精神。"
+          "summary": "注意本日回飯店時已超過酒廊 18:00 兒童門禁，直接回房舒服泡澡、幫隔天半日遊與收行李保留精神。",
+          "transitGuide": {
+            "headline": "USJ 環球城站 → JR 大阪站 15 分回程（避開購票排隊）",
+            "fareSummary": "JR 全家 ¥600（大人 ¥200／兒童 ¥100）；若搭計程車回威斯汀約 ¥3,500",
+            "steps": [
+              {
+                "leg": "環球城站 → JR 大阪站 → 威斯汀",
+                "route": "於「ユニバーサルシティ站」刷 ICOCA 搭 JR 夢咲線（直通大阪或西九条轉環狀線外回，約 15 分）→「JR 大阪站」→ 經 Grand Green 步行 7 分或桜橋口西側搭飯店免費接駁車",
+                "duration": "約 30–35 分",
+                "fare": "大人 ¥200／兒童 ¥100（全家 ¥600）",
+                "exitTip": "若在 Universal CityWalk 吃完晚餐再搭車（約 20:30），電車人潮會比 19:30 少很多。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+              }
+            ]
+          }
         }
-      ]
+      ],
+      "transitGuide": {
+        "headline": "JR 大阪站 ↔ 環球城站直達／西九条轉乘攻略（⚠️ 散場避開排票機！）",
+        "passTip": "務必讓全家 4 人都備妥 ICOCA（兒童辦半價卡）或去程就順便買好回程票！USJ 晚間散場時環球城站售票機常排超過 20 分鐘，刷卡進出最省時；若選「攻略 B 早鳥 07:10 出發」，免費接駁車尚未發車，請步行至 JR 大阪站或直接搭計程車。",
+        "fareSummary": "JR 大阪 ↔ 環球城 單程大人 ¥200／兒童 ¥100（全家單程 ¥600、來回 ¥1,200）；計程車單程約 ¥3,200–¥3,800",
+        "steps": [
+          {
+            "leg": "威斯汀 → JR 大阪站 1 號月台",
+            "route": "威斯汀步行 7 分經 Grand Green Osaka → 進 JR 大阪站找「1 番のりば（大阪環狀線內回・往西九条／ユニバーサルシティ）」",
+            "duration": "步行 7 分",
+            "fare": "¥0",
+            "exitTip": "看月台電子看板：標示「ユニバーサルシティ・桜島」的列車免換車 12 分直達；其他內回車於第 3 站「西九条」同層轉夢咲線 2 站即達。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Universal+Studios+Japan&travelmode=transit"
+          },
+          {
+            "leg": "晚間散場回威斯汀",
+            "route": "ユニバーサルシティ站搭 JR 夢咲線回 JR 大阪站（15 分）→ 步行 7 分或於桜橋口西側搭免費接駁車（若孩子沒電，出口旁計程車招呼站 18 分直回威斯汀）",
+            "duration": "約 30–35 分",
+            "fare": "JR 全家 ¥600（或小黃約 ¥3,500）",
+            "exitTip": "可在 Universal CityWalk 吃完晚餐避開 20:00 散場人潮再搭 JR 回大阪。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Universal+Studios+Japan&destination=The+Westin+Osaka&travelmode=transit"
+          }
+        ]
+      }
     },
     {
       "date": "2026-12-22",
@@ -2152,7 +2553,30 @@
             "回程降落桃園「第二航廈 (TPE T2)」（與去程第一航廈不同！），預約 tripool（旅步）接機請務必填寫 T2 並留意前一日 21:00 寄送的司機資訊。"
           ]
         }
-      ]
+      ],
+      "transitGuide": {
+        "headline": "上午純梅田輕移動 ＋ 13:55 領行李二選一赴關西機場 T1（HARUKA vs 利木津）",
+        "passTip": "今天上午所有方案都在步行 2–10 分或 JR 1 站內完成，13:55 準時回威斯汀取行李！往關西機場強烈建議對照下方「HARUKA 梅北地下口（零塞車・步行 6 分）」與「Herbis UM2 利木津巴士（免扛行李直抵 T1 4F 門口）」。",
+        "fareSummary": "上午 ¥0–¥880（依方案）；赴機場 HARUKA 全家 ¥5,700 或 利木津巴士＋短程小黃約 ¥6,400",
+        "steps": [
+          {
+            "leg": "赴機場首選：HARUKA 梅北口",
+            "route": "13:55 威斯汀推行李走 Grand Green 平坦步道 6–7 分 →「JR 大阪站 うめきた地下口」搭電梯下 21 號月台 → 14:14 HARUKA 32 號 → 15:01 抵 KIX",
+            "duration": "約 60 分含步行",
+            "fare": "全家 ¥5,700（外國人單程優惠票）",
+            "exitTip": "零塞車風險！建議前一天先換好劃位車票；抵達 KIX 站後過空橋 5 分至 T1 上 4F 長榮櫃檯。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=JR+Osaka+Station+Umekita+Underground+Exit&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+          },
+          {
+            "leg": "赴機場備選：Herbis 利木津巴士",
+            "route": "13:55 威斯汀大門搭計程車 3 分 →「ハービスOSAKA UM2」搭 14:18 利木津巴士（每 10 分一班）→ 15:30 直抵 KIX T1 4F 出境門口",
+            "duration": "約 80 分含叫車",
+            "fare": "全家約 ¥6,400（含短程計程車）",
+            "exitTip": "⚠️ 舊站大阪新阪急飯店已停業！請確認去 Herbis Osaka UM2，行李免扛上下月台直達長榮報到樓層。",
+            "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=HERBIS+OSAKA+Airport+Limousine+Bus+Stop&destination=Kansai+International+Airport+Terminal+1&travelmode=transit"
+          }
+        ]
+      }
     }
   ],
   "checklists": [
