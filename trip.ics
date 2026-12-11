@@ -114,33 +114,48 @@ TRIGGER:-PT60M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:osaka2026-teamlab@trip
+UID:osaka2026-usj-day@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261220T190000
+DTSTART;TZID=Asia/Tokyo:20261220T090000
 DTEND;TZID=Asia/Tokyo:20261220T203000
-SUMMARY:長居公園 teamLab Botanical Garden Osaka（冬季夜間光影）
-LOCATION:チームラボ ボタニカルガーデン 大阪\, 大阪府大阪市東住吉区長居公園1-23
-DESCRIPTION:冬季 18:00-21:30（最後入場 20:30）。梅田搭御堂筋線直達長居站約 24 分免轉車。禁穿發光鞋與園內飲食；記得保暖。
-STATUS:TENTATIVE
+SUMMARY:日本環球影城 USJ 全日（已購 1 日券×4 ＋ 快通 4・09:00–20:30）
+LOCATION:Universal Studios Japan\, 大阪府大阪市此花区桜島2-1-33
+DESCRIPTION:Klook 已出票 1 日券×4＋快通 4（Minion & Race）＋贈 Mario Cafe 餐飲券×2＆爆米花杯券×2（共 6 杯，限 19:30 前換完）。JR 大阪站 1 番月台搭環狀線/夢咲線至環球城站約 15 分。切勿裁剪 QR Code，請出示完整 PDF／截圖！
+STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：長居公園 teamLab Botanical Garden Osaka（冬季夜間光影）
+DESCRIPTION:行程提醒：日本環球影城 USJ 全日（已購 1 日券×4 ＋ 快通 4・09:00–20:30）
 TRIGGER:-PT90M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:osaka2026-usj-day@trip
+UID:osaka2026-usj-nintendo@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261221T090000
-DTEND;TZID=Asia/Tokyo:20261221T200000
-SUMMARY:日本環球影城 USJ 全日（09:00–21:00）
-LOCATION:Universal Studios Japan\, 大阪府大阪市此花区桜島2-1-33
-DESCRIPTION:JR 大阪站搭環狀線/夢咲線至環球城站約 15 分。請務必於前一晚在官方 USJ App 綁好全部 4 張門票 QR Code。
+DTSTART;TZID=Asia/Tokyo:20261220T181000
+DTEND;TZID=Asia/Tokyo:20261220T191000
+SUMMARY:【USJ 快通鎖定】18:10–19:10 超級任天堂世界™ ＆ 18:10–18:40 瑪利歐賽車
+LOCATION:SUPER NINTENDO WORLD\, Universal Studios Japan
+DESCRIPTION:快通 4 指定時段：18:10 準時進入超級任天堂世界™並直衝《瑪利歐賽車：庫巴的挑戰書》（報到限 18:10–18:40）！出示完整票面 PDF 勿裁剪 QR Code；另確認爆米花杯券於 19:30 前換完。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：日本環球影城 USJ 全日（09:00–21:00）
-TRIGGER:-PT120M
+DESCRIPTION:行程提醒：【USJ 快通鎖定】18:10–19:10 超級任天堂世界™ ＆ 18:10–18:40 瑪利歐賽車
+TRIGGER:-PT30M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:osaka2026-teamlab@trip
+DTSTAMP:20261208T000000Z
+DTSTART;TZID=Asia/Tokyo:20261221T190000
+DTEND;TZID=Asia/Tokyo:20261221T203000
+SUMMARY:長居公園 teamLab Botanical Garden Osaka（冬季夜間光影・週一正常開展）
+LOCATION:チームラボ ボタニカルガーデン 大阪\, 大阪府大阪市東住吉区長居公園1-23
+DESCRIPTION:12/21（一）正常開展 18:00–21:30（最後入場 20:30；白天植物園休園，晚上 18:00 teamLab 才開門）。梅田搭御堂筋線直達長居站約 24 分免轉車。禁穿發光鞋與園內飲食；記得保暖。
+STATUS:TENTATIVE
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:行程提醒：長居公園 teamLab Botanical Garden Osaka（冬季夜間光影・週一正常開展）
+TRIGGER:-PT90M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
