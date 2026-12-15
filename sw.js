@@ -1,5 +1,5 @@
 /* Auto-generated Service Worker (Network-First for HTML & JSON) */
-const CACHE_NAME = "osaka-trip-v1.11.0";
+const CACHE_NAME = "osaka-trip-v1.12.0";
 const CORE_ASSETS = [
   "./",
   "./index.html",
@@ -13,6 +13,8 @@ const CORE_ASSETS = [
   "./images/day3.webp",
   "./images/day4.webp",
   "./images/day5.webp",
+  "./images/doc_license_ben_redacted.webp",
+  "./images/doc_license_wife_redacted.webp",
   "./images/opt_castle.webp",
   "./images/opt_cupnoodles.webp",
   "./images/opt_expocity.webp",
