@@ -86,11 +86,11 @@ END:VEVENT
 BEGIN:VEVENT
 UID:osaka2026-westin-checkin@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261219T162000
-DTEND;TZID=Asia/Tokyo:20261219T164000
+DTSTART;TZID=Asia/Tokyo:20261219T183000
+DTEND;TZID=Asia/Tokyo:20261219T184500
 SUMMARY:大阪威斯汀酒店 Check-in（連住 3 晚 12/19–12/22）
 LOCATION:The Westin Osaka\, 大阪府大阪市北区大淀中1-1-20
-DESCRIPTION:2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小入住（妻小可先上酒廊），再去 Grand Front 大阪還車。
+DESCRIPTION:2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00；今日改多逛 Outlet，12/21 16:30 再享酒廊）。先於大門卸行李戰利品讓妻小入住，再去 Grand Front 大阪還車。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -101,15 +101,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:osaka2026-car-return@trip
 DTSTAMP:20261208T000000Z
-DTSTART;TZID=Asia/Tokyo:20261219T165000
-DTEND;TZID=Asia/Tokyo:20261219T172000
-SUMMARY:ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:20 還完）
+DTSTART;TZID=Asia/Tokyo:20261219T185500
+DTEND;TZID=Asia/Tokyo:20261219T193500
+SUMMARY:ORIX GRAND FRONT 大阪店還車（目標 19:30・⚠️ 20:00 準時打烊！）
 LOCATION:オリックスレンタカー グランフロント大阪店\, 大阪府大阪市北区大深町3-1 北館 B1F (TEL 06-6359-2460)
-DESCRIPTION:先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀會合趕 18:00 前酒廊（省 ¥2\,000/日停車費）。
+DESCRIPTION:⚠️ 20:00 準時關門切勿遲到！先於 Cosmo セルフピュア豊崎 SS（北区豊崎5-3-20・24H）或 ENEOS 浄正橋 SS（福島1-7-3・週六至 21:00；❌ 勿去 19:00 打烊的 ENEOS 鷺洲 SS）加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車（省 ¥2\,000/日停車費）→ 樓上 7–8F 會合晚餐或步行 7–9 分回威斯汀。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:行程提醒：ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:20 還完）
+DESCRIPTION:行程提醒：ORIX GRAND FRONT 大阪店還車（目標 19:30・⚠️ 20:00 準時打烊！）
 TRIGGER:-PT60M
 END:VALARM
 END:VEVENT

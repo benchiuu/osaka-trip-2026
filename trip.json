@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.12.0",
-    "updatedAt": "2026-12-15（v1.12.0 公開版整合已去敏＆翻正之雙方駕照日文譯本檢核資訊與參考圖，單一 GitHub 連結即可安全分享同行家人）",
+    "version": "1.13.0",
+    "updatedAt": "2026-12-18（v1.13.0 重排 12/19 週六行程：Outlet 延長多逛約 2 小時、18:30 威斯汀卸貨、目標 19:30 於 ORIX 20:00 打烊前滿油還車，並更新 19:00 後仍營業加油站）",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -93,7 +93,7 @@
         "停車費率：飯店地下停車場 ¥1,000／小時、房客 ¥2,000／日（因此 12/19 傍晚還車即可省下 3 晚停車費）。"
       ],
       "warnings": [
-        "26F 行政酒廊門禁：12 歲以下兒童僅可入場至每日 18:00，因此 12/19、12/21 行程刻意排在 16:20–17:30 返抵飯店。"
+        "26F 行政酒廊門禁：12 歲以下兒童僅可入場至每日 18:00；12/19 為了在 Outlet 多逛約 2 小時改跳過當日酒廊，改於 12/21（一）16:30–17:30 完整享用酒廊（3 天免費早餐皆照常享有）。"
       ],
       "image": "opt_westin.webp"
     },
@@ -131,7 +131,7 @@
       "status": "confirmed",
       "title": "租車：ORIX Rent-A-Car（關西機場 Aeroplaza 1F 取 → Grand Front 大阪北館 B1F 還）",
       "summary": "樂天旅遊已確認並線上預付 ¥31,518（含碰撞險＋特約碰撞險・禁菸・GPS・ETC 機・已備註 IT210）",
-      "windowText": "2026/12/18（五）12:00 KIX 取車 － 2026/12/19（六）20:00 Grand Front 大阪還車（目標 17:20 滿油歸還）",
+      "windowText": "2026/12/18（五）12:00 KIX 取車 － 2026/12/19（六）20:00 Grand Front 大阪還車（目標 19:30 滿油歸還，留足 25–30 分緩衝）",
       "publicRef": "預約編號與確認碼已隱私遮罩（雙方日文譯本已翻正去敏整合於下方參考圖，同行家人開本網址即可直接查看！）",
       "location": {
         "nameJa": "オリックスレンタカー 関西空港店（エアロプラザ 1F）",
@@ -144,7 +144,7 @@
         "取車門市（12/18 12:00）：ORIX 關西機場店 — 大阪府泉南郡田尻町泉州空港中1 エアロプラザ 1F（TEL 072-456-8780・營業 08:00–20:00・於 Aeroplaza 辦妥直接發車免等接駁車；已綁定航班 IT210）。",
         "異地還車門市（12/19 最晚 20:00）：ORIX GRAND FRONT 大阪店 — 大阪府大阪市北区大深町3-1 グランフロント大阪 北館 B1F 櫃檯／北館地下停車場還車（TEL 06-6359-2460・營業 08:00–20:00・距威斯汀僅步程 7–9 分）。",
         "費用明細：已線上刷卡預付合計 ¥31,518（基本費 ¥21,480 ＋ 異地還車費 ¥6,518 ＋ 碰撞免責險 ¥2,200 ＋ 特約碰撞險 ¥1,320；禁菸車 ¥0、GPS ¥0、ETC 車載器 ¥0；機場聯絡橋過路費另計）。",
-        "還車前加油站：ENEOS 鷺洲 SS（週六 08:00–19:00・940m）、Cosmo 豊崎 SS（24H・1.0km）或 ENEOS 浄正橋 SS（週六 07:00–21:00），加滿 Regular 汽油並留收據。",
+        "還車前晚間加油站（❌ 19:00 後勿去週六 19:00 打烊的 ENEOS 鷺洲 SS！）：首選① Cosmo セルフピュア豊崎 SS（北区豊崎5-3-20・24 小時營業・1.0km）、② ENEOS 浄正橋 SS（福島区福島1-7-3・週六 07:00–21:00・專人加油）、備用③ ENEOS 梅田 SS（週六 07:00–20:00），加滿 Regular 汽油並保留收據。",
         "取消規定：2026/12/11 23:59 JST 前免費；12/15 23:59 前 20%、12/17 23:59 前 30%、12/18 11:59 前或未取車 50%。"
       ],
       "warnings": [
@@ -294,7 +294,7 @@
       "title": "✅ 已確認：ORIX 關西機場 Aeroplaza 1F 取車 → Grand Front 大阪北館 B1F 還車",
       "impacts": [
         "12/18 12:00 準時於 KIX Aeroplaza 1F 取車（免接駁車；延誤須致電 072-456-8780）",
-        "12/19 最晚 20:00 前於 Grand Front 大阪北館 B1F 還車（距威斯汀僅步程 7–9 分；目標 17:20 滿油歸還）"
+        "12/19 最晚 20:00 準時打烊前於 Grand Front 大阪北館 B1F 還車（距威斯汀僅步程 7–9 分；已改為 Outlet 逛滿後 18:30 卸行李、目標 19:30 滿油歸還！）"
       ],
       "actionWhenEmailArrives": "已整合樂天旅遊 ORIX 確認信與周邊加油站／還車導航資訊（訂單號與確認碼僅保存於私密版）。"
     },
@@ -774,39 +774,40 @@
     "day2_outlet": {
       "id": "day2_outlet",
       "dayDate": "2026-12-19",
-      "title": "12/19 午後 Outlet 分支（萬博出發・16:20 抵威斯汀卸行李）",
-      "subtitle": "從萬博紀念公園出發，最順路首選為沿中央環狀線南下僅 20–25 分的「三井 Outlet 大阪門真」（全室內不怕冷！），16:20 抵威斯汀卸行李讓妻小進房／酒廊，再去 7–9 分外的 Grand Front 北館還車。",
+      "title": "12/19 午後 Outlet 延長逛滿版（萬博出發・18:30 抵威斯汀卸貨）",
+      "subtitle": "配合 20:00 還車上限延長約 2 小時購物（跳過本日 18:00 酒廊，12/21 仍享酒廊）！門真可逛滿近 4 小時、神戶三田也可從容逛 3 小時＋；18:30 先抵威斯汀放妻小與戰利品，再單人去 24H Cosmo／ENEOS 浄正橋加油還車。",
       "defaultOptionId": "branch_kadoma",
       "options": [
         {
           "id": "branch_kadoma",
-          "label": "分支 A：三井 Outlet 大阪門真 & LaLaport（萬博直通 20 分・全室內最推）",
-          "shortLabel": "A 大阪門真",
-          "badge": "距萬博20分・全室內",
-          "recommendedFor": "離開萬博紀念公園往南直開中央環狀線只要 20 分！全館有空調不受冬天冷風下雨影響，逛滿近 2 小時回梅田威斯汀只要 35–40 分最不趕車。",
-          "summary": "Mitsui Outlet Park（2F）與 LaLaport 門真（1F・3F）雙合體約 250 店；13:45–15:40 連逛近 2 小時後順路走阪神高速回威斯汀卸行李與還車。",
-          "transitSummary": "萬博／EXPOCITY →（中央環狀線南下約 20–25 分）門真 Outlet →（阪神高速約 35–40 分）大阪威斯汀",
-          "costEstimate": "近畿／阪神高速過路費約 ¥900–¥1,300",
+          "label": "分支 A：三井 Outlet 大阪門真 & LaLaport（萬博直通 20 分・全室內逛滿近 4 小時最推）",
+          "shortLabel": "A 大阪門真（4hr）",
+          "badge": "距萬博20分・全室內逛滿4hr",
+          "recommendedFor": "離開萬博紀念公園往南直開中央環狀線只要 20 分！全館空調不受 12 月冷風影響，一口氣連逛近 4 小時（13:45–17:40），還能在 1F 黑門市場／3F 美食街幫孩子墊胃，17:40 取車回梅田最從容。",
+          "summary": "Mitsui Outlet Park（2F）與 LaLaport 門真（1F・3F）雙合體約 250 店；13:45–17:40 逛足近 4 小時（比原計畫多 2 小時！），17:40 離場避開進城車流、18:30 抵威斯汀卸貨。",
+          "transitSummary": "萬博／EXPOCITY →（中央環狀線南下約 20–25 分）門真 Outlet →（阪神高速／國道 163 週六傍晚預留 45 分）大阪威斯汀",
+          "costEstimate": "近畿／阪神高速過路費約 ¥900–¥1,300（門真購物滿額折抵停車）",
           "rainFallback": "100% 全室內商場，寒流雨天零影響。",
-          "exitTransitMinutes": 40,
-          "exitNote": "15:40 準時由門真出發回威斯汀，約 35–40 分抵達大廳卸行李（16:20）。",
+          "exitTransitMinutes": 45,
+          "exitNote": "建議 17:40 取車、最晚 17:45 駛離停車場回梅田，預留週六傍晚 45–50 分車程於 18:30 抵威斯汀大廳卸行李與戰利品。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_kadoma",
               "startTime": "13:45",
-              "endTime": "15:40",
+              "endTime": "17:40",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 25,
               "transitMode": "car",
               "transitNote": "從萬博／EXPOCITY 沿府道中央環狀線直南下門真約 20–25 分（距離僅約 13 km）",
-              "title": "三井 Outlet 大阪門真 & LaLaport 門真購物（距萬博超近）",
+              "title": "三井 Outlet 大阪門真 & LaLaport 門真購物（全室內逛滿近 4 小時）",
               "status": "planned",
               "category": "shopping",
-              "summary": "營業時間 10:00–21:00；2F 集結運動與精品 Outlet，1F 有黑門市場美食街與超市，戰利品直接塞後車廂！",
+              "summary": "營業時間 10:00–21:00；2F 集結運動與精品 Outlet、3F 有美食街與大創／Loft、1F 有黑門市場美食區與超市，戰利品直接塞後車廂！小孩逛餓可在館內先吃點心或早晚餐。",
               "tips": [
-                "週六下午車潮較多，若要趕威斯汀 18:00 前酒廊建議 15:35 取車、15:40 出發；若改跳過本日酒廊（ORIX 營業至 20:00），也可彈性逛到 17:00 再回市區。"
+                "⚠️ 週六 17:30–18:30 停車場離場與進城車流較多，請抓 17:40 上車、最晚 17:45 發車，才能穩穩 18:30 抵威斯汀並在 ORIX 20:00 準時打烊前（目標 19:30）加滿油還車！",
+                "若想晚上回飯店早休息備戰明天 12/20 USJ，建議 16:45–17:30 直接在門真 1F 黑門市場或 3F 美食街順便吃早晚餐。"
               ],
               "rainFallback": "全室內冷暖氣購物中心，完全不怕下雨。",
               "place": {
@@ -821,15 +822,15 @@
           ],
           "image": "day2.webp",
           "transitGuide": {
-            "headline": "萬博 → 三井 Outlet 大阪門真（全室內 20 分）→ 威斯汀卸行李",
-            "fareSummary": "近畿道／平面約 ¥500 ＋ 門真購物滿額折抵停車",
+            "headline": "萬博 → 三井 Outlet 大阪門真（全室內逛近 4hr）→ 18:30 威斯汀卸貨",
+            "fareSummary": "近畿道／平面約 ¥500–¥900 ＋ 門真購物滿額折抵停車",
             "steps": [
               {
-                "leg": "午後自駕：萬博公園 → 三井門真 → 大阪威斯汀",
-                "duration": "20分 ＋ 25分",
+                "leg": "午後自駕：萬博公園 → 三井門真（逛近 4hr）→ 大阪威斯汀",
+                "duration": "20分 ＋ 45分",
                 "fare": "ETC 約 ¥500–¥900",
-                "route": "13:20 萬博公園上中央環狀線南下 20 分抵三井 Outlet 門真（全室內不吹風）→ 15:50 走國道 163／阪神高速 25 分抵大阪威斯汀",
-                "exitTip": "全室內 LaLaport＋黑門市場＋三井 Outlet 共構，冬天帶小孩最舒適！",
+                "route": "13:20 萬博公園上中央環狀線南下 20 分抵三井 Outlet 門真（13:45–17:40 全室內盡情逛）→ 17:40 走國道 163／阪神高速預留 45 分抵大阪威斯汀（18:30）",
+                "exitTip": "全室內 LaLaport＋黑門市場＋三井 Outlet 共構；⚠️ 建議 17:40 取車、最晚 17:45 出發確保 19:30 滿油還車！",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Mitsui%20Outlet%20Park%20Osaka%20Kadoma&destination=The%20Westin%20Osaka&travelmode=driving",
                 "diagram": {
                   "nodes": [
@@ -837,19 +838,19 @@
                       "code": "🗼",
                       "label": "萬博公園",
                       "color": "#7C3AED",
-                      "sub": "13:20"
+                      "sub": "13:20出發"
                     },
                     {
                       "code": "🛍️",
                       "label": "門真Outlet",
                       "color": "#BE185D",
-                      "sub": "13:45室內"
+                      "sub": "13:45–17:40"
                     },
                     {
                       "code": "🏨",
                       "label": "威斯汀",
                       "color": "#B45309",
-                      "sub": "16:20卸行李"
+                      "sub": "18:30卸貨"
                     }
                   ],
                   "legs": [
@@ -859,7 +860,7 @@
                       "color": "#7C3AED"
                     },
                     {
-                      "label": "自駕 25分",
+                      "label": "回梅田 45分",
                       "mode": "car",
                       "color": "#7C3AED"
                     }
@@ -871,33 +872,34 @@
         },
         {
           "id": "branch_kobe_sanda",
-          "label": "分支 B：神戶三田 Premium Outlets（規模最大・須抓緊回程時間）",
-          "shortLabel": "B 神戶三田",
-          "badge": "西日本最大・較趕",
-          "recommendedFor": "特別想逛西日本最大 210 店室外 Outlet 園區（注意：從萬博往北西需 40–45 分，加上回梅田 65 分，建議 15:15 必出發）",
-          "summary": "有空橋直連 AEON Mall 神戶北與 LEGO／Nike／童裝品牌，免費停車；但這趟走萬博線再轉神戶三田合計會比門真多花約 45 分行車。",
-          "transitSummary": "萬博／EXPOCITY →（中國道約 40–45 分）神戶三田 →（中國・阪神高速約 60–65 分）大阪威斯汀",
+          "label": "分支 B：神戶三田 Premium Outlets（西日本最大 210 店・可從容逛滿 3hr+！）",
+          "shortLabel": "B 神戶三田（3hr+）",
+          "badge": "西日本最大・逛滿3hr+",
+          "recommendedFor": "延長至 20:00 前還車後，神戶三田從趕路快閃直接升級成「紮實逛滿 3 小時 10 分（14:05–17:15）」！想逛西日本最大 210 店國際品牌＋空橋直連 AEON Mall 神戶北首選。",
+          "summary": "西日本最大 210 店美式 Outlet（含 LEGO／Nike／童裝與精品）並有空橋直連 AEON Mall 神戶北，免費停車；14:05–17:15 逛足 3hr+ 後 17:15 發車返威斯汀！",
+          "transitSummary": "萬博／EXPOCITY →（中國道約 40–45 分）神戶三田 →（中國・阪神高速週六傍晚預留 70–75 分）大阪威斯汀",
           "costEstimate": "往返高速公路過路費約 ¥2,000–¥2,800；Outlet 免費停車",
           "rainFallback": "經連通天橋改逛全室內 AEON Mall 神戶北。",
-          "exitTransitMinutes": 65,
-          "exitNote": "最晚 15:15 出發往大阪市區，預留 65 分車程於 16:20 抵威斯汀大廳。",
+          "exitTransitMinutes": 70,
+          "exitNote": "⚠️ 週六傍晚中國道／阪神高速回大阪車流較多，最晚 17:15 務必發車，預留 70–75 分於 18:30 抵威斯汀大廳卸貨！",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_kobe_sanda",
               "startTime": "14:05",
-              "endTime": "15:15",
+              "endTime": "17:15",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 45,
               "transitMode": "car",
               "transitNote": "從萬博由中國吹田 IC 上中國自動車道往神戶三田約 40–45 分",
-              "title": "神戶三田 Premium Outlets 快閃血拼（15:15 準時上車回城）",
+              "title": "神戶三田 Premium Outlets 盡興血拼（逛足 3hr+・17:15 準時回城）",
               "status": "planned",
               "category": "shopping",
-              "summary": "營業時間 10:00–20:00；挑重點品牌快逛 70 分鐘後立即上高速回大阪（若跳過本日 18:00 酒廊，因 ORIX 開到 20:00 亦可多逛至 16:45）。",
+              "summary": "營業時間 10:00–20:00；延長還車後整整多出 2 小時，可從容逛遍重點品牌與空橋對面 AEON Mall 神戶北（也能順便買點心或早晚餐），17:15 準時上車回大阪！",
               "tips": [
-                "山區冬日氣溫比市區低 2–3°C，注意幫孩子防風。"
+                "山區冬日黃昏降溫快（比市區低 2–3°C），16:30 天黑後幫孩子加外套，或走空橋逛全室內 AEON Mall 神戶北。",
+                "⚠️ 絕對底線：最晚 17:15 駛離停車場！若遇週六寶塚／池田路段車多，抵威斯汀門廳讓妻小下車後請立刻空車去 24H Cosmo 豊崎／ENEOS 浄正橋加油還車（ORIX 20:00 準時打烊）。"
               ],
               "rainFallback": "經空橋走進全室內 AEON Mall 神戶北。",
               "place": {
@@ -911,15 +913,15 @@
           ],
           "image": "day2.webp",
           "transitGuide": {
-            "headline": "萬博 → 神戶三田 Premium Outlets（40 分・品牌最多）→ 威斯汀",
-            "fareSummary": "中國道／阪神高速 ETC 約 ¥1,800–¥2,200（停車免費）",
+            "headline": "萬博 → 神戶三田 Premium Outlets（逛滿 3hr+・免費停車）→ 18:30 威斯汀",
+            "fareSummary": "中國道／阪神高速 ETC 約 ¥2,000–¥2,800（停車免費）",
             "steps": [
               {
-                "leg": "午後自駕：萬博 → 神戶三田 Outlet → 大阪威斯汀",
-                "duration": "40分 ＋ 50分",
-                "fare": "ETC 約 ¥2,000",
-                "route": "13:00 萬博上中國道西行 40 分抵神戶三田 Outlet → 15:25 準時收手走阪神高速北神戶線回市區（預留 50 分免塞車）→ 16:20 抵威斯汀",
-                "exitTip": "⚠️ 戶外動線較冷，且週六下午回梅田車流量較大，最晚 15:25 務必發車！",
+                "leg": "午後自駕：萬博 → 神戶三田 Outlet（逛滿 3hr+）→ 大阪威斯汀",
+                "duration": "45分 ＋ 70分",
+                "fare": "ETC 約 ¥2,200",
+                "route": "13:20 萬博上中國道西行 45 分抵神戶三田 Outlet（14:05–17:15 盡興逛）→ 17:15 準時收手走阪神高速北神戶線／中國道回市區（週六傍晚預留 70–75 分）→ 18:30 抵威斯汀",
+                "exitTip": "⚠️ 週六傍晚回梅田車流量較大，最晚 17:15 務必發車，確保 19:30 完成還車不壓 20:00 線！",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Kobe-Sanda%20Premium%20Outlets&destination=The%20Westin%20Osaka&travelmode=driving",
                 "diagram": {
                   "nodes": [
@@ -927,29 +929,29 @@
                       "code": "🗼",
                       "label": "萬博公園",
                       "color": "#7C3AED",
-                      "sub": "13:00"
+                      "sub": "13:20出發"
                     },
                     {
                       "code": "🛍️",
                       "label": "神戶三田",
                       "color": "#BE185D",
-                      "sub": "13:40戶外"
+                      "sub": "14:05–17:15"
                     },
                     {
                       "code": "🏨",
                       "label": "威斯汀",
                       "color": "#B45309",
-                      "sub": "16:20卸行李"
+                      "sub": "18:30卸貨"
                     }
                   ],
                   "legs": [
                     {
-                      "label": "中國道 40分",
+                      "label": "中國道 45分",
                       "mode": "car",
                       "color": "#7C3AED"
                     },
                     {
-                      "label": "回市區 50分",
+                      "label": "回梅田 70分",
                       "mode": "car",
                       "color": "#7C3AED"
                     }
@@ -961,31 +963,31 @@
         },
         {
           "id": "branch_expocity_only",
-          "label": "分支 C：免換車地點！午後續逛 LaLaport EXPOCITY ＆ NIFREL 水生館",
+          "label": "分支 C：免換車地點！午後續逛 LaLaport EXPOCITY ＆ NIFREL 水生館（逛滿 4hr+）",
           "shortLabel": "C 續逛 EXPOCITY",
-          "badge": "免移動・親子最強",
-          "recommendedFor": "如果午飯後不想再趕車換點、或小孩還想看海遊館姊妹館「NIFREL」跟大摩天輪，直接原地玩滿到 15:40 回威斯汀！",
-          "summary": "EXPOCITY 本身就是約 300 間店的大型商場（含童裝、運動、大摩天輪 Redhorse Osaka Wheel 與全室內 NIFREL 活生生博物館），全程免再開車找車位。",
-          "transitSummary": "原地不動直接逛 EXPOCITY →（新御堂／阪神高速約 35–40 分）大阪威斯汀",
+          "badge": "免移動・玩滿4hr+",
+          "recommendedFor": "午飯後不想再趕車換停車場！NIFREL 週六開至 19:00、LaLaport 約 300 店開至 20:00，原地玩逛超過 4 小時（13:30–17:40）＋吃早晚餐，17:40 直接回威斯汀！",
+          "summary": "EXPOCITY 本身就是約 300 間店的大型商場（童裝、運動、大摩天輪 Redhorse Osaka Wheel 與全室內 NIFREL 活生生博物館），13:30–17:40 玩滿 4hr+ 全程免再開車找車位。",
+          "transitSummary": "原地不動直接逛 EXPOCITY →（新御堂／阪神高速週六傍晚預留 45 分）大阪威斯汀",
           "costEstimate": "NIFREL 大人 ¥2,200・小學生 ¥1,100；商場逛街享停車折抵",
           "rainFallback": "全室內 NIFREL 與 LaLaport 百貨，遇雨 0 影響。",
-          "exitTransitMinutes": 40,
-          "exitNote": "15:40 從 EXPOCITY 出發沿新御堂筋南下梅田，約 35–40 分抵達威斯汀（16:20）。",
+          "exitTransitMinutes": 45,
+          "exitNote": "17:40 從 EXPOCITY 出發沿新御堂筋南下梅田，預留週六傍晚 45–50 分車程於 18:30 抵達威斯汀。",
           "events": [
             {
               "kind": "event",
               "id": "opt_d2_expocity_pm",
               "startTime": "13:30",
-              "endTime": "15:40",
+              "endTime": "17:40",
               "startTz": "Asia/Tokyo",
               "endTz": "Asia/Tokyo",
               "transitMinutes": 10,
               "transitMode": "walk",
               "transitNote": "已在 EXPOCITY 館內，免重新取車停車",
-              "title": "LaLaport EXPOCITY 逛街 ＆ NIFREL 互動水生動物園",
+              "title": "LaLaport EXPOCITY 逛街 ＆ NIFREL 互動水生動物園（玩逛滿 4hr+）",
               "status": "planned",
               "category": "activity",
-              "summary": "帶孩子近距離看白老虎、迷你河馬、水豚放養區與光影球廳「WONDER MOMENTS」（全程室內約 2 小時），買完東西輕鬆開回飯店。",
+              "summary": "帶孩子近距離看白老虎、迷你河馬、水豚放養區與光影球廳「WONDER MOMENTS」（NIFREL 週六開至 19:00），逛完約 300 店商場與早晚餐後 17:40 輕鬆開回飯店。",
               "place": {
                 "nameJa": "NIFREL（ニフレル／EXPOCITY内）",
                 "addressJa": "大阪府吹田市千里万博公園2-1",
@@ -997,15 +999,15 @@
           ],
           "image": "opt_expocity.webp",
           "transitGuide": {
-            "headline": "免再移動！萬博旁步行 5 分直進 EXPOCITY ＆ NIFREL → 威斯汀",
+            "headline": "免再移動！萬博旁步行 5 分直進 EXPOCITY ＆ NIFREL（滿 4hr+）→ 18:30 威斯汀",
             "fareSummary": "免多段停車 ＋ 回梅田 ETC 約 ¥600",
             "steps": [
               {
-                "leg": "零換車午後：萬博旁 EXPOCITY → 大阪威斯汀",
-                "duration": "步行 5分 ＋ 開車 25分",
+                "leg": "零換車午後：萬博旁 EXPOCITY（逛滿 4hr+）→ 大阪威斯汀",
+                "duration": "步行 5分 ＋ 開車 45分",
                 "fare": "ETC 約 ¥600",
-                "route": "萬博公園直接步行 5 分進 LaLaport EXPOCITY 逛 NIFREL 互動水族館與美食街 → 15:50 輕鬆開車走新御堂筋南下 25 分直抵大阪威斯汀",
-                "exitTip": "小孩最省體力方案！逛完直接沿新御堂筋南下梅田，完全不用多找停車場。",
+                "route": "萬博公園直接步行 5 分進 LaLaport EXPOCITY 逛 NIFREL 互動館與商場（13:30–17:40）→ 17:40 輕鬆開車走新御堂筋南下預留 45 分直抵大阪威斯汀（18:30）",
+                "exitTip": "小孩最省體力方案！17:40 發車、18:30 抵威斯汀卸貨，19:30 輕鬆還車。",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=LaLaport%20EXPOCITY%2C%20Suita%2C%20Osaka&destination=The%20Westin%20Osaka&travelmode=driving",
                 "diagram": {
                   "nodes": [
@@ -1017,15 +1019,15 @@
                     },
                     {
                       "code": "🐯",
-                      "label": "NIFREL",
+                      "label": "NIFREL商場",
                       "color": "#0EA5E9",
-                      "sub": "13:30水族館"
+                      "sub": "13:30–17:40"
                     },
                     {
                       "code": "🏨",
                       "label": "威斯汀",
                       "color": "#B45309",
-                      "sub": "16:20卸行李"
+                      "sub": "18:30卸貨"
                     }
                   ],
                   "legs": [
@@ -1036,7 +1038,7 @@
                       "dashed": true
                     },
                     {
-                      "label": "新御堂筋 25分",
+                      "label": "新御堂筋 45分",
                       "mode": "car",
                       "color": "#7C3AED"
                     }
@@ -2193,7 +2195,7 @@
           "summary": "17:40 先在梅田快速吃熱食晚餐，搭紅線御堂筋線 24 分一車直達「長居站」，19:00–20:20 逛遍發光巨蛋群與呼應森林，21:20 前返抵飯店泡澡。",
           "transitSummary": "梅田站 → 大阪 Metro 御堂筋線（直達免轉車 24 分，大人 ¥290／兒童 ¥150）→ 長居站 3 號出口步行 10 分",
           "costEstimate": "官網預購電子票：大人 ¥2,000–¥2,200、國小生 ¥600–¥700（合計約 ¥5,200–¥5,800）＋ 地鐵來回",
-          "rainFallback": "teamLab 長居小雨仍開放，但 12 月遇強風大雨帶小孩戶外會極冷；官網電子票在預定日 21:00 前可免費改期 3 次，隨時可切回方案 B「梅田早休」或改排 12/19 晚！",
+          "rainFallback": "teamLab 長居小雨仍開放，但 12 月遇強風大雨帶小孩戶外會極冷；官網電子票在預定日 21:00 前可免費改期 3 次或退票，隨時可切回方案 B「梅田早休」零風險！",
           "exitTransitMinutes": 0,
           "exitNote": "21:20 返抵威斯汀泡澡、整理戰利品行李，並查收 tripool 12/21 20:00 推播的隔天接機司機資訊！",
           "events": [
@@ -3501,15 +3503,15 @@
     {
       "date": "2026-12-19",
       "dayLabel": "Day 2｜12/19（六）",
-      "title": "不死王閣 10:00 退房 → 萬博公園 → 門真 Outlet → 威斯汀 ＆ 還車",
-      "theme": "睡飽泡完晨湯 10:00 退房 ＋ 北大阪環狀自駕 ＋ 17:20 還車省停車費",
+      "title": "不死王閣 10:00 退房 → 萬博公園 → Outlet 逛滿 4hr → 威斯汀 ＆ 19:30 還車",
+      "theme": "睡飽泡晨湯 10:00 退房 ＋ Outlet 延長多逛 2 小時 ＋ 20:00 前從容還車",
       "hasRentalCar": true,
-      "transportMode": "ORIX 自駕（傍晚於 Grand Front 大阪北館還車，之後全程大眾運輸）",
-      "energyNote": "享受不死王閣露天風呂客房與早餐到最晚 10:00 準時退房不趕早！開車 25–30 分即抵萬博紀念公園＆EXPOCITY，午後直奔全室內「三井 Outlet 大阪門真」逛到 15:40，16:20 先到威斯汀放行李讓妻小先進房／上酒廊，再去 7–9 分步程外的 Grand Front 北館還車，17:30 還能會合趕上 18:00 前酒廊！",
+      "transportMode": "ORIX 自駕（19:30 於 Grand Front 大阪北館還車，之後全程大眾運輸）",
+      "energyNote": "享受不死王閣露天風呂與早餐到 10:00 準時退房！玩完萬博紀念公園＆EXPOCITY 午餐後，下午門真 Outlet 延長逛滿近 4 小時到 17:40（神戶三田也可逛滿 3hr+ 到 17:15）！跳過本日 18:00 酒廊（12/21 週一仍有），18:30 抵威斯汀先卸妻小與戰利品，單人去 24H Cosmo 豊崎或 ENEOS 浄正橋加滿油，目標 19:30 在 20:00 打烊前穩穩還車！",
       "cutoffAlerts": [
         "不死王閣最晚退房 10:00（充分享受露天風呂晨湯＆早餐，10:00 準時退房出發）",
-        "ORIX GRAND FRONT 大阪店預約還車至 20:00（營業 08:00–20:00・目標 17:20 還完省威斯汀 ¥2,000/日停車費；若想逛久一點也能晚點還）",
-        "威斯汀 26F 行政酒廊兒童限至 18:00"
+        "⚠️ ORIX GRAND FRONT 大阪店 20:00 準時打烊！門真／EXPOCITY 最晚 17:45、神戶三田最晚 17:15 發車，目標 19:30 還完留足 25–30 分緩衝",
+        "⛽ 19:00 後加油務必去「Cosmo 豊崎 SS（24H）」或「ENEOS 浄正橋 SS（至 21:00）」；❌ 勿去 ENEOS 鷺洲 SS（週六 19:00 打烊）！"
       ],
       "slots": [
         {
@@ -3537,16 +3539,16 @@
         {
           "kind": "event",
           "id": "d2_westin_dropoff",
-          "startTime": "16:20",
-          "endTime": "16:40",
+          "startTime": "18:30",
+          "endTime": "18:45",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
           "transitMinutes": 0,
           "transitMode": "car",
-          "title": "抵達大阪威斯汀酒店：門廳卸行李與妻小先 Check-in",
+          "title": "抵達大阪威斯汀酒店：門廳快速卸行李戰利品 ＋ 妻小 Check-in",
           "status": "confirmed",
           "category": "hotel",
-          "summary": "請飯店門房卸行李並先讓妻小 Check-in 進房（妻小甚至可先去 26F 行政酒廊吃點心！），空車去還車最輕鬆。入住已確認 2 大 2 小免加床費。",
+          "summary": "請飯店門房接手大行李與 Outlet 戰利品，讓妻小先 Check-in 進房放東西梳洗（已確認 2 大 2 小免加床費；今日為了多逛 Outlet 跳過 18:00 兒童酒廊，12/21 週一 16:30 仍享酒廊！）。卸完立刻空車去加油還車最省時。",
           "place": {
             "nameJa": "ウェスティンホテル大阪",
             "addressJa": "大阪府大阪市北区大淀中1-1-20",
@@ -3558,54 +3560,40 @@
         {
           "kind": "event",
           "id": "d2_car_return",
-          "startTime": "16:50",
-          "endTime": "17:20",
+          "startTime": "18:55",
+          "endTime": "19:35",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
-          "transitMinutes": 10,
+          "transitMinutes": 8,
           "transitMode": "car",
-          "transitNote": "從威斯汀先到鄰近加油站加滿 Regular（約 5 分）→ 開進 Grand Front 大阪北館地下停車場還車",
-          "title": "ORIX GRAND FRONT 大阪店還車（北館 B1F 櫃檯／地下停車場）",
+          "transitNote": "18:45 從威斯汀空車開 4–5 分至 24H Cosmo 豊崎 SS 或 ENEOS 浄正橋 SS 加滿 Regular（留收據）→ 開進 Grand Front 大阪北館地下停車場還車",
+          "title": "滿油還車：ORIX GRAND FRONT 大阪店（⚠️ 20:00 準時打烊・目標 19:30 還完）",
           "status": "confirmed",
           "category": "car",
-          "summary": "訂單最晚還車時間為 20:00（門市 08:00–20:00）；目標 17:20 前滿油歸還並確認 ETC 費用，還車後經 Grand Green Osaka 步行僅 7–9 分鐘回威斯汀會合（省 3 晚停車費 ¥6,000）！",
+          "summary": "門市與合約皆於 20:00 準時打烊！目標 19:30–19:35 完成滿油驗車與 ETC 結算（留足 25–30 分安全緩衝，同時省下 3 晚威斯汀停車費 ¥6,000）。還完車可直上 Grand Front 7–8F 與妻小會合晚餐，或穿過 Grand Green 步行 7–9 分回飯店！",
           "tips": [
-            "鄰近加油站①：ENEOS 鷺洲 SS（大阪府大阪市福島区福島6-13-16・週六 08:00–19:00・距約 940m）。",
-            "鄰近加油站②：Cosmo 豊崎 SS／セルフピュア豊崎（大阪府大阪市北区豊崎5-3-20・24 小時營業・距約 1.0km）或 ENEOS 浄正橋 SS（週六 07:00–21:00）。",
-            "加滿 Regular（レギュラー）後務必保留加油收據交給 ORIX 櫃檯查驗；因預約還車至 20:00，若當天門真 Outlet 想多逛 1 小時（跳過本日酒廊，12/21 週一仍有酒廊）也非常有餘裕。"
+            "✅ 晚間加油首選①（24H 最穩・距約 1.0km）：Cosmo セルフピュア豊崎 SS（大阪府大阪市北区豊崎5-3-20・TEL 06-7222-0685・24 小時營業・自助加油）。",
+            "✅ 晚間加油首選②（專人免動手）：ENEOS 浄正橋 SS（大阪府大阪市福島区福島1-7-3・TEL 06-6458-6895・週六 07:00–21:00，喊「レギュラー満タン」最輕鬆）；備用③ ENEOS 梅田 SS（福島6-14-1・週六 07:00–20:00）。",
+            "❌ 重要避雷：原本日間鄰近的 ENEOS 鷺洲 SS（福島6-13-16）週六 19:00 就打烊！傍晚還車切勿前往以免撲空延誤 20:00 還車門禁！",
+            "加滿 Regular（レギュラー）務必保留紙本收據交 ORIX 櫃檯查驗；若路況意外延誤恐接近 19:45，請立刻致電門市 06-6359-2460。"
           ],
           "place": {
             "nameJa": "オリックスレンタカー グランフロント大阪店（北館 B1F）",
             "addressJa": "大阪府大阪市北区大深町3-1 グランフロント大阪 北館 B1F",
             "phone": "06-6359-2460",
-            "hours": "08:00 – 20:00（預約還車時間至 20:00）",
+            "hours": "08:00 – 20:00（⚠️ 20:00 準時打烊・預約還車上限 20:00）",
             "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Grand+Front+Osaka+3-1+Ofukacho+Kita-ku+Osaka"
-          }
-        },
-        {
-          "kind": "event",
-          "id": "d2_westin_lounge",
-          "startTime": "17:30",
-          "endTime": "17:55",
-          "startTz": "Asia/Tokyo",
-          "endTz": "Asia/Tokyo",
-          "transitMinutes": 9,
-          "transitMode": "walk",
-          "transitNote": "從 Grand Front 大阪北館經 Grand Green Osaka 步行約 7–9 分鐘返抵威斯汀與妻小會合",
-          "title": "威斯汀 26F 行政酒廊（⚠️ 12 歲以下限至 18:00）",
-          "status": "confirmed",
-          "category": "lounge",
-          "summary": "白金會員全家 4 人免費享用飲料與輕食（妻小可於 16:40 先進場，還車回來剛好會合）；記得在 18:00 兒童時段結束前帶小孩下樓。",
+          },
           "transitGuide": {
-            "headline": "還車後全程無車！Grand Front 北館步行 7–9 分直回威斯汀",
+            "headline": "還車後全程無車！Grand Front 樓上直接會合吃晚餐，或步行 7–9 分回威斯汀",
             "fareSummary": "¥0（平坦步行）",
             "steps": [
               {
-                "leg": "還車步行回威斯汀",
-                "route": "出 ORIX GRAND FRONT 大阪北館 B1F 上 1F 西側 → 穿過「Grand Green Osaka（グラングリーン大阪）」新建人行步道與梅北公園 → 直抵大阪威斯汀酒店大廳",
-                "duration": "步行 7–9 分",
+                "leg": "還車後動線：ORIX 北館 B1F → 樓上餐廳會合 或 步行回威斯汀",
+                "route": "ORIX GRAND FRONT 北館 B1F 還車完畢 → ① 搭電梯直上北館 6F／南館 7–8F 與走過來的妻小會合晚餐（開至 23:00）；或 ② 上 1F 西側穿過「Grand Green Osaka」新建人行步道步行 7–9 分直抵大阪威斯汀大廳",
+                "duration": "上樓 2 分 ／ 步行 7–9 分",
                 "fare": "¥0",
-                "exitTip": "從此開始至 12/22 返台全程改搭大眾運輸與步行！",
+                "exitTip": "從此刻起至 12/22 返台全程改搭大眾運輸與步行！",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=ORIX+Rent-A-Car+Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking",
                 "diagram": {
                   "nodes": [
@@ -3613,7 +3601,7 @@
                       "code": "🚗",
                       "label": "ORIX北館B1",
                       "color": "#7C3AED",
-                      "sub": "還車完畢"
+                      "sub": "19:30還完"
                     },
                     {
                       "code": "🌿",
@@ -3625,7 +3613,7 @@
                       "code": "🏨",
                       "label": "大阪威斯汀",
                       "color": "#B45309",
-                      "sub": "26F酒廊"
+                      "sub": "回房會合"
                     }
                   ],
                   "legs": [
@@ -3650,26 +3638,70 @@
         {
           "kind": "event",
           "id": "d2_dinner",
-          "startTime": "18:15",
-          "endTime": "20:00",
+          "startTime": "19:45",
+          "endTime": "21:00",
           "startTz": "Asia/Tokyo",
           "endTz": "Asia/Tokyo",
-          "transitMinutes": 15,
+          "transitMinutes": 9,
           "transitMode": "walk",
-          "title": "新梅田城 / Grand Front Osaka 晚餐",
+          "title": "Grand Front Osaka 7–8F 晚餐（還車原地會合最順）或 瀧見小路／早休",
           "status": "planned",
           "category": "meal",
-          "summary": "步行 2–7 分鐘即達飯店對面地下「瀧見小路」或 Grand Front 南北館餐廳街（大阪燒、串炸、拉麵、壽司皆有）。",
+          "summary": "Grand Front 餐廳街開至 23:00，太太帶孩子放好行李走 6–8 分過來直接原地會合吃飯最順（大阪燒、串炸、拉麵、牛舌、壽司皆有）！若已在 Outlet 吃飽或孩子沒電，還完車直接步行回威斯汀泡澡早休。",
           "transitGuide": {
-            "headline": "威斯汀步行 2–7 分覓食（瀧見小路 vs Grand Front 餐廳街）",
+            "headline": "19:45 晚餐動線：Grand Front 原地會合（開至 23:00）vs 瀧見小路",
             "fareSummary": "¥0（步行來回）",
             "steps": [
               {
-                "leg": "最近選擇：新梅田城 B1 瀧見小路",
-                "route": "出威斯汀大門過對面中庭步行 2 分鐘 → 梅田藍天大廈 B1「瀧見小路」昭和復古美食街（きじ大阪燒、炸豬排、烏龍麵）",
+                "leg": "最順首選：Grand Front Osaka 南館 7–8F ／ 北館 6F（開至 23:00）",
+                "route": "Ben 於北館 B1F 還完車直接搭電梯上樓，太太帶小孩從威斯汀沿 Grand Green Osaka 步行 6–8 分過來會合吃晚餐，免來回多走一趟！",
+                "duration": "上樓 2 分 ／ 妻小步行 6–8 分",
+                "fare": "¥0",
+                "exitTip": "餐廳普遍營業至 23:00（L.O. 約 21:30–22:00），20:00 入座完全不趕；飯後一起沿 Grand Green 散步 7 分回飯店。",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "妻小出發"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "平面步道"
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "Grand Front",
+                      "color": "#EA580C",
+                      "sub": "7-8F會合"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "步行 3分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                }
+              },
+              {
+                "leg": "離飯店最近：新梅田城 B1 瀧見小路（步行 2 分）",
+                "route": "若想先回威斯汀會合再就近吃飯，出大門過對面中庭步行 2 分即達梅田藍天大廈 B1「瀧見小路」昭和復古美食街（きじ大阪燒、炸豬排、烏龍麵）",
                 "duration": "步行 2 分",
                 "fare": "¥0",
-                "exitTip": "小孩如果今天玩累了，走 2 分鐘吃飽馬上回房最輕鬆！",
+                "exitTip": "注意瀧見小路部分餐廳最後點餐約 20:30–21:00；若已在 Outlet 吃過早晚餐，今晚直接回房泡澡早睡最省體力！",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Takimi+Koji+Shin+Umeda+City&travelmode=walking",
                 "diagram": {
                   "nodes": [
@@ -3695,50 +3727,6 @@
                     }
                   ]
                 }
-              },
-              {
-                "leg": "餐廳最多：Grand Front Osaka 南／北館",
-                "route": "沿 Grand Green Osaka 步行 6–8 分即達 Grand Front Osaka 7–8F 美食街（拉麵、迴轉壽司、串炸、漢堡排選擇豐富）",
-                "duration": "步行 6–8 分",
-                "fare": "¥0",
-                "exitTip": "回程步行原路返回或搭威斯汀免費接駁車（桜橋口西側）。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka&travelmode=walking",
-                "diagram": {
-                  "nodes": [
-                    {
-                      "code": "🏨",
-                      "label": "大阪威斯汀",
-                      "color": "#B45309",
-                      "sub": "1F大門"
-                    },
-                    {
-                      "code": "🌿",
-                      "label": "Grand Green",
-                      "color": "#15803D",
-                      "sub": "平面步道"
-                    },
-                    {
-                      "code": "🍜",
-                      "label": "Grand Front",
-                      "color": "#EA580C",
-                      "sub": "7-8F美食街"
-                    }
-                  ],
-                  "legs": [
-                    {
-                      "label": "步行 4分",
-                      "mode": "walk",
-                      "color": "#64748B",
-                      "dashed": true
-                    },
-                    {
-                      "label": "步行 3分",
-                      "mode": "walk",
-                      "color": "#64748B",
-                      "dashed": true
-                    }
-                  ]
-                }
               }
             ]
           },
@@ -3751,22 +3739,22 @@
       "visualStops": [
         "♨️ 10:00 退房",
         "🗼 10:30 萬博公園",
-        "🛍️ 13:45 門真Outlet",
-        "🏨 16:20 威斯汀",
-        "🚗 16:50 還車"
+        "🛍️ 13:45 Outlet 4hr",
+        "🏨 18:30 威斯汀",
+        "🚗 19:30 滿油還車"
       ],
       "transitGuide": {
-        "headline": "10:00 退房自駕萬博＆Outlet → 16:20 威斯汀卸行李 → 17:20 滿油還車",
-        "passTip": "關鍵策略：先開到「大阪威斯汀正門」讓家人與大行李下車 Check-in，再空車開 4 分鐘去加滿油＋還車，還車後沿 Grand Green 步行 7 分輕鬆回飯店！",
-        "fareSummary": "加油約 ¥2,000–¥3,000 ＋ 高速 ETC 約 ¥1,000–¥2,000（還車後皆步行 ¥0）",
+        "headline": "10:00 退房自駕萬博＆Outlet 逛滿 → 18:30 威斯汀卸貨 → 19:30 滿油還車（20:00 止）",
+        "passTip": "關鍵策略：18:30 先開到「大阪威斯汀正門」卸下妻小與 Outlet 戰利品，再單人空車 4–5 分至 24H「Cosmo 豊崎 SS」或開到 21:00 的「ENEOS 浄正橋 SS」加滿油（❌ 別去 19:00 打烊的鷺洲 SS！），目標 19:30 完成還車！",
+        "fareSummary": "加油約 ¥2,000–¥3,000 ＋ 高速 ETC 約 ¥1,000–¥2,800（還車後皆步行 ¥0）",
         "showUmedaMap": true,
         "steps": [
           {
-            "leg": "上半場：不死王閣 → 萬博公園 → Outlet",
-            "duration": "各段 25–30 分",
+            "leg": "上半場：不死王閣 → 萬博公園 → Outlet 逛滿 3–4hr",
+            "duration": "各段 20–45 分",
             "fare": "停車約 ¥1,000",
-            "route": "10:00 退房出發 → 沿國道 171／中央環狀線 25 分抵萬博紀念公園 → 午後開 20 分至三井 Outlet 大阪門真（或續留 EXPOCITY）",
-            "exitTip": "萬博停車優先停「日本庭園前停車場」或「中央停車場」，去太陽之塔最順路。",
+            "route": "10:00 退房出發 → 沿國道 171／中央環狀線 25 分抵萬博紀念公園 → 午後開 20 分至三井 Outlet 大阪門真逛到 17:40（或神戶三田逛到 17:15／續留 EXPOCITY 到 17:40）",
+            "exitTip": "萬博停車優先停「EXPOCITY 立體停車場」或「中央停車場」；Outlet 離場請務必守住最晚發車門禁（門真 17:45／三田 17:15）！",
             "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=Fushioukaku%2C%20Ikeda%2C%20Osaka&destination=Expo%20%2770%20Commemorative%20Park%2C%20Suita%2C%20Osaka&travelmode=driving",
             "diagram": {
               "nodes": [
@@ -3784,9 +3772,9 @@
                 },
                 {
                   "code": "🛍️",
-                  "label": "Outlet",
+                  "label": "Outlet逛滿",
                   "color": "#BE185D",
-                  "sub": "13:45"
+                  "sub": "至17:40"
                 }
               ],
               "legs": [
@@ -3804,11 +3792,11 @@
             }
           },
           {
-            "leg": "收車完美流程：威斯汀卸行李 → 加油 → ORIX 還車 → 步行回酒廊",
-            "duration": "總計約 45 分",
+            "leg": "傍晚收車完美流程：18:30 威斯汀卸貨 → 24H/21:00 加油站 → 19:30 ORIX 還車",
+            "duration": "總計約 50 分",
             "fare": "滿油＋步行 ¥0",
-            "route": "16:20 威斯汀大門先卸 4 人與行李 → 16:40 單人開車 4 分至附近 ENEOS 加滿油（留收據）→ 16:55 開入「Grand Front 北館 B1F」ORIX 還車 → 走 Grand Green 步行 7 分回威斯汀酒廊",
-            "exitTip": "ORIX Grand Front 大阪店電話 06-6359-2460，合約 20:00 截止，目標 17:20 前完成。",
+            "route": "18:30 威斯汀大門先卸妻小與行李戰利品 → 18:45 單人開車 4–5 分至 Cosmo 豊崎 SS（24H）或 ENEOS 浄正橋 SS（至 21:00）加滿 Regular 留收據 → 19:10 開入「Grand Front 北館 B1F」ORIX 還車（目標 19:30 完畢）→ 樓上 7–8F 會合晚餐或步行 7 分回威斯汀",
+            "exitTip": "⚠️ ORIX Grand Front 大阪店 20:00 準時關門（TEL 06-6359-2460）；❌ 19:00 後切勿開去 ENEOS 鷺洲 SS（19:00 打烊）！",
             "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The%20Westin%20Osaka&destination=ORIX%20Rent-A-Car%20Grand%20Front%20Osaka&travelmode=driving",
             "diagram": {
               "nodes": [
@@ -3816,26 +3804,26 @@
                   "code": "🏨",
                   "label": "威斯汀",
                   "color": "#B45309",
-                  "sub": "16:20卸行李"
+                  "sub": "18:30卸貨"
                 },
                 {
                   "code": "⛽",
-                  "label": "加油站",
+                  "label": "豊崎/浄正橋",
                   "color": "#D97706",
-                  "sub": "加滿留收據"
+                  "sub": "24H/至21點"
                 },
                 {
                   "code": "🚗",
                   "label": "ORIX北館B1",
                   "color": "#7C3AED",
-                  "sub": "17:20還車",
+                  "sub": "19:30還車",
                   "transfer": true
                 },
                 {
-                  "code": "🥂",
-                  "label": "威斯汀酒廊",
-                  "color": "#B45309",
-                  "sub": "17:30集合"
+                  "code": "🍜",
+                  "label": "餐廳/威斯汀",
+                  "color": "#EA580C",
+                  "sub": "19:45會合"
                 }
               ],
               "legs": [
@@ -3850,7 +3838,7 @@
                   "color": "#7C3AED"
                 },
                 {
-                  "label": "步行 7分",
+                  "label": "上樓/走7分",
                   "mode": "walk",
                   "color": "#64748B",
                   "dashed": true
@@ -4562,7 +4550,7 @@
         },
         {
           "id": "car_3",
-          "text": "12/19 先開到威斯汀放妻小與行李 → 於 ENEOS 鷺洲 SS（營業至 19:00）或 Cosmo 豊崎 SS（24H）加滿 Regular 並留收據 → 開進 Grand Front 大阪北館地下停車場還車（營業至 20:00・TEL 06-6359-2460）",
+          "text": "12/19 18:30 先開到威斯汀放妻小與戰利品 → 於 Cosmo セルフピュア豊崎 SS（24H）或 ENEOS 浄正橋 SS（週六開至 21:00；❌ ENEOS 鷺洲 SS 19:00 打烊別去！）加滿 Regular 並留收據 → 開進 Grand Front 大阪北館地下停車場還車（目標 19:30・⚠️ 20:00 準時打烊・TEL 06-6359-2460）",
           "priority": "high"
         },
         {
@@ -4713,24 +4701,24 @@
     {
       "uid": "osaka2026-westin-checkin@trip",
       "summary": "大阪威斯汀酒店 Check-in（連住 3 晚 12/19–12/22）",
-      "startIso": "2026-12-19T16:20:00",
-      "endIso": "2026-12-19T16:40:00",
+      "startIso": "2026-12-19T18:30:00",
+      "endIso": "2026-12-19T18:45:00",
       "timezone": "Asia/Tokyo",
       "location": "The Westin Osaka, 大阪府大阪市北区大淀中1-1-20",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 60,
-      "descriptionPublic": "2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00）。先放行李妻小入住（妻小可先上酒廊），再去 Grand Front 大阪還車。"
+      "descriptionPublic": "2 大 2 小雙床房；白金會員享 4 人免費早餐與 26F 行政酒廊（12 歲以下限至 18:00；今日改多逛 Outlet，12/21 16:30 再享酒廊）。先於大門卸行李戰利品讓妻小入住，再去 Grand Front 大阪還車。"
     },
     {
       "uid": "osaka2026-car-return@trip",
-      "summary": "ORIX GRAND FRONT 大阪店還車（預約至 20:00・目標 17:20 還完）",
-      "startIso": "2026-12-19T16:50:00",
-      "endIso": "2026-12-19T17:20:00",
+      "summary": "ORIX GRAND FRONT 大阪店還車（目標 19:30・⚠️ 20:00 準時打烊！）",
+      "startIso": "2026-12-19T18:55:00",
+      "endIso": "2026-12-19T19:35:00",
       "timezone": "Asia/Tokyo",
       "location": "オリックスレンタカー グランフロント大阪店, 大阪府大阪市北区大深町3-1 北館 B1F (TEL 06-6359-2460)",
       "status": "CONFIRMED",
       "alarmMinutesBefore": 60,
-      "descriptionPublic": "先在 ENEOS 鷺洲 SS 或 Cosmo 豊崎 24H 加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車 → 步行 7–9 分回威斯汀會合趕 18:00 前酒廊（省 ¥2,000/日停車費）。"
+      "descriptionPublic": "⚠️ 20:00 準時關門切勿遲到！先於 Cosmo セルフピュア豊崎 SS（北区豊崎5-3-20・24H）或 ENEOS 浄正橋 SS（福島1-7-3・週六至 21:00；❌ 勿去 19:00 打烊的 ENEOS 鷺洲 SS）加滿 Regular 保留收據 → 開進 Grand Front 北館地下停車場還車（省 ¥2,000/日停車費）→ 樓上 7–8F 會合晚餐或步行 7–9 分回威斯汀。"
     },
     {
       "uid": "osaka2026-usj-day@trip",
