@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.13.0",
-    "updatedAt": "2026-12-18（v1.13.0 重排 12/19 週六行程：Outlet 延長多逛約 2 小時、18:30 威斯汀卸貨、目標 19:30 於 ORIX 20:00 打烊前滿油還車，並更新 19:00 後仍營業加油站）",
+    "version": "1.14.0",
+    "updatedAt": "2026-12-19（v1.14.0 全站 40 處 Google Maps 地點卡片、45 段路線導航與加油站全面標註日本官方 DENSO MapCode，點一下即可複製並整合至車機大字卡）",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -31,7 +31,8 @@
         "addressJa": "大阪府泉佐野市泉州空港北1",
         "phone": "072-455-2500",
         "hours": "24小時（國際線抵達大廳 1F）",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1",
+        "mapCode": "946 359 830*08"
       },
       "details": [
         "航廈：桃園國際機場 第一航廈 (T1) 出發 → 大阪關西國際機場 第一航廈 (KIX T1) 抵達",
@@ -58,7 +59,8 @@
         "addressJa": "大阪府泉佐野市泉州空港北1",
         "phone": "072-455-2500",
         "hours": "建議起飛前 2–2.5 小時（15:30–16:00）抵達 4F 國際線出境報到櫃檯",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1",
+        "mapCode": "946 359 830*08"
       },
       "details": [
         "航廈：關西國際機場 第一航廈 (KIX T1) 出發 → 桃園國際機場 第二航廈 (TPE T2) 抵達",
@@ -84,7 +86,8 @@
         "addressJa": "大阪府大阪市北区大淀中1-1-20",
         "phone": "06-6440-1111",
         "hours": "入住 15:00 ／ 退房 12:00（退房當日可免費寄放行李）",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Westin+Osaka+1-1-20+Oyodonaka+Kita-ku+Osaka"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Westin+Osaka+1-1-20+Oyodonaka+Kita-ku+Osaka",
+        "mapCode": "1 434 122*40"
       },
       "details": [
         "房型與人數：Guest Room 兩張雙人床（皆 ≥41 m²・兩張 135 cm 床）；已書面確認 2 大 2 小（7 歲、10 歲）同住現有床位不加價。",
@@ -110,7 +113,8 @@
         "addressJa": "大阪府池田市伏尾町128-1",
         "phone": "072-751-3540",
         "hours": "登記抵達 15:00 ／ 退房 10:00（免費停車 300 台・不需接駁車）",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka",
+        "mapCode": "52 068 370*64"
       },
       "details": [
         "房型與方案：附露天風呂客房（1 間）＋ 一泊二食（早／晚餐）和牛涮涮鍋＆鐵板燒牛排「美山會席（MIYAMA KAISEKI）」住宿方案。",
@@ -138,13 +142,14 @@
         "addressJa": "大阪府泉南郡田尻町泉州空港中1 エアロプラザ 1F",
         "phone": "072-456-8780",
         "hours": "08:00 – 20:00（取車免接駁車；還車門市 Grand Front 北館 B1F TEL 06-6359-2460）",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Kansai+Airport+Aeroplaza+1F"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Kansai+Airport+Aeroplaza+1F",
+        "mapCode": "946 359 882*62"
       },
       "details": [
         "取車門市（12/18 12:00）：ORIX 關西機場店 — 大阪府泉南郡田尻町泉州空港中1 エアロプラザ 1F（TEL 072-456-8780・營業 08:00–20:00・於 Aeroplaza 辦妥直接發車免等接駁車；已綁定航班 IT210）。",
         "異地還車門市（12/19 最晚 20:00）：ORIX GRAND FRONT 大阪店 — 大阪府大阪市北区大深町3-1 グランフロント大阪 北館 B1F 櫃檯／北館地下停車場還車（TEL 06-6359-2460・營業 08:00–20:00・距威斯汀僅步程 7–9 分）。",
         "費用明細：已線上刷卡預付合計 ¥31,518（基本費 ¥21,480 ＋ 異地還車費 ¥6,518 ＋ 碰撞免責險 ¥2,200 ＋ 特約碰撞險 ¥1,320；禁菸車 ¥0、GPS ¥0、ETC 車載器 ¥0；機場聯絡橋過路費另計）。",
-        "還車前晚間加油站（❌ 19:00 後勿去週六 19:00 打烊的 ENEOS 鷺洲 SS！）：首選① Cosmo セルフピュア豊崎 SS（北区豊崎5-3-20・24 小時營業・1.0km）、② ENEOS 浄正橋 SS（福島区福島1-7-3・週六 07:00–21:00・專人加油）、備用③ ENEOS 梅田 SS（週六 07:00–20:00），加滿 Regular 汽油並保留收據。",
+        "還車前晚間加油站（❌ 19:00 後勿去週六 19:00 打烊的 ENEOS 鷺洲 SS！）：首選① Cosmo セルフピュア豊崎 SS（北区豊崎5-3-20・24H・MapCode 1 465 159*27）、② ENEOS 浄正橋 SS（福島区福島1-7-3・週六 07:00–21:00・人工加油・MapCode 1 373 895*43）、備用③ ENEOS 梅田 SS（週六 07:00–20:00・MapCode 1 403 626*26），加滿 Regular 汽油並保留收據。",
         "取消規定：2026/12/11 23:59 JST 前免費；12/15 23:59 前 20%、12/17 23:59 前 30%、12/18 11:59 前或未取車 50%。"
       ],
       "warnings": [
@@ -203,7 +208,8 @@
         "addressJa": "大阪府大阪市此花区桜島2-1-33",
         "phone": "0570-20-0606",
         "hours": "2026/12/20（日）09:00 – 20:30（聖誕旺季常提前約 30–45 分放行入園）",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka",
+        "mapCode": "1 277 427*48"
       },
       "details": [
         "已購入票種（Klook 實付合計 NT$20,428・3 份官方 PDF 憑證全數已出票）：① 成人 1 日券×2（12 月限定優惠含贈品）、② 兒童 1 日券×2（4–11 歲，票面 ¥6,200/人）、③ 快速通關券 4 ～ Minion & Race ～ ×4（全齡同價，票面 ¥16,800/人）。",
@@ -234,7 +240,8 @@
         "phone": "06-6699-5120",
         "hours": "2026/11/9–2027/1/31 18:00 – 21:30（最後入場 20:30）",
         "closedDay": "2026 年 12 月僅 12/14（一）公休，12/21（一）正常開放（註：白天植物園週一休園，晚上 18:00 teamLab 正常開門）",
-        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka"
+        "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka",
+        "mapCode": "1 108 038*77"
       },
       "details": [
         "官網動態票價（預購比現場省 ¥200 且免排隊）：大人約 ¥2,000–¥2,200、小中學生 ¥600–¥700、未就學免費。",
@@ -404,7 +411,8 @@
                 "phone": "072-752-3484",
                 "hours": "09:30 – 16:30（最後入館 15:30）",
                 "closedDay": "每週二公休（12/18 週五、12/19 週六、12/20 週日皆正常開館）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda",
+                "mapCode": "1 816 706*84"
               }
             }
           ],
@@ -453,7 +461,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "52 068 370*64"
               }
             ]
           }
@@ -494,7 +503,8 @@
                 "addressJa": "大阪府池田市伏尾町128-1",
                 "phone": "072-751-3540",
                 "hours": "登記抵達 15:00 ／ 退房 10:00（免費停車 300 台）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka",
+                "mapCode": "52 068 370*64"
               }
             }
           ],
@@ -544,7 +554,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "52 068 370*64"
               }
             ]
           }
@@ -586,7 +597,7 @@
               "category": "park",
               "summary": "2026/4/1 起改為大人 ¥450、小中學生免費！先拍地標太陽之塔，帶孩子玩東廣場附近的「やったねの木」大型超長溜滑梯與夢之池區。",
               "tips": [
-                "如果中午還要逛 EXPOCITY，建議車直接停「EXPOCITY 立體停車場」（週六前 1–2 小時常有消費折抵優惠，比公園停車場省），再過天橋步行 5 分進萬博公園！",
+                "如果中午還要逛 EXPOCITY，建議車直接停「EXPOCITY A立体駐車場」（MapCode 1 799 323*60・週六消費可折抵停車費），再過天橋步行 5 分進萬博公園！若停萬博中央停車場請直接輸入本卡 MapCode 1 798 298*57。",
                 "想進入太陽之塔「內部參觀」（¥780/高中生以下免費），須事先於官網預約指定時段；戶外拍照＋園區遊戲區免預約。"
               ],
               "rainFallback": "直接改停進 LaLaport EXPOCITY 室內購物中心＆NIFREL 活生生博物館。",
@@ -596,7 +607,8 @@
                 "phone": "06-6877-7387",
                 "hours": "09:30 – 17:00（最終入園 16:30）",
                 "closedDay": "每週三公休（12/19 週六正常開放）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka",
+                "mapCode": "1 798 298*57"
               }
             },
             {
@@ -618,7 +630,8 @@
                 "addressJa": "大阪府吹田市千里万博公園2-1",
                 "phone": "06-6170-5590",
                 "hours": "10:00 – 20:00（餐廳至 21:00）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LaLaport+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LaLaport+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka",
+                "mapCode": "1 799 166*22"
               }
             }
           ],
@@ -656,7 +669,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 798 298*57"
               }
             ]
           }
@@ -693,7 +707,8 @@
                 "addressJa": "大阪府池田市満寿美町8-25",
                 "phone": "072-752-3484",
                 "hours": "09:30 – 16:30",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda",
+                "mapCode": "1 816 706*84"
               }
             },
             {
@@ -715,7 +730,8 @@
                 "addressJa": "大阪府吹田市千里万博公園1-1",
                 "phone": "06-6877-7387",
                 "hours": "09:30 – 17:00",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Expo+70+Commemorative+Park+1-1+Senribanpakukoen+Suita+Osaka",
+                "mapCode": "1 798 298*57"
               }
             }
           ],
@@ -764,7 +780,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 798 298*57"
               }
             ]
           }
@@ -816,7 +833,8 @@
                 "phone": "06-6780-9100",
                 "hours": "10:00 – 21:00",
                 "closedDay": "不定休",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui+Outlet+Park+Osaka+Kadoma+1-11+Matsuocho+Kadoma"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mitsui+Outlet+Park+Osaka+Kadoma+1-11+Matsuocho+Kadoma",
+                "mapCode": "1 535 404*13"
               }
             }
           ],
@@ -865,7 +883,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -907,7 +926,8 @@
                 "addressJa": "兵庫県神戸市北区上津台7-3",
                 "phone": "078-983-3450",
                 "hours": "10:00 – 20:00",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe-Sanda+Premium+Outlets+7-3+Kozudai+Kita-ku+Kobe"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kobe-Sanda+Premium+Outlets+7-3+Kozudai+Kita-ku+Kobe",
+                "mapCode": "155 068 640*64"
               }
             }
           ],
@@ -956,7 +976,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -993,7 +1014,8 @@
                 "addressJa": "大阪府吹田市千里万博公園2-1",
                 "phone": "0570-022060",
                 "hours": "週六日 09:30 – 19:00（最終入館 18:00）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NIFREL+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=NIFREL+EXPOCITY+2-1+Senribanpakukoen+Suita+Osaka",
+                "mapCode": "1 799 341*56"
               }
             }
           ],
@@ -1043,7 +1065,8 @@
                       "color": "#7C3AED"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -1109,7 +1132,8 @@
                 "addressJa": "大阪府大阪市此花区桜島2-1-33",
                 "phone": "0570-20-0606",
                 "hours": "2026/12/20（日）09:00 – 20:30（常提前約 30–45 分入園）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka",
+                "mapCode": "1 277 427*48"
               }
             },
             {
@@ -1181,7 +1205,8 @@
                 "addressJa": "大阪府大阪市此花区桜島2-1-33",
                 "phone": "0570-20-0606",
                 "hours": "2026/12/20（日）09:00 – 20:30（常提前約 30–45 分入園）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka",
+                "mapCode": "1 277 427*48"
               }
             }
           ],
@@ -1231,7 +1256,8 @@
                       "color": "#0072BC"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 277 427*48"
               },
               {
                 "leg": "回程（20:00）：USJ → 威斯汀",
@@ -1274,7 +1300,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -1329,7 +1356,8 @@
                 "addressJa": "大阪府大阪市此花区桜島2-1-33",
                 "phone": "0570-20-0606",
                 "hours": "2026/12/20（日）09:00 – 20:30（常提前約 30–45 分入園）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka",
+                "mapCode": "1 277 427*48"
               }
             },
             {
@@ -1392,7 +1420,8 @@
                 "addressJa": "大阪府大阪市此花区桜島2-1-33",
                 "phone": "0570-20-0606",
                 "hours": "2026/12/20（日）09:00 – 20:30（常提前約 30–45 分入園）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Universal+Studios+Japan+2-1-33+Sakurajima+Konohana-ku+Osaka",
+                "mapCode": "1 277 427*48"
               }
             }
           ],
@@ -1454,7 +1483,8 @@
                       "color": "#0072BC"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 277 427*48"
               },
               {
                 "leg": "回程（20:00）：USJ → 威斯汀",
@@ -1497,7 +1527,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -1549,7 +1580,8 @@
                 "phone": "06-6576-5501",
                 "hours": "2026/12/21（一）官方營業 10:00 – 20:00（最終入館 19:00）",
                 "closedDay": "下次休館日 2027/1/12–13（2026/12/21 正常營業）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+1-1-10+Kaigandori+Minato-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Aquarium+Kaiyukan+1-1-10+Kaigandori+Minato-ku+Osaka",
+                "mapCode": "1 246 144*27"
               }
             },
             {
@@ -1574,7 +1606,8 @@
                 "addressJa": "大阪府大阪市港区海岸通1-1-10",
                 "phone": "06-6576-5501",
                 "hours": "11:00 – 20:00（餐廳至 21:00）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempozan+Marketplace+1-1-10+Kaigandori+Minato-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tempozan+Marketplace+1-1-10+Kaigandori+Minato-ku+Osaka",
+                "mapCode": "1 246 267*31"
               }
             },
             {
@@ -1600,7 +1633,8 @@
                 "addressJa": "大阪府大阪市港区海岸通1-1-10 天保山マーケットプレース3F",
                 "phone": "0800-100-5346",
                 "hours": "10:00 – 18:00（平日至 18:00，假日依官網）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LEGOLAND+Discovery+Center+Osaka+Tempozan"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=LEGOLAND+Discovery+Center+Osaka+Tempozan",
+                "mapCode": "1 246 267*31"
               }
             }
           ],
@@ -1662,7 +1696,8 @@
                       "color": "#019A66"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 246 144*27"
               },
               {
                 "leg": "港區內移動",
@@ -1760,7 +1795,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           },
@@ -1804,7 +1840,8 @@
                 "phone": "06-6941-3044",
                 "hours": "09:00 – 18:00（最終入館 17:30）",
                 "closedDay": "12/28–1/1",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Castle+1-1+Osakajo+Chuo-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Castle+1-1+Osakajo+Chuo-ku+Osaka",
+                "mapCode": "1 378 073*27"
               }
             },
             {
@@ -1828,7 +1865,8 @@
                 "nameJa": "道頓堀（グリコサイン・戎橋）",
                 "addressJa": "大阪府大阪市中央区道頓堀1丁目",
                 "hours": "商店街全天開放，各餐廳多為 11:00 – 22:00",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dotonbori+Glico+Sign+Chuo-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dotonbori+Glico+Sign+Chuo-ku+Osaka",
+                "mapCode": "1 285 824*13"
               }
             },
             {
@@ -1854,7 +1892,8 @@
                 "addressJa": "大阪府大阪市中央区心斎橋筋1-8-3",
                 "phone": "06-7711-7400",
                 "hours": "10:00 – 20:00（餐廳至 21:00）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shinsaibashi+PARCO+1-8-3+Shinsaibashisuji+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Shinsaibashi+PARCO+1-8-3+Shinsaibashisuji+Osaka",
+                "mapCode": "1 315 433*05"
               }
             }
           ],
@@ -1904,7 +1943,8 @@
                       "color": "#E60012"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 378 073*27"
               },
               {
                 "leg": "第 2 段：大阪城 → 心齋橋／道頓堀",
@@ -1947,7 +1987,8 @@
                       "color": "#84B327"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 315 433*05"
               },
               {
                 "leg": "第 3 段：心齋橋／難波 → 威斯汀酒廊",
@@ -1990,7 +2031,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           },
@@ -2035,7 +2077,8 @@
                 "phone": "072-752-3484",
                 "hours": "09:30 – 16:30（最後入館 15:30）",
                 "closedDay": "每週二公休（12/21 週一正常開館）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=CUPNOODLES+MUSEUM+OSAKA+IKEDA+8-25+Masumi-cho+Ikeda",
+                "mapCode": "1 816 706*84"
               }
             },
             {
@@ -2056,7 +2099,8 @@
                 "nameJa": "阪急三番街（UMEDA FOOD HALL）",
                 "addressJa": "大阪府大阪市北区芝田1-1-3",
                 "hours": "11:00 – 22:00",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hankyu+Sanbangai+Umeda+Food+Hall+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hankyu+Sanbangai+Umeda+Food+Hall+Osaka",
+                "mapCode": "1 435 242*66"
               }
             },
             {
@@ -2078,7 +2122,8 @@
                 "nameJa": "大丸梅田店 / LUCUA SOUTH（Nintendo OSAKA）",
                 "addressJa": "大阪府大阪市北区梅田3-1-1",
                 "hours": "10:00 – 20:00",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daimaru+Umeda+Nintendo+Osaka+3-1-1+Umeda"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Daimaru+Umeda+Nintendo+Osaka+3-1-1+Umeda",
+                "mapCode": "1 404 747*81"
               }
             }
           ],
@@ -2129,7 +2174,8 @@
                       "color": "#800020"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 816 706*84"
               },
               {
                 "leg": "回程：池田 → 梅田 LUCUA → 威斯汀酒廊",
@@ -2172,7 +2218,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -2241,7 +2288,8 @@
                 "phone": "06-6699-5120",
                 "hours": "冬季（11/9–1/31）18:00 – 21:30（最後入場 20:30）",
                 "closedDay": "2026/12/14 公休，12/21（一）正常開放（白天植物園週一休園，晚上 18:00 teamLab 正常開門）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=teamLab+Botanical+Garden+Osaka+1-23+Nagaikoen+Higashisumiyoshi-ku+Osaka",
+                "mapCode": "1 108 038*77"
               },
               "ticketGuide": {
                 "targetDate": "2026/12/21（一）19:00 場次",
@@ -2329,7 +2377,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 108 038*77"
               },
               {
                 "leg": "散場回程：長居 → 大阪威斯汀",
@@ -2384,7 +2433,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           },
@@ -2466,7 +2516,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 111*08"
               },
               {
                 "leg": "回程：梅田 → 大阪威斯汀",
@@ -2498,7 +2549,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           },
@@ -2558,7 +2610,8 @@
                 "nameJa": "LUCUA SOUTH（ルクア サウス／Nintendo OSAKA）",
                 "addressJa": "大阪府大阪市北区梅田3-1-1（JR大阪駅サウスゲートビルディング 10-16F）",
                 "hours": "商店 10:00 – 20:00（餐廳 11:00 – 22:00）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Station+South+Gate+Building+3-1-1+Umeda+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Osaka+Station+South+Gate+Building+3-1-1+Umeda+Osaka",
+                "mapCode": "1 404 747*81"
               }
             },
             {
@@ -2627,7 +2680,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 404 747*81"
               },
               {
                 "leg": "回飯店領行李（13:25 出發）",
@@ -2659,7 +2713,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           },
@@ -2711,7 +2766,8 @@
                 "addressJa": "大阪府大阪市北区大淀中1-1-88",
                 "phone": "06-6440-3855",
                 "hours": "09:30 – 22:30（最終入場 22:00）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umeda+Sky+Building+1-1-88+Oyodonaka+Kita-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Umeda+Sky+Building+1-1-88+Oyodonaka+Kita-ku+Osaka",
+                "mapCode": "1 434 214*63"
               }
             },
             {
@@ -2780,7 +2836,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 214*63"
               }
             ]
           },
@@ -2832,7 +2889,8 @@
                 "addressJa": "大阪府大阪市北区扇町2-1-7",
                 "phone": "06-6311-6601",
                 "hours": "09:30 – 17:00（12/22 週二正常開館）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kids+Plaza+Osaka+2-1-7+Ogimachi+Kita-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kids+Plaza+Osaka+2-1-7+Ogimachi+Kita-ku+Osaka",
+                "mapCode": "1 436 137*37"
               }
             },
             {
@@ -2911,7 +2969,8 @@
                       "color": "#E60012"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 436 137*37"
               },
               {
                 "leg": "回程（13:20）：天滿 → 威斯汀領行李",
@@ -2954,7 +3013,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           },
@@ -3004,7 +3064,8 @@
                 "nameJa": "JR大阪駅 うめきた地下口（関空特急はるか乗り場）",
                 "addressJa": "大阪府大阪市北区大深町5-1付近（うめきた地下ホーム）",
                 "hours": "班距每 30 分鐘一班（14:14 / 14:44）",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=JR+Osaka+Station+Umekita+Underground+Exit"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=JR+Osaka+Station+Umekita+Underground+Exit",
+                "mapCode": "1 434 016*34"
               }
             }
           ],
@@ -3055,7 +3116,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 016*34"
               },
               {
                 "leg": "第 2 段（14:14）：JR 特急 HARUKA → KIX",
@@ -3098,7 +3160,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "946 359 830*08"
               }
             ]
           },
@@ -3140,7 +3203,8 @@
                 "addressJa": "大阪府大阪市北区梅田2-5-25",
                 "phone": "072-461-1374",
                 "hours": "約每 10 分鐘一班（14:08 / 14:18 / 14:28 / 14:38），車程約 70 分鐘",
-                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HERBIS+OSAKA+Airport+Limousine+Bus+Stop+2-5-25+Umeda+Kita-ku+Osaka"
+                "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HERBIS+OSAKA+Airport+Limousine+Bus+Stop+2-5-25+Umeda+Kita-ku+Osaka",
+                "mapCode": "1 404 373*45"
               }
             }
           ],
@@ -3178,7 +3242,8 @@
                       "color": "#D97706"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 404 373*45"
               },
               {
                 "leg": "第 2 段（14:18）：KATE 利木津巴士 → KIX T1 4F",
@@ -3209,7 +3274,8 @@
                       "color": "#0284C7"
                     }
                   ]
-                }
+                },
+                "destMapCode": "946 359 830*08"
               }
             ]
           },
@@ -3327,7 +3393,8 @@
             "addressJa": "大阪府泉南郡田尻町泉州空港中1 エアロプラザ 1F",
             "phone": "072-456-8780",
             "hours": "08:00 – 20:00（預約取車 12:00）",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Kansai+Airport+Aeroplaza+1F"
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Kansai+Airport+Aeroplaza+1F",
+            "mapCode": "946 359 882*62"
           }
         },
         {
@@ -3356,7 +3423,8 @@
             "addressJa": "大阪府池田市伏尾町128-1",
             "phone": "072-751-3540",
             "hours": "登記抵達 15:00 ／ 退房 10:00（免費停車 300 台）",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka"
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Fushio+Onsen+Fushioukaku+128-1+Fushiocho+Ikeda+Osaka",
+            "mapCode": "52 068 370*64"
           }
         },
         {
@@ -3495,7 +3563,8 @@
                   "color": "#7C3AED"
                 }
               ]
-            }
+            },
+            "destMapCode": "52 068 370*64"
           }
         ]
       }
@@ -3554,7 +3623,8 @@
             "addressJa": "大阪府大阪市北区大淀中1-1-20",
             "phone": "06-6440-1111",
             "hours": "Check-in 15:00",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Westin+Osaka+1-1-20+Oyodonaka+Kita-ku+Osaka"
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The+Westin+Osaka+1-1-20+Oyodonaka+Kita-ku+Osaka",
+            "mapCode": "1 434 122*40"
           }
         },
         {
@@ -3572,8 +3642,8 @@
           "category": "car",
           "summary": "門市與合約皆於 20:00 準時打烊！目標 19:30–19:35 完成滿油驗車與 ETC 結算（留足 25–30 分安全緩衝，同時省下 3 晚威斯汀停車費 ¥6,000）。還完車可直上 Grand Front 7–8F 與妻小會合晚餐，或穿過 Grand Green 步行 7–9 分回飯店！",
           "tips": [
-            "✅ 晚間加油首選①（24H 最穩・距約 1.0km）：Cosmo セルフピュア豊崎 SS（大阪府大阪市北区豊崎5-3-20・TEL 06-7222-0685・24 小時營業・自助加油）。",
-            "✅ 晚間加油首選②（專人免動手）：ENEOS 浄正橋 SS（大阪府大阪市福島区福島1-7-3・TEL 06-6458-6895・週六 07:00–21:00，喊「レギュラー満タン」最輕鬆）；備用③ ENEOS 梅田 SS（福島6-14-1・週六 07:00–20:00）。",
+            "✅ 晚間加油首選①（24H 最穩・距約 1.0km）：Cosmo セルフピュア豊崎 SS（大阪府大阪市北区豊崎5-3-20・TEL 06-7222-0685・MapCode 1 465 159*27・24 小時自助加油）。",
+            "✅ 晚間加油首選②（專人免動手）：ENEOS 浄正橋 SS（大阪府大阪市福島区福島1-7-3・TEL 06-6458-6895・MapCode 1 373 895*43・週六 07:00–21:00，喊「レギュラー満タン」）；備用③ ENEOS 梅田 SS（福島6-14-1・週六 07:00–20:00・MapCode 1 403 626*26）。",
             "❌ 重要避雷：原本日間鄰近的 ENEOS 鷺洲 SS（福島6-13-16）週六 19:00 就打烊！傍晚還車切勿前往以免撲空延誤 20:00 還車門禁！",
             "加滿 Regular（レギュラー）務必保留紙本收據交 ORIX 櫃檯查驗；若路況意外延誤恐接近 19:45，請立刻致電門市 06-6359-2460。"
           ],
@@ -3582,7 +3652,8 @@
             "addressJa": "大阪府大阪市北区大深町3-1 グランフロント大阪 北館 B1F",
             "phone": "06-6359-2460",
             "hours": "08:00 – 20:00（⚠️ 20:00 準時打烊・預約還車上限 20:00）",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Grand+Front+Osaka+3-1+Ofukacho+Kita-ku+Osaka"
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ORIX+Rent-A-Car+Grand+Front+Osaka+3-1+Ofukacho+Kita-ku+Osaka",
+            "mapCode": "1 434 260*30"
           },
           "transitGuide": {
             "headline": "還車後全程無車！Grand Front 樓上直接會合吃晚餐，或步行 7–9 分回威斯汀",
@@ -3630,7 +3701,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -3694,7 +3766,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 111*08"
               },
               {
                 "leg": "離飯店最近：新梅田城 B1 瀧見小路（步行 2 分）",
@@ -3726,7 +3799,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 214*63"
               }
             ]
           },
@@ -3789,7 +3863,8 @@
                   "color": "#7C3AED"
                 }
               ]
-            }
+            },
+            "destMapCode": "1 798 298*57"
           },
           {
             "leg": "傍晚收車完美流程：18:30 威斯汀卸貨 → 24H/21:00 加油站 → 19:30 ORIX 還車",
@@ -3844,7 +3919,8 @@
                   "dashed": true
                 }
               ]
-            }
+            },
+            "destMapCode": "1 434 260*30"
           }
         ]
       }
@@ -3924,7 +4000,8 @@
                       "color": "#0284C7"
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -3988,7 +4065,8 @@
                   "color": "#0072BC"
                 }
               ]
-            }
+            },
+            "destMapCode": "1 277 427*48"
           },
           {
             "leg": "晚間散場回威斯汀",
@@ -4031,7 +4109,8 @@
                   "dashed": true
                 }
               ]
-            }
+            },
+            "destMapCode": "1 434 122*40"
           }
         ],
         "showUmedaMap": true
@@ -4134,7 +4213,8 @@
                       "dashed": true
                     }
                   ]
-                }
+                },
+                "destMapCode": "1 434 122*40"
               }
             ]
           }
@@ -4191,7 +4271,8 @@
                   "dashed": true
                 }
               ]
-            }
+            },
+            "destMapCode": "1 405 842*02"
           },
           {
             "leg": "威斯汀出發 ② 免費接駁車",
@@ -4222,7 +4303,8 @@
                   "color": "#0284C7"
                 }
               ]
-            }
+            },
+            "destMapCode": "1 434 122*40"
           }
         ],
         "showUmedaMap": true
@@ -4278,7 +4360,8 @@
             "nameJa": "関西国際空港 第1ターミナル 4F 国際線出発",
             "addressJa": "大阪府泉佐野市泉州空港北1",
             "phone": "072-455-2500",
-            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1"
+            "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kansai+International+Airport+Terminal+1",
+            "mapCode": "946 359 830*08"
           }
         },
         {
@@ -4414,7 +4497,8 @@
                   "color": "#0072BC"
                 }
               ]
-            }
+            },
+            "destMapCode": "946 359 830*08"
           },
           {
             "leg": "赴機場備選：Herbis 利木津巴士",
@@ -4457,7 +4541,8 @@
                   "color": "#0284C7"
                 }
               ]
-            }
+            },
+            "destMapCode": "946 359 830*08"
           }
         ],
         "showUmedaMap": true
@@ -4550,7 +4635,7 @@
         },
         {
           "id": "car_3",
-          "text": "12/19 18:30 先開到威斯汀放妻小與戰利品 → 於 Cosmo セルフピュア豊崎 SS（24H）或 ENEOS 浄正橋 SS（週六開至 21:00；❌ ENEOS 鷺洲 SS 19:00 打烊別去！）加滿 Regular 並留收據 → 開進 Grand Front 大阪北館地下停車場還車（目標 19:30・⚠️ 20:00 準時打烊・TEL 06-6359-2460）",
+          "text": "12/19 18:30 先開到威斯汀放妻小與戰利品（MapCode 1 434 122*40）→ 於 Cosmo 豊崎 SS（24H・MapCode 1 465 159*27）或 ENEOS 浄正橋 SS（至 21:00・MapCode 1 373 895*43；❌ 鷺洲 SS 19:00 打烊別去！）加滿 Regular 並留收據 → 開進 Grand Front 大阪北館地下停車場還車（MapCode 1 434 260*30・目標 19:30・⚠️ 20:00 準時打烊・TEL 06-6359-2460）",
           "priority": "high"
         },
         {
