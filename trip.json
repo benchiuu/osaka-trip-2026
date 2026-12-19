@@ -1,7 +1,7 @@
 {
   "meta": {
-    "version": "1.15.0",
-    "updatedAt": "2026-12-19（v1.15.0 新增 12/19 20:00 還車倒推檢核點（穩妥版／極限煞車線）、Grand Front 北館 B3F 停車還車動線與還車後親子晚餐 3+1 精選方案）",
+    "version": "1.16.0",
+    "updatedAt": "2026-12-19（v1.16.0 新增 ORIX 北館步行回威斯汀實測時間（約 9–10 分／600–650m）與威斯汀周邊 0–8 分鐘晚餐全攻略：Grand Green 北館蛸之徹 DIY 章魚燒、南館、Umekita Green Place 美食街、滝見小路串の坊與威斯汀客房餐飲）",
     "title": "2026 大阪親子冬季五日遊（關西行程中樞）",
     "subtitle": "2026/12/18（五）– 12/22（二）｜2 大 2 小（7 歲・10 歲）",
     "startDate": "2026-12-18",
@@ -3658,15 +3658,15 @@
             "mapCode": "1 434 260*30"
           },
           "transitGuide": {
-            "headline": "還車後全程無車！走 4 分去 Grand Green 南館 B1F 或南館 7F 會合晚餐，或步行 7–9 分回威斯汀",
-            "fareSummary": "¥0（平坦步行）",
+            "headline": "還完車步行回威斯汀實測僅 9–10 分（約 600–650m）！或走 4 分至 Grand Green 居中會合",
+            "fareSummary": "¥0（全平坦公園步行）／雨天計程車約 ¥600（3 分）",
             "steps": [
               {
-                "leg": "還車後動線：ORIX 北館 B1F → 餐廳會合 或 步行回威斯汀",
-                "route": "ORIX 北館 B1F 還車完畢 → ① 走 4 分穿公園至「Grand Green 南館 B1F（Time Out Market／桃太郎）」與從威斯汀走 4 分過來的妻小居中會合；② 走室內連通道至「Grand Front 南館 7F（函太郎／喜助／揚八）」；或 ③ 步行 7–9 分直抵大阪威斯汀大廳",
-                "duration": "會合 4 分 ／ 回威斯汀 7–9 分",
-                "fare": "¥0",
-                "exitTip": "從此刻起至 12/22 返台全程改搭大眾運輸與步行！",
+                "leg": "還完車走回威斯汀找妻小：ORIX 北館 B1F → 穿 Grand Green 平面步道 → 威斯汀 1F 大廳",
+                "route": "ORIX 北館 B1F 櫃檯搭電梯上「北館 1F 西出口」（2 分）→ 出門直穿「Grand Green Osaka 北館／うめきた公園」全平面步道（7–8 分，僅過一個紅綠燈）→ 直抵大阪威斯汀 1F 大廳！19:30 還完約 19:40 到飯店、19:45 還完約 19:55 到飯店，免再繞舊地下道！",
+                "duration": "總計 9–10 分（等紅燈最慢 12 分）",
+                "fare": "¥0（雨天 1F 攔計程車 3 分約 ¥600）",
+                "exitTip": "路上經過「7-Eleven 梅田スカイビル東店（24H）」或「Grand Green 北館 2F LAWSON」，可順手買明天 USJ 瓶裝水與小點心；從此刻起至 12/22 全程大眾運輸＋步行！",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=ORIX+Rent-A-Car+Grand+Front+Osaka&destination=The+Westin+Osaka&travelmode=walking",
                 "diagram": {
                   "nodes": [
@@ -3674,30 +3674,30 @@
                       "code": "🚗",
                       "label": "ORIX北館B1",
                       "color": "#7C3AED",
-                      "sub": "19:30還完"
+                      "sub": "上1F西出口"
                     },
                     {
                       "code": "🌿",
                       "label": "Grand Green",
                       "color": "#15803D",
-                      "sub": "居中會合4分"
+                      "sub": "全平面公園"
                     },
                     {
                       "code": "🏨",
                       "label": "大阪威斯汀",
                       "color": "#B45309",
-                      "sub": "回房休息"
+                      "sub": "約9–10分到"
                     }
                   ],
                   "legs": [
                     {
-                      "label": "上1F西側 4分",
+                      "label": "上樓 2分",
                       "mode": "walk",
                       "color": "#64748B",
                       "dashed": true
                     },
                     {
-                      "label": "平面步行 4分",
+                      "label": "平面步行 7–8分",
                       "mode": "walk",
                       "color": "#64748B",
                       "dashed": true
@@ -3718,51 +3718,84 @@
           "endTz": "Asia/Tokyo",
           "transitMinutes": 4,
           "transitMode": "walk",
-          "title": "還車後梅田晚餐：Grand Green（Time Out Market／桃太郎）或 Grand Front 7F（函太郎／喜助）",
+          "title": "威斯汀周邊 0–8 分鐘晚餐全攻略（走回飯店會合也能輕鬆挑！）",
           "status": "planned",
           "category": "meal",
-          "summary": "19:30–19:45 還完車正是週六晚餐尖峰尾段，首推就在威斯汀與還車點正中間的「Grand Green 南館 B1F（Time Out Market Osaka 800 席免排隊／桃太郎大阪燒，開至 23:00）」，或走連通道至「Grand Front 南館 7F（函太郎迴轉壽司・L.O. 22:30／喜助牛舌／揚八串炸）」！⚠️ 瀧見小路的きじ大阪燒週六 20:00 打烊，今晚請避開。",
+          "summary": "就算先花 9–10 分走回威斯汀接妻小（約 19:50–20:10 出門吃），威斯汀走路 2–7 分鐘內選擇超多且都開到 22:00–23:00：過馬路 4 分有「Grand Green 北館 2F 蛸之徹 DIY 烤章魚燒」、5 分有「Grand Green 南館 Time Out Market 800 席／桃太郎大阪燒／BIO-RAL 超市」與「Umekita Green Place 2F 丸亀・吉野家美食街」、2 分有「滝見小路 串の坊（最終入店 21:00）」，或直接在威斯汀叫客房餐飲（至 22:00）！",
           "transitGuide": {
-            "headline": "19:45 晚餐 3 大動線：Grand Green 居中免排隊 vs Grand Front 南館 7F vs 瀧見小路",
+            "headline": "從威斯汀出發 2–8 分鐘 4 大晚餐區（全部確認週六營業至 22:00–23:00）",
             "fareSummary": "¥0（全平坦步行來回）",
             "steps": [
               {
-                "leg": "🏆 方案① 最推免久排・居中會合：Grand Green Osaka 南館 B1F（開至 23:00）",
-                "route": "就在 ORIX 北館與大阪威斯汀正中間！Ben 還車走 4 分、妻小從飯店走 4 分正好會合：①「Time Out Market Osaka」（11:00–23:00・餐飲 L.O. 22:00・800 席免預約・17 間大阪名店各點各愛：拉麵／披薩／大阪燒／串炸／冰淇淋）；② 想坐專賣店吃大阪燒推薦同層「お好み焼き・鉄板焼き 桃太郎」（11:00–23:00・料理 L.O. 22:00・4–6 人桌席與半個室）",
-                "duration": "雙方各步行 4 分",
+                "leg": "🐙 威斯汀步行 4 分・小孩玩翻首選：Grand Green Osaka 北館 2F（開至 23:00）",
+                "route": "離威斯汀最近的新商場（過馬路直線 370m）！①「蛸之徹 グラングリーン大阪店」（11:00–23:00・餐飲 L.O. 22:15・38 桌席）：創業 1979 年元祖「自己拿鐵針翻烤章魚燒」（店員可協助，也有大阪燒／炒麵），7 歲＆10 歲小孩超嗨；② 同層「WARAYAKI bistro W」（11:00–23:00・4.5★）：稻草現烤鰹魚／和牛／地雞；同層還有「LAWSON」可補貨。",
+                "duration": "威斯汀步行 4 分",
                 "fare": "¥0",
-                "exitTip": "週六晚上最不怕排隊耗體力、吃完走 4 分即回威斯汀泡澡！",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Time+Out+Market+Osaka+Grand+Green+Osaka+South+Building&travelmode=walking",
+                "exitTip": "過馬路就到、開最晚（L.O. 22:15），吃完走 4 分立刻回飯店泡澡！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Green+Osaka+North+Building&travelmode=walking",
                 "diagram": {
                   "nodes": [
-                    {
-                      "code": "🚗",
-                      "label": "ORIX北館B1",
-                      "color": "#7C3AED",
-                      "sub": "Ben出發"
-                    },
-                    {
-                      "code": "🍽️",
-                      "label": "Grand Green B1",
-                      "color": "#15803D",
-                      "sub": "居中會合吃飯"
-                    },
                     {
                       "code": "🏨",
                       "label": "大阪威斯汀",
                       "color": "#B45309",
-                      "sub": "妻小出發"
+                      "sub": "1F大門"
+                    },
+                    {
+                      "code": "🐙",
+                      "label": "Grand Green北館",
+                      "color": "#15803D",
+                      "sub": "2F蛸之徹/稻草燒"
                     }
                   ],
                   "legs": [
                     {
-                      "label": "步行 4分",
+                      "label": "過馬路步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                },
+                "destMapCode": "1 434 315*75"
+              },
+              {
+                "leg": "🍽️ 威斯汀步行 5–6 分・免久排／平價＆名店都有：Grand Green 南館 ＋ うめきたグリーンプレイス",
+                "route": "【Grand Green 南館（步行 5 分）】① B1F「Time Out Market Osaka」（11:00–23:00・L.O. 22:00・800 席免排隊・17 間大阪名店）；② B1F「お好み焼き 桃太郎」（L.O. 22:00・4–6 人桌席與半個室）；③ 2F「Royal Garden Cafe」（至 22:00・義麵披薩）；④ B1F「BIO-RAL 自然派超市」（至 22:00・現做熱食便當帶回房超讚）｜【過草坪 1 分：うめきたグリーンプレイス（步行 6 分）】⑤ 2F 都市美食街（至 22:00・L.O. 21:30）：丸亀製麺／吉野家／摩斯／KFC／Mister Donut 速戰超省錢；⑥ 3F 米其林貝類拉麵「なにわ麺次郎 雅」（有桌席）＆ A5 和牛「焼肉うしごろ」；⑦ 1F 有 7-Eleven。",
+                "duration": "威斯汀步行 5–6 分",
+                "fare": "¥0",
+                "exitTip": "無論要免排隊速吃丸亀／Time Out Market，還是要坐下來吃桃太郎大阪燒／米其林拉麵，走 5–6 分一網打盡！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Time+Out+Market+Osaka+Grand+Green+Osaka+South+Building&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "1F大門"
+                    },
+                    {
+                      "code": "🍽️",
+                      "label": "Grand Green南館",
+                      "color": "#15803D",
+                      "sub": "B1/2F步行5分"
+                    },
+                    {
+                      "code": "🍜",
+                      "label": "Green Place",
+                      "color": "#0284C7",
+                      "sub": "2F美食街/3F拉麵"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "穿公園 5分",
                       "mode": "walk",
                       "color": "#64748B",
                       "dashed": true
                     },
                     {
-                      "label": "步行 4分",
+                      "label": "過草坪 1分",
                       "mode": "walk",
                       "color": "#64748B",
                       "dashed": true
@@ -3772,56 +3805,11 @@
                 "destMapCode": "1 404 761*87"
               },
               {
-                "leg": "🍣 方案② 還車隔壁棟・親子人氣王：Grand Front Osaka 南館 7F（開至 22:30–23:00）",
-                "route": "Ben 從北館 B1F 走室內連通道直達南館 7F，妻小從威斯汀穿過 Grand Green 步行 6–8 分會合（可先抽號碼牌）：①「函館 函太郎」迴轉壽司（11:00–23:00・L.O. 22:30・小孩最愛）；②「味の牛たん 喜助」仙台烤牛舌定食（11:00–23:00）；③「串揚げ 揚八」大阪串炸（週六 17:00–22:30）；④「おぼん食堂 16」日式定食（料理 L.O. 21:30・有兒童椅）",
-                "duration": "Ben 連通道 4 分 ／ 妻小步行 6–8 分",
-                "fare": "¥0",
-                "exitTip": "函太郎不可預約但營業最晚（L.O. 22:30）；南館 7F 福太郎僅吧台席且 22:00 打烊，親子四人吃大阪燒改選方案① 桃太郎更舒適。",
-                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka+South+Building&travelmode=walking",
-                "diagram": {
-                  "nodes": [
-                    {
-                      "code": "🏨",
-                      "label": "大阪威斯汀",
-                      "color": "#B45309",
-                      "sub": "妻小出發"
-                    },
-                    {
-                      "code": "🌿",
-                      "label": "Grand Green",
-                      "color": "#15803D",
-                      "sub": "平面步道"
-                    },
-                    {
-                      "code": "🍣",
-                      "label": "Grand Front 7F",
-                      "color": "#EA580C",
-                      "sub": "南館會合"
-                    }
-                  ],
-                  "legs": [
-                    {
-                      "label": "步行 4分",
-                      "mode": "walk",
-                      "color": "#64748B",
-                      "dashed": true
-                    },
-                    {
-                      "label": "步行 3分",
-                      "mode": "walk",
-                      "color": "#64748B",
-                      "dashed": true
-                    }
-                  ]
-                },
-                "destMapCode": "1 434 111*08"
-              },
-              {
-                "leg": "🏮 方案③ 離飯店最近（⚠️ 注意提早打烊）：新梅田城 B1 瀧見小路（步行 2 分）",
-                "route": "若 19:20 前提早還完車想先回威斯汀再就近吃，過中庭步行 2 分抵梅田藍天大廈 B1「瀧見小路」：可吃「喝鈍」豬排飯（週六 17:00–21:00・L.O. 20:30）或「らーめん 喜らく」拉麵（至 21:00）",
+                "leg": "🏮 威斯汀步行 2 分・最近串炸（⚠️ 避開きじ）：梅田藍天大廈 B1 瀧見小路",
+                "route": "出威斯汀過對面中庭 2 分即達！①「串の坊 梅田スカイビル店」（大阪串炸・11:30–22:00・最終入店 21:00・L.O. 21:30）是滝見小路開最晚也最穩的選擇；② 若 20:05 前能入座可吃「喝鈍」豬排飯（週六至 21:00・L.O. 20:30）或「らーめん 喜らく」（至 21:00）。",
                 "duration": "飯店步行 2 分",
                 "fare": "¥0",
-                "exitTip": "⚠️ 避雷：人氣名店「お好み焼 きじ 梅田スカイビル店」週六 20:00 打烊／常提早售完截龍，19:45 還完車過去極易撲空！瀧見小路其餘店家也多 20:30 L.O.，若超過 20:00 才吃飯請直接選方案①或②。",
+                "exitTip": "⚠️ 重要避雷：人氣名店「お好み焼 きじ 梅田スカイビル店」週六 20:00 打烊／常提早截龍，走回飯店再出來一定撲空！吃大阪燒請直接改去 Grand Green 南館 B1F「桃太郎」或北館 2F「蛸之徹」。",
                 "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Takimi+Koji+Shin+Umeda+City&travelmode=walking",
                 "diagram": {
                   "nodes": [
@@ -3835,7 +3823,7 @@
                       "code": "🏮",
                       "label": "瀧見小路B1",
                       "color": "#EA580C",
-                      "sub": "20:30 L.O."
+                      "sub": "串の坊至22:00"
                     }
                   ],
                   "legs": [
@@ -3848,11 +3836,57 @@
                   ]
                 },
                 "destMapCode": "1 434 214*63"
+              },
+              {
+                "leg": "🍣 威斯汀步行 7–8 分（或還車原地會合）：Grand Front Osaka 南館 7F（開至 22:30–23:00）",
+                "route": "①「函館 函太郎」迴轉壽司（11:00–23:00・L.O. 22:30・小孩最愛，太太若先過來可先抽號碼牌）；②「味の牛たん 喜助」仙台烤牛舌定食（11:00–23:00）；③「串揚げ 揚八」大阪串炸（週六 17:00–22:30）；④「おぼん食堂 16」日式一汁六菜定食（L.O. 21:30・有兒童椅）。",
+                "duration": "威斯汀步行 7–8 分（還車原地 4 分）",
+                "fare": "¥0",
+                "exitTip": "若決定吃函太郎，可由還車前就先出發的妻小直接去抽號碼牌，省掉來回走 10 分鐘！",
+                "mapsDirUrl": "https://www.google.com/maps/dir/?api=1&origin=The+Westin+Osaka&destination=Grand+Front+Osaka+South+Building&travelmode=walking",
+                "diagram": {
+                  "nodes": [
+                    {
+                      "code": "🏨",
+                      "label": "大阪威斯汀",
+                      "color": "#B45309",
+                      "sub": "1F大門"
+                    },
+                    {
+                      "code": "🌿",
+                      "label": "Grand Green",
+                      "color": "#15803D",
+                      "sub": "平面步道"
+                    },
+                    {
+                      "code": "🍣",
+                      "label": "Grand Front 7F",
+                      "color": "#EA580C",
+                      "sub": "函太郎/喜助/揚八"
+                    }
+                  ],
+                  "legs": [
+                    {
+                      "label": "步行 4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    },
+                    {
+                      "label": "步行 3–4分",
+                      "mode": "walk",
+                      "color": "#64748B",
+                      "dashed": true
+                    }
+                  ]
+                },
+                "destMapCode": "1 434 111*08"
               }
             ]
           },
           "tips": [
-            "🛁 體力保護備案④：若已在 Outlet 吃過早晚餐或小孩沒電，經過 Grand Front うめきた廣場 B1F（おにぎりこんが 飯糰／FamilyMart 等）外帶熟食點心回威斯汀吹暖氣吃、早早泡澡 21:30 睡覺！",
+            "🏠 0 分鐘不出門省力方案：威斯汀客房餐飲 Room Service 供應至 22:00（12:00–22:00），小孩洗完澡穿睡衣直接在房內吃最輕鬆！（註：館內 1F Amadeus 平常無晚餐、3F 故宮／はなの 21:00 打烊較趕）",
+            "🏪 飯店旁 24H 超商＆在地拉麵：回飯店路上經「7-Eleven 梅田スカイビル東店（中津5-2-12・24H）」或威斯汀西側「7-Eleven 大阪大淀中1丁目店（大淀中1-6-21・24H）」可順便補貨明天 USJ 水與早餐；想往南走吃在地小店，步行 7–8 分到福島 7 丁目有「まんかい 福島本家」豚骨拉麵（週六至 22:00）。",
             "🎢 明天 12/20（日）就是全日 USJ（快通 4 已出票）！今晚回房請確認 3 份完整 Klook PDF 已離線存好（切勿裁剪 QR Code）、4 張 1 日券已綁進 USJ 官方 App，行動電源充飽電早睡！"
           ]
         }
