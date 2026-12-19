@@ -165,7 +165,7 @@ DTSTART;TZID=Asia/Tokyo:20261222T120000
 DTEND;TZID=Asia/Tokyo:20261222T121500
 SUMMARY:大阪威斯汀酒店 Check-out ＆ 行李寄放截止
 LOCATION:The Westin Osaka\, 大阪府大阪市北区大淀中1-1-20
-DESCRIPTION:12:00 前退房可免費寄放大廳到 13:55 取回；之後從梅北地下月台搭 14:14 HARUKA 或 Herbis 巴士赴 KIX。
+DESCRIPTION:12:00 前退房可免費寄放大廳，⚠️ 13:40 準時取回推行李出發；梅北地下 21 番月台搭 14:03 HARUKA 31 號（備案 14:33 33 號）或 Herbis UM2 利木津赴 KIX。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
@@ -180,7 +180,7 @@ DTSTART;TZID=Asia/Tokyo:20261222T181000
 DTEND;TZID=Asia/Taipei:20261222T202500
 SUMMARY:回程班機 長榮航空 BR129 (KIX T1 18:10 → TPE T2 20:25)
 LOCATION:關西國際機場第一航廈 (KIX T1) → 桃園國際機場第二航廈 (TPE T2)
-DESCRIPTION:建議 15:30 前抵 KIX T1 4F 櫃檯報到。攜帶原購票信用卡備查；降落桃園第二航廈 (T2)，tripool 接機請預約 T2。訂位明細見 Gmail/私密版。
+DESCRIPTION:建議 15:00–15:40 抵 KIX T1 4F E 櫃檯報到（17:30 關櫃）。攜帶原購票信用卡備查；降落桃園 T2 外 23 號會面點已約 tripool 接機。訂位明細見 Gmail/私密版。
 STATUS:CONFIRMED
 BEGIN:VALARM
 ACTION:DISPLAY
